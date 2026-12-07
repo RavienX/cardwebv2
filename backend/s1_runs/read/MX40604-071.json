@@ -1,0 +1,114 @@
+{
+ "mpn": "MX40604-071",
+ "date": "2026-12-03",
+ "rows": [
+  {
+   "url": "https://www.art-toys.co/ferrari-250gt-cabrio-s-1-pininfarina-1957red.html",
+   "domain": "art-toys.co",
+   "status": "NOT THE MODEL",
+   "evidence": "",
+   "price": "",
+   "has_code": false,
+   "title": "Art-Toys CommV - Buy your luxury miniature cars from us",
+   "via": "firecrawl",
+   "found_in": "sir",
+   "sir": null
+  },
+  {
+   "url": "https://www.carmodel.com/es/matrix-scale-models/mx40604-071/1-43/ferrari/250gt-cabriolet-series-1-1957/136283",
+   "domain": "carmodel.com",
+   "status": "NOT AVAILABLE",
+   "evidence": "carmodel.com shows the price as previous price (the browser shows Not available); ",
+   "price": "89.95 EUR",
+   "has_code": true,
+   "title": "MATRIX SCALE MODELS MX40604-071 Escala 1/43 | FERRARI 250GT CABRIOLET SERIES 1 1957 RED",
+   "via": "firecrawl",
+   "found_in": "sir",
+   "sir": null
+  },
+  {
+   "url": "https://www.minicarweb.fr/en/produit/ferrari-250-gt-cabriolet-pininfarina-serie-2-red-matrix-143/",
+   "domain": "minicarweb.fr",
+   "status": "NOT THE MODEL",
+   "evidence": "",
+   "price": "",
+   "has_code": false,
+   "title": "Ferrari 250 GT cabriolet Pininfarina Série 2 red (Matrix) 1:43 - Minicarweb",
+   "via": "tinyfish",
+   "found_in": "google shopping",
+   "sir": null
+  },
+  {
+   "url": "https://www.tacot.com/listings/ferrari-250-gt-cabriolet-1957-dark-blue-metal-matrix-93333-0",
+   "domain": "tacot.com",
+   "status": "NOT THE MODEL",
+   "evidence": "",
+   "price": "",
+   "has_code": false,
+   "title": "Ferrari - 250 GT Cabriolet 1957 - Matrix - 1/43 - Autos Miniatures Tacot",
+   "via": "tinyfish",
+   "found_in": "google shopping",
+   "sir": null
+  },
+  {
+   "url": "https://www.scuderiamodelli.eu/product.php?shop_id=MXL0604-032~ferrari%20250%20gt%20coupe%20pininfarina%20-%20red%20-",
+   "domain": "scuderiamodelli.eu",
+   "status": "NOT THE MODEL",
+   "evidence": "",
+   "price": "",
+   "has_code": false,
+   "title": "Matrix Ferrari 250 GT Coupe Pininfarina - RED - - Scuderiamodelli by Robert",
+   "via": "tinyfish",
+   "found_in": "google shopping",
+   "sir": null
+  },
+  {
+   "url": "https://www.tacot.com/listings/ferrari-250-gt-cabriolet-1957-red-matrix-92498-0",
+   "domain": "tacot.com",
+   "status": "NOT THE MODEL",
+   "evidence": "",
+   "price": "",
+   "has_code": false,
+   "title": "Ferrari - 250 GT Cabriolet 1957 - Matrix - 1/18 - Autos Miniatures Tacot",
+   "via": "tinyfish",
+   "found_in": "google shopping",
+   "sir": null
+  },
+  {
+   "url": "https://www.empik.com/ferrari-250-gt-coupe-pininfarina-1958-silver-1-43-matrix-mx40604-111-matrix,p1690543765,zabawki-p",
+   "domain": "empik.com",
+   "status": "NOT THE MODEL",
+   "evidence": "",
+   "price": "",
+   "has_code": false,
+   "title": "Ferrari 250 Gt Coupe Pininfarina 1958 (Silver) ,1:43 Matrix Mx40604-111",
+   "via": "tinyfish",
+   "found_in": "google shopping",
+   "sir": null
+  },
+  {
+   "url": "https://www.facebook.com/automania.padova/videos/matrix-scale-models-143ferrari-250-gt-specialmodello-1957-pininfarina-hrh-prince/550341119401157/",
+   "domain": "facebook.com",
+   "status": "NOT A STORE",
+   "evidence": "",
+   "price": "",
+   "has_code": false,
+   "title": "Matrix Scale Models 1:43\nFerrari 250 Gt Special\nModello 1957 Pininfarina HRH Prince Bernard\nPer disponibilità e info Contatti E-mail \nautomaniapadova@gmail.com \n#ferrari #250gt #matrix #pininfarina \nhttp://www.automaniamodelcar.com/ita/modellismostatico/home | Automania",
+   "via": "tinyfish",
+   "found_in": "google shopping",
+   "sir": null
+  },
+  {
+   "url": "https://touring-modelcars.com/en/products/ferrari-250gt-e-2-2-coupe-pininf-red-60",
+   "domain": "touring-modelcars.com",
+   "status": "NOT THE MODEL",
+   "evidence": "",
+   "price": "",
+   "has_code": false,
+   "title": "Ferrari 250 GT/E 2+2 Coupe Pininfarina 1960 - red 1:43",
+   "via": "tinyfish",
+   "found_in": "google shopping",
+   "sir": null
+  }
+ ]
+}

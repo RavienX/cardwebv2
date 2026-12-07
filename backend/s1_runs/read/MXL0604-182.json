@@ -1,0 +1,66 @@
+{
+ "mpn": "MXL0604-182",
+ "date": "2026-11-13",
+ "rows": [
+  {
+   "url": "https://www.amazon.nl/-/en/Matrix-Ferrari-Pininfarina-Shooting-MXL0604-181/dp/B0B65JC1K3",
+   "domain": "amazon.nl",
+   "status": "NOT THE MODEL",
+   "evidence": "",
+   "price": "",
+   "has_code": false,
+   "title": "Matrix Scale Models 1/18 Ferrari 456 Pininfarina Venice Shooting Brake 1993 Red MXL0604-181 : Amazon.nl: Arts & Crafts",
+   "via": "tinyfish",
+   "found_in": "google shopping",
+   "sir": null
+  },
+  {
+   "url": "https://www.rcprofi.sk/matrix-modely-v-mierke-1-18-ferrari-456-pininfarina-venice-shooting-brake-1993?srsltid=AYCX9vIKJu-89D3AKN5zyDofFcybOpLUieeUvq7BEhJ984QmdSgiRaxL",
+   "domain": "rcprofi.sk",
+   "status": "GO",
+   "evidence": "price and no sold-out label (inferred); ",
+   "price": "268.33 EUR",
+   "has_code": true,
+   "title": "Matrix modely v mierke 1:18 Ferrari 456 Pininfarina Venice Shooting Brake 1993 | RCprofi.sk",
+   "via": "tinyfish",
+   "found_in": "google shopping",
+   "sir": null
+  },
+  {
+   "url": "https://www.modelcars24.de/https-www-modelcars24-de-matrix-ferrari-456-pininf-venice-sh-br-silv93/?srsltid=AYCX9vIiZ9ndTr5P7VXk-MiB5Mfm9Sfjz3HeWeog2UP6ACi31hC2LPkQ&v=0b3b97fa6688",
+   "domain": "modelcars24.de",
+   "status": "PRE-ORDER",
+   "evidence": "verfuegbarkeit | vorbestellbar",
+   "price": "",
+   "has_code": true,
+   "title": "Matrix Ferrari 456 Pininf. Venice Sh.Br. silv93",
+   "via": "tinyfish",
+   "found_in": "google shopping",
+   "sir": null
+  },
+  {
+   "url": "https://www.mondomodelcars.it/en/street-cars/products.2.5.332.sp.uw",
+   "domain": "mondomodelcars.it",
+   "status": "NOT THE MODEL",
+   "evidence": "",
+   "price": "",
+   "has_code": false,
+   "title": "Street Cars - Collectible Models \\| MondoModelCars",
+   "via": "tinyfish",
+   "found_in": "google shopping",
+   "sir": null
+  },
+  {
+   "url": "https://www.modelmarris.com/auto-stradali-matrix-scale-models-MXL0604-182/product/25205234?srsltid=AYCX9vKVqw-MFY0Rw0s8INtr5-CBBABWDnouPT7kGq6YrLkj0QBGxP8T",
+   "domain": "modelmarris.com",
+   "status": "NOT AVAILABLE",
+   "evidence": "non disponibile",
+   "price": "",
+   "has_code": true,
+   "title": "Matrix Scale Models MXL0604-182 Auto stradali",
+   "via": "tinyfish",
+   "found_in": "google shopping",
+   "sir": null
+  }
+ ]
+}

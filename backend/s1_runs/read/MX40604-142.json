@@ -1,0 +1,30 @@
+{
+ "mpn": "MX40604-142",
+ "date": "2026-11-16",
+ "rows": [
+  {
+   "url": "https://allegrolokalnie.pl/oferta/ferrari-456-venice-1993-pininfarina-matrix-143",
+   "domain": "allegrolokalnie.pl",
+   "status": "NOT THE MODEL",
+   "evidence": "",
+   "price": "",
+   "has_code": false,
+   "title": "Ferrari 456 Venice 1993 Pininfarina Matrix 1 43 | Radom | Kup teraz na Allegro Lokalnie",
+   "via": "tinyfish",
+   "found_in": "google shopping",
+   "sir": null
+  },
+  {
+   "url": "https://www.tacot.com/listings/ferrari-456-venice-shooting-brake-pininfarina-1993-silver-metal-matrix-99089-0",
+   "domain": "tacot.com",
+   "status": "STOCK OUT",
+   "evidence": "article définitivement épuisé.",
+   "price": "",
+   "has_code": true,
+   "title": "Ferrari - 456 Venice Shooting Brake Pininfarina 1993 - Matrix - 1/43 - Autos Miniatures Tacot",
+   "via": "tinyfish",
+   "found_in": "google shopping",
+   "sir": null
+  }
+ ]
+}

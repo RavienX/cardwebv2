@@ -1,0 +1,54 @@
+{
+ "mpn": "MX50604-102",
+ "date": "2026-11-13",
+ "rows": [
+  {
+   "url": "https://pikabu.ru/story/143_matrix_1967_ferrari_330_gtc_speciale_pininfarina_for_princess_maria_maddalena_da_lisca_barilla_13006875",
+   "domain": "pikabu.ru",
+   "status": "NOT THE MODEL",
+   "evidence": "",
+   "price": "",
+   "has_code": false,
+   "title": "1/43 Matrix 1967 Ferrari 330 GTC Speciale Pininfarina For Princess Maria Maddalena Da Lisca Barilla",
+   "via": "tinyfish",
+   "found_in": "google shopping",
+   "sir": null
+  },
+  {
+   "url": "https://www.tacot.com/listings/ferrari-330-gtc-speciale-1967-black-princesse-maria-maddalena-da-lisca-matrix-92104-0",
+   "domain": "tacot.com",
+   "status": "NOT THE MODEL",
+   "evidence": "",
+   "price": "",
+   "has_code": false,
+   "title": "Ferrari - 330 GTC Spéciale 1967 - Matrix - 1/43 - Autos Miniatures Tacot",
+   "via": "tinyfish",
+   "found_in": "google shopping",
+   "sir": null
+  },
+  {
+   "url": "https://www.alpimodel.com/model/matrix-models/mx50604-102-ferrari-330-gtc-speciale-pininfarina-princess-maria-maddalena-da-lisca-1967-1-43/",
+   "domain": "alpimodel.com",
+   "status": "NOT AVAILABLE",
+   "evidence": "no price and no buy button (inferred)",
+   "price": "",
+   "has_code": true,
+   "title": "MATRIX-MODELS MX50604-102 Ferrari 330 GTC Speciale Pininfarina Princess Maria Maddalena Da Lisca 1967  1/43",
+   "via": "tinyfish",
+   "found_in": "google shopping",
+   "sir": null
+  },
+  {
+   "url": "https://www.alpimodel.com/mtx/mx50604-102.html",
+   "domain": "alpimodel.com",
+   "status": "NOT AVAILABLE",
+   "evidence": "no price and no buy button (inferred)",
+   "price": "",
+   "has_code": true,
+   "title": "matrix-models Ferrari 330 GTC Speciale Pininfarina Princess Maria Maddalena Da Lisca 1967 (1/43 scale model)",
+   "via": "tinyfish",
+   "found_in": "google shopping",
+   "sir": null
+  }
+ ]
+}

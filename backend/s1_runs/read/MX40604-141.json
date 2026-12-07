@@ -1,0 +1,66 @@
+{
+ "mpn": "MX40604-141",
+ "date": "2026-11-13",
+ "rows": [
+  {
+   "url": "https://allegrolokalnie.pl/oferta/ferrari-456-venice-1993-pininfarina-matrix-143",
+   "domain": "allegrolokalnie.pl",
+   "status": "NOT THE MODEL",
+   "evidence": "",
+   "price": "",
+   "has_code": false,
+   "title": "Ferrari 456 Venice 1993 Pininfarina Matrix 1 43 | Radom | Kup teraz na Allegro Lokalnie",
+   "via": "tinyfish",
+   "found_in": "google shopping",
+   "sir": null
+  },
+  {
+   "url": "https://livecarmodel.com/products/1-43-matrix-1993-ferrari-456-gt-venice-pininfarina-sedan-red-car-model.html?srsltid=AYCX9vLYfD_ubNx9GGa_lN9bceLXqPRt6PYIvcOwb1YW2Mqb1qITRIgO",
+   "domain": "livecarmodel.com",
+   "status": "LISTING PAGE",
+   "evidence": "many Matrix codes: a category / brand page",
+   "price": "",
+   "has_code": false,
+   "title": "1/43 Matrix 1993 Ferrari 456 GT Venice Pininfarina Sedan (Red) Car Model",
+   "via": "tinyfish",
+   "found_in": "google shopping",
+   "sir": null
+  },
+  {
+   "url": "https://livecarmodel.com/products/1-43-matrix-1993-ferrari-456-pininfarina-venice-shooting-brake-red-car-model.html?srsltid=AYCX9vLIFBCErDbwne8zaid3uYYaPEUvNjRPUIj6X0Wk1pG93DGcOMZk",
+   "domain": "livecarmodel.com",
+   "status": "NOT THE MODEL",
+   "evidence": "",
+   "price": "",
+   "has_code": false,
+   "title": "1/43 Matrix 1993 Ferrari 456 Pininfarina Venice Shooting Brake (Red) Car Model",
+   "via": "tinyfish",
+   "found_in": "google shopping",
+   "sir": null
+  },
+  {
+   "url": "https://www.tacot.com/listings/ferrari-456-venice-shooting-brake-pininfarina-1993-silver-metal-matrix-99089-0",
+   "domain": "tacot.com",
+   "status": "NOT THE MODEL",
+   "evidence": "",
+   "price": "",
+   "has_code": false,
+   "title": "Ferrari - 456 Venice Shooting Brake Pininfarina 1993 - Matrix - 1/43 - Autos Miniatures Tacot",
+   "via": "tinyfish",
+   "found_in": "google shopping",
+   "sir": null
+  },
+  {
+   "url": "https://www.voiture-miniature.com/ferrari/p/152212-ferrari-456-1-43-matrix-gt-venice-pininfarina-sedan-rouge-1993.html",
+   "domain": "voiture-miniature.com",
+   "status": "NOT THE MODEL",
+   "evidence": "",
+   "price": "",
+   "has_code": false,
+   "title": "Miniature Ferrari 456 Venice Sedan GT Pininfarina rouge 1993 1/43 Matrix",
+   "via": "tinyfish",
+   "found_in": "google shopping",
+   "sir": null
+  }
+ ]
+}

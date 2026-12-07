@@ -1,0 +1,30 @@
+{
+ "mpn": "MX40604-062",
+ "date": "2026-11-16",
+ "rows": [
+  {
+   "url": "https://modelcarsales.eu/8327/mx40604-012/ferrari-212-inter-vignale-coupe/",
+   "domain": "modelcarsales.eu",
+   "status": "NOT THE MODEL",
+   "evidence": "",
+   "price": "",
+   "has_code": false,
+   "title": "Ferrari 212 Inter Vignale Coupe Red 1:43 Matrix MX40604-012",
+   "via": "tinyfish",
+   "found_in": "google shopping",
+   "sir": null
+  },
+  {
+   "url": "https://www.alpimodel.com/mtx/mx40604-062.html",
+   "domain": "alpimodel.com",
+   "status": "NOT AVAILABLE",
+   "evidence": "no price and no buy button (inferred)",
+   "price": "",
+   "has_code": true,
+   "title": "matrix-models Ferrari 212 Inter Coupe Vignale 1953 (Red/Black) (1/43 scale model)",
+   "via": "tinyfish",
+   "found_in": "google shopping",
+   "sir": null
+  }
+ ]
+}

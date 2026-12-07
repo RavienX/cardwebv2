@@ -1,0 +1,33 @@
+[
+ {
+  "searched_at": "2026-10-29T14:03:13",
+  "listings": []
+ },
+ {
+  "searched_at": "2026-10-31T15:51:33",
+  "listings": [
+   {
+    "item": "v1|128021454588|0",
+    "seller": "groschbolyx",
+    "url": "https://www.ebay.de/itm/128021454588?_skw=MXR40604-013+1%3A43&hash=item1dceac5efc:g:Dr8AAeSwj0Vqe2ad",
+    "original": "84.90 EUR",
+    "usd": 94.85,
+    "status": "ACTIVE",
+    "located_in": "DE",
+    "coverage": "Worldwide, some excludes",
+    "returns": "No returns"
+   },
+   {
+    "item": "v1|206487514932|0",
+    "seller": "vielzubillig123",
+    "url": "https://www.ebay.de/itm/206487514932?_skw=MXR40604-013+1%3A43&hash=item30139d6f34:g:drYAAeSw6MZqPvBc",
+    "original": "99.95 EUR",
+    "usd": 111.66,
+    "status": "ACTIVE",
+    "located_in": "DE",
+    "coverage": "Schweiz, Europäische Union, Großbritannien, some excludes",
+    "returns": "No returns"
+   }
+  ]
+ }
+]

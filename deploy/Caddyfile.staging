@@ -1,0 +1,8 @@
+# PRELIMINARY website for Sir: the same site behind a user and password, never indexed.
+{$DOMAIN} {
+	basic_auth {
+		{$STAGING_USER} {$STAGING_HASH}
+	}
+	header X-Robots-Tag "noindex, nofollow"
+	reverse_proxy app:10000
+}

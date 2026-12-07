@@ -1,0 +1,90 @@
+{
+ "mpn": "MXL0604-033",
+ "date": "2026-11-13",
+ "rows": [
+  {
+   "url": "https://www.tacot.com/listings/ferrari-250-gt-coupe-pininfarina-1958-red-matrix-91750-0",
+   "domain": "tacot.com",
+   "status": "NOT THE MODEL",
+   "evidence": "",
+   "price": "",
+   "has_code": false,
+   "title": "Ferrari - 250 GT Coupé Pininfarina 1958 - Matrix - 1/43 - Autos Miniatures Tacot",
+   "via": "tinyfish",
+   "found_in": "google shopping",
+   "sir": null
+  },
+  {
+   "url": "https://www.marktplaats.nl/v/hobby-en-vrije-tijd/modelauto-s-1-18/m2459175818-matrix-1958-ferrari-250-gt-coupe-pininfarina",
+   "domain": "marktplaats.nl",
+   "status": "NOT THE MODEL",
+   "evidence": "",
+   "price": "",
+   "has_code": false,
+   "title": "MATRIX 1958 Ferrari 250 GT Coupe Pininfarina (m2459175818) — Modelauto's | 1:18 — Marktplaats",
+   "via": "tinyfish",
+   "found_in": "google shopping",
+   "sir": null
+  },
+  {
+   "url": "https://www.empik.com/ferrari-250-gt-coupe-pininfarina-1958-silver-1-43-matrix-mx40604-111-matrix,p1690543765,zabawki-p",
+   "domain": "empik.com",
+   "status": "NOT THE MODEL",
+   "evidence": "",
+   "price": "",
+   "has_code": false,
+   "title": "Ferrari 250 Gt Coupe Pininfarina 1958 (Silver) ,1:43 Matrix Mx40604-111",
+   "via": "tinyfish",
+   "found_in": "google shopping",
+   "sir": null
+  },
+  {
+   "url": "https://www.scuderiamodelli.eu/product.php?shop_id=MXL0604-032~ferrari%20250%20gt%20coupe%20pininfarina%20-%20red%20-",
+   "domain": "scuderiamodelli.eu",
+   "status": "NOT THE MODEL",
+   "evidence": "",
+   "price": "",
+   "has_code": false,
+   "title": "Matrix Ferrari 250 GT Coupe Pininfarina - RED - - Scuderiamodelli by Robert",
+   "via": "tinyfish",
+   "found_in": "google shopping",
+   "sir": null
+  },
+  {
+   "url": "https://www.tacot.com/listings/ferrari-250-gt-coupe-pininfarina-1958-red-matrix-89444-0",
+   "domain": "tacot.com",
+   "status": "NOT THE MODEL",
+   "evidence": "",
+   "price": "",
+   "has_code": false,
+   "title": "Ferrari - 250 GT Coupé Pininfarina 1958 - Matrix - 1/18 - Autos Miniatures Tacot",
+   "via": "tinyfish",
+   "found_in": "google shopping",
+   "sir": null
+  },
+  {
+   "url": "https://www.modellinoshop.it/it/auto-143/54087-matrix-mx40604-111-ferrari-250-gt-coupe-pininfarina-1958-silver-1-43-modellino.html",
+   "domain": "modellinoshop.it",
+   "status": "NOT THE MODEL",
+   "evidence": "",
+   "price": "",
+   "has_code": false,
+   "title": "Matrix MX40604-111 FERRARI 250 GT COUPE PININFARINA 1958 SILVER 1:43 Modellino",
+   "via": "tinyfish",
+   "found_in": "google shopping",
+   "sir": null
+  },
+  {
+   "url": "https://www.antiquetoyworld.com.au/shop/matrix-model-mxl0604-033-ferrari-250gt-coupe-1958-pininfarina-silver-blue/",
+   "domain": "antiquetoyworld.com.au",
+   "status": "GO",
+   "evidence": "price and no sold-out label (inferred); ",
+   "price": "399.00 USD",
+   "has_code": true,
+   "title": "Matrix Model MXL0604-033 Ferrari 250GT Coupe 1958 Pininfarina Silver Blue Scale 1:18 - Antique Toy World",
+   "via": "tinyfish",
+   "found_in": "google shopping",
+   "sir": null
+  }
+ ]
+}

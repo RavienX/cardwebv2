@@ -1,0 +1,29 @@
+[
+ {
+  "searched_at": "2026-10-29T13:49:59",
+  "listings": [
+   {
+    "item": "v1|265123631901|0",
+    "seller": "modellismo90",
+    "url": "https://www.ebay.co.uk/itm/265123631901?_skw=MX40604-092+1%3A43&hash=item3dba99931d:g:-TwAAOSw2zlgdsP1",
+    "original": "91.67 GBP",
+    "usd": 122.83,
+    "status": "ACTIVE",
+    "located_in": "IT",
+    "coverage": "Americas, Europe, Asia, Australia, some excludes",
+    "returns": "No returns"
+   },
+   {
+    "item": "v1|206539495044|0",
+    "seller": "vielzubillig123",
+    "url": "https://www.ebay.de/itm/206539495044?_skw=MX40604-092+1%3A43&hash=item3016b69684:g:AaoAAeSw5WJpryG1",
+    "original": "109.95 EUR",
+    "usd": 122.84,
+    "status": "ACTIVE",
+    "located_in": "DE",
+    "coverage": "Europäische Union, some excludes",
+    "returns": "No returns"
+   }
+  ]
+ }
+]

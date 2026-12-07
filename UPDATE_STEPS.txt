@@ -1,0 +1,24 @@
+HOW TO UPDATE (card_web, 261027)
+
+This zip is the WHOLE project, but WITHOUT your two data items, so extracting it over your folder does not erase them:
+  - src/data/static.json      (the demo data, with your real S1 run)
+  - backend/s1_runs/          (your saved runs and their history)
+
+1. Extract this zip over your card_web folder (replace the files when asked).
+2. npm install                      (only if package.json changed; it did not this time)
+3. cd backend
+   (every --update-demo now also lets the demo find ANY model by its MPN: the box "Enter a model" works)
+   python s1_query.py rebuild --mpn MX50604-151 --from-static --update-demo --sellers-to-demo
+   (no eBay calls: it re-processes your saved run with the new status and history)
+   (this also makes the list of runs that the box "Enter a model" uses)
+   To test the exact-words search, add --exact (compare its results with the website: SEARCH link of each query).
+   For a new real search instead, set EBAY_APP_ID and EBAY_CERT_ID in the terminal and run:
+   python s1_query.py run --mpn MX50604-151 --from-static --update-demo --sellers-to-demo
+   To see why a listing is or is not in our results (the one Sir found):
+   python s1_query.py check --mpn MX50604-151 --item 206635949047 --from-static   (needs the eBay keys)
+4. cd ..  and  npm run dev:demo     (look at it on your computer)
+5. git add . / git commit / git push   (the demo updates after GitHub Pages finishes)
+
+If you move this project to a NEW empty folder, copy your own src/data/static.json first (the demo build needs it).
+
+PRELIMINARY WEBSITE FOR SIR (the complete working, with the real database and the tools): see deploy/STAGING.md

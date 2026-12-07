@@ -1,0 +1,54 @@
+{
+ "mpn": "MX40604-042",
+ "date": "2026-11-15",
+ "rows": [
+  {
+   "url": "https://www.minicarweb.fr/en/produit/ferrari-400-superamerica-pininfarina-1960-closed-matrix-143/",
+   "domain": "minicarweb.fr",
+   "status": "NOT THE MODEL",
+   "evidence": "",
+   "price": "",
+   "has_code": false,
+   "title": "Ferrari 400 Superamerica Pininfarina 1960 closed (Matrix) 1:43 - Minicarweb",
+   "via": "tinyfish",
+   "found_in": "google shopping",
+   "sir": null
+  },
+  {
+   "url": "https://www.dsautomodelle.de/en/oxid-oxid-10/Matrix-1-43-Ferrari-400-Superamerica-Pininfarina-Cabriolet.html",
+   "domain": "dsautomodelle.de",
+   "status": "GO",
+   "evidence": "price and no sold-out label (inferred); ",
+   "price": "94.95 EUR",
+   "has_code": true,
+   "title": "DS Automodelle Modellbauvertrieb | Matrix 1:43 Ferrari 400 Superamerica Pininfarina Cabriolet - | purchase online",
+   "via": "tinyfish",
+   "found_in": "google shopping",
+   "sir": null
+  },
+  {
+   "url": "https://livecarmodel.com/products/1-43-matrix-1960-ferrari-400-superamerica-pininfarina-cabriolet-closed-top-red-car-model.html?srsltid=AYCX9vKohww-Fyf435woGmKycvjHd2yK79l7_QSL_vH4l9wVkDX64x14",
+   "domain": "livecarmodel.com",
+   "status": "LISTING PAGE",
+   "evidence": "many Matrix codes: a category / brand page",
+   "price": "",
+   "has_code": false,
+   "title": "1/43 Matrix 1960 Ferrari 400 Superamerica Pininfarina Cabriolet Closed Top (Red) Car Model",
+   "via": "tinyfish",
+   "found_in": "google shopping",
+   "sir": null
+  },
+  {
+   "url": "https://www.minicarweb.fr/en/produit/ferrari-400-superamerica-pininfarina-1960-open-matrix-143/",
+   "domain": "minicarweb.fr",
+   "status": "NOT THE MODEL",
+   "evidence": "",
+   "price": "",
+   "has_code": false,
+   "title": "Ferrari 400 Superamerica Pininfarina 1960 open (Matrix) 1:43 - Minicarweb",
+   "via": "tinyfish",
+   "found_in": "google shopping",
+   "sir": null
+  }
+ ]
+}

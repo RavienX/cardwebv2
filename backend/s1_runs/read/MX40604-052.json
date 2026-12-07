@@ -1,0 +1,126 @@
+{
+ "mpn": "MX40604-052",
+ "date": "2026-11-15",
+ "rows": [
+  {
+   "url": "https://www.facebook.com/",
+   "domain": "facebook.com",
+   "status": "NOT A STORE",
+   "evidence": "",
+   "price": "",
+   "has_code": false,
+   "title": "Facebook",
+   "via": "tinyfish",
+   "found_in": "google shopping",
+   "sir": null
+  },
+  {
+   "url": "https://www.alpimodel.com/mtx/mx40604-052.html",
+   "domain": "alpimodel.com",
+   "status": "NOT AVAILABLE",
+   "evidence": "no price and no buy button (inferred)",
+   "price": "",
+   "has_code": true,
+   "title": "matrix-models Ferrari 500 Superfast 1965 (Light Blue Metallic) (1/43 scale model)",
+   "via": "tinyfish",
+   "found_in": "google shopping",
+   "sir": null
+  },
+  {
+   "url": "https://www.modellinoshop.it/en/auto-143/53349-matrix-mx40604-052-ferrari-500-superfast-1965-metblue-1-43-modellino.html",
+   "domain": "modellinoshop.it",
+   "status": "STOCK OUT",
+   "evidence": "out of stock; ",
+   "price": "90.87 EUR",
+   "has_code": true,
+   "title": "Matrix MX40604-052 FERRARI 500 SUPERFAST 1965 MET.BLUE 1:43 Modellino",
+   "via": "tinyfish",
+   "found_in": "google shopping",
+   "sir": null
+  },
+  {
+   "url": "https://modelcarstoo.com/product/ferrari-500-superfast-143-matrix/?srsltid=AYCX9vLMV7VpQsawhCDrOSQPWHFy3PfRIZLEif-TkvFxLerpbrUyvxPU",
+   "domain": "modelcarstoo.com",
+   "status": "GO",
+   "evidence": "in stock; ",
+   "price": "55.00 USD",
+   "has_code": true,
+   "title": "Ferrari 500 Superfast, 1:43 Matrix - Model Cars Too",
+   "via": "tinyfish",
+   "found_in": "google shopping",
+   "sir": null
+  },
+  {
+   "url": "https://ck-modelcars.de/nb/p-55985/",
+   "domain": "ck-modelcars.de",
+   "status": "NOT THE MODEL",
+   "evidence": "",
+   "price": "",
+   "has_code": false,
+   "title": "Ferrari 500 Superfast year 1965 blue metallic 1:43 Matrix",
+   "via": "tinyfish",
+   "found_in": "google shopping",
+   "sir": null
+  },
+  {
+   "url": "https://www.tacot.com/listings/ferrari-500-superfast-speciale-pininfarina-1965-red-matrix-95998-0",
+   "domain": "tacot.com",
+   "status": "NOT THE MODEL",
+   "evidence": "",
+   "price": "",
+   "has_code": false,
+   "title": "Ferrari - 500 Superfast Speciale Pininfarina 1965 - Matrix - 1/43 - Autos Miniatures Tacot",
+   "via": "tinyfish",
+   "found_in": "google shopping",
+   "sir": null
+  },
+  {
+   "url": "https://www.tacot.com/listings/ferrari-500-superfast-1965-grey-metal-matrix-96947-0",
+   "domain": "tacot.com",
+   "status": "NOT THE MODEL",
+   "evidence": "",
+   "price": "",
+   "has_code": false,
+   "title": "Ferrari - 500 Superfast 1965 - Matrix - 1/43 - Autos Miniatures Tacot",
+   "via": "tinyfish",
+   "found_in": "google shopping",
+   "sir": null
+  },
+  {
+   "url": "https://www.modellinoshop.it/it/auto-143/53349-matrix-mx40604-052-ferrari-500-superfast-1965-metblue-1-43-modellino.html",
+   "domain": "modellinoshop.it",
+   "status": "NOT AVAILABLE",
+   "evidence": "non disponibile; ",
+   "price": "90.87 EUR",
+   "has_code": true,
+   "title": "Matrix MX40604-052 FERRARI 500 SUPERFAST 1965 MET.BLUE 1:43 Modellino",
+   "via": "tinyfish",
+   "found_in": "google shopping",
+   "sir": null
+  },
+  {
+   "url": "https://www.minicarweb.fr/en/produit/ferrari-500-superfast-silver-matrix-1-43/",
+   "domain": "minicarweb.fr",
+   "status": "NOT THE MODEL",
+   "evidence": "",
+   "price": "",
+   "has_code": false,
+   "title": "Ferrari 500 Superfast silver (Matrix) 1:43 - Minicarweb",
+   "via": "tinyfish",
+   "found_in": "google shopping",
+   "sir": null
+  },
+  {
+   "url": "https://modelki.com.ua/avtomobili-legkovye/24556-1-43-ferrari-500-superfast-1965-goluboj-metallik.html",
+   "domain": "modelki.com.ua",
+   "status": "STOCK OUT",
+   "evidence": "нет в наличии",
+   "price": "",
+   "has_code": true,
+   "title": "1/43 Ferrari 500 Superfast 1965 голубой металлик ➝ Matrix ➝ Ferrari ➝ Модельки",
+   "via": "tinyfish",
+   "found_in": "google shopping",
+   "sir": null
+  }
+ ]
+}

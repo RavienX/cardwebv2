@@ -1,0 +1,33 @@
+[
+ {
+  "searched_at": "2026-10-29T13:48:00",
+  "listings": []
+ },
+ {
+  "searched_at": "2026-10-31T14:42:46",
+  "listings": [
+   {
+    "item": "v1|196719083226|0",
+    "seller": "stranger-tings",
+    "url": "https://www.ebay.co.uk/itm/196719083226?_skw=MX40604-053+1%3A43+Matrix+Ferrari+500+Superfast+1965&hash=item2dcd5efeda:g:W9MAAOSw1BdnCn5M",
+    "original": "103.99 GBP",
+    "usd": 139.34,
+    "status": "ACTIVE",
+    "located_in": "GB",
+    "coverage": "United Kingdom, Denmark, New Zealand, Guatemala, Fiji, Papua New Guinea, Solomon Islands, Sierra Leone, Anguilla, French Guiana, El Salvador, Gambia, Dominican Republic, Malaysia, Cameroon, Guyana, Taiwan, Azerbaijan Republic, Poland, Macau, Georgia, Oman, Suriname, Tonga, United Arab Emirates, Kenya, Argentina, New Caledonia, San Marino, Guinea-Bissau, Armenia, Alaska/Hawaii, APO/FPO, American Samoa, Micronesia, Guam, Marshall Islands, Palau, Puerto Rico, Virgin Islands (U.S.), United States, Bhutan, Eritrea, Senegal, Togo, Saint Kitts-Nevis, Morocco, Ireland, Qatar, Burundi, Saint Vincent and the Grenadines, Netherlands, Slovakia, Slovenia, Equatorial Guinea, Thailand, Mauritania, Belize, Philippines, Aruba, Democratic Republic of the Congo, Republic of the Congo, French Polynesia, Sweden, Colombia, Spain, Iceland, Estonia, Macedonia, Belgium, Kuwait, Israel, Liechtenstein, Benin, Algeria, Bermuda, Montserrat, Zambia, South Korea, Vanuatu, Antigua and Barbuda, Ecuador, Italy, Swaziland, Albania, Ethiopia, Monaco, Niger, Tanzania, Pakistan, Burkina Faso, Panama, Singapore, Kyrgyzstan, Ghana, Switzerland, Djibouti, Reunion, Chile, China, Cape Verde Islands, Moldova, Mali, Martinique, Botswana, Republic of Croatia, Madagascar, Cambodia, Indonesia, Portugal, Malta, Tajikistan, Vietnam, Cayman Islands, Paraguay, Lebanon, Cyprus, Seychelles, Liberia, Rwanda, Bangladesh, Bolivia, Maldives, Australia, Austria, Gibraltar, Sri Lanka, Hong Kong, Central African Republic, Gabon Republic, Lesotho, Nigeria, Zimbabwe, Mauritius, Saint Lucia, Bulgaria, Jordan, Guinea, Czech Republic, Norway, Canada, Côte d'Ivoire (Ivory Coast), Turks and Caicos Islands, Chad, Kiribati, Andorra, Turkmenistan, Grenada, Greece, Romania, Costa Rica, Haiti, India, Greenland, Mexico, Serbia, Kazakhstan, Montenegro, Saudi Arabia, Japan, Nepal, Lithuania, Bahamas, Bahrain, Trinidad and Tobago, Malawi, Bosnia and Herzegovina, Hungary, Angola, Nicaragua, Finland, Tunisia, Luxembourg, Uganda, Turkey, Brazil, Barbados, France, Germany, Latvia, Egypt, Jamaica, Mozambique, Namibia, Peru, South Africa, Brunei Darussalam, Honduras, some excludes",
+    "returns": "30 calendar days"
+   },
+   {
+    "item": "v1|880047041982|0",
+    "seller": "joingolott-0",
+    "url": "https://www.ebay.fr/itm/880047041982?_skw=Ferrari+500+Superfast&hash=itemcce6e42dbe:g:ZPYAAeSw0nBq3NEZ",
+    "original": "149.90 EUR",
+    "usd": 167.47,
+    "status": "ACTIVE",
+    "located_in": "FR",
+    "coverage": "Europe, some excludes",
+    "returns": "30 calendar days"
+   }
+  ]
+ }
+]

@@ -1,0 +1,78 @@
+{
+ "mpn": "MX50604-162",
+ "date": "2026-11-16",
+ "rows": [
+  {
+   "url": "https://pikabu.ru/story/143_matrix_1952_ferrari_342_america_roadster_by_vignale_13068529",
+   "domain": "pikabu.ru",
+   "status": "NOT THE MODEL",
+   "evidence": "",
+   "price": "",
+   "has_code": false,
+   "title": "1/43 Matrix 1952 Ferrari 342 America Roadster by Vignale",
+   "via": "tinyfish",
+   "found_in": "google shopping",
+   "sir": null
+  },
+  {
+   "url": "https://www.vendiloshop.it/en/1-43/731307-matrix-scale-models-mx50604-162-ferrari-342-america-vignale-roadster-1952-silver-1-43-diecast.html",
+   "domain": "vendiloshop.it",
+   "status": "STOCK OUT",
+   "evidence": "out of stock",
+   "price": "",
+   "has_code": true,
+   "title": "1/43MATRIX SCALE MODELS MX50604-162 FERRARI 342 AMERICA VIGNALE ROADSTER 1952 SILVER 1:43 Diecast - Vendiloshop",
+   "via": "tinyfish",
+   "found_in": "google shopping",
+   "sir": null
+  },
+  {
+   "url": "https://www.modellinoshop.it/en/auto-143/62093-matrix-scale-models-mx50604-162-ferrari-342-america-vignale-roadster-1952-silver-1-43-modellino.html",
+   "domain": "modellinoshop.it",
+   "status": "STOCK OUT",
+   "evidence": "out of stock; ",
+   "price": "119.39 EUR",
+   "has_code": true,
+   "title": "MATRIX SCALE MODELS MX50604-162 FERRARI 342 AMERICA VIGNALE ROADSTER 1952 SILVER 1:43 Modellino",
+   "via": "tinyfish",
+   "found_in": "google shopping",
+   "sir": null
+  },
+  {
+   "url": "https://www.tacot.com/listings/ferrari-342-america-roadster-vignale-1952-silver-metal-matrix-98310-0",
+   "domain": "tacot.com",
+   "status": "STOCK OUT",
+   "evidence": "article momentanément indisponible ou définivement épuisé.",
+   "price": "",
+   "has_code": true,
+   "title": "Ferrari - 342 America Roadster Vignale 1952 - Matrix - 1/43 - Autos Miniatures Tacot",
+   "via": "tinyfish",
+   "found_in": "google shopping",
+   "sir": null
+  },
+  {
+   "url": "https://www.alpimodel.com/mtx/mx50604-162.html",
+   "domain": "alpimodel.com",
+   "status": "NOT AVAILABLE",
+   "evidence": "no price and no buy button (inferred)",
+   "price": "",
+   "has_code": true,
+   "title": "matrix-models Ferrari 342 America Vignale Roadster 1952 (Silver) (1/43 scale model)",
+   "via": "tinyfish",
+   "found_in": "google shopping",
+   "sir": null
+  },
+  {
+   "url": "https://www.tacot.com/listings/ferrari-342-america-roadster-vignale-1952-white-dark-green-matrix-98309-0",
+   "domain": "tacot.com",
+   "status": "NOT THE MODEL",
+   "evidence": "",
+   "price": "",
+   "has_code": false,
+   "title": "Ferrari - 342 America Roadster Vignale 1952 - Matrix - 1/43 - Autos Miniatures Tacot",
+   "via": "tinyfish",
+   "found_in": "google shopping",
+   "sir": null
+  }
+ ]
+}

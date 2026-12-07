@@ -1,0 +1,443 @@
+{
+ "mpn": "MX40604-162",
+ "queries": [
+  "Matrix 1:43 MX40604-162",
+  "Matrix 1:43 MX40604-162 Ferrari 250 GT/E 2+2 Coupe Pininfarina 1960 (Red)"
+ ],
+ "date": "2026-11-02",
+ "results": [
+  {
+   "position": 1,
+   "site_name": "www.ebay.com",
+   "snippet": "Matrix Ferrari 250Gt 2+2 Coupe 1960 Red 1:43 MX40604-162 . Approx. $136.15 EUR 122.00 $7.81 shipping Import. Scale 1:43.",
+   "title": "Matrix Ferrari 250Gt 2+2 Coupe 1960 Red 1:43 MX40604- ...",
+   "url": "https://www.ebay.com/itm/144803275845",
+   "found_by": [
+    "B"
+   ],
+   "checks": {
+    "total": 9,
+    "found": 7,
+    "pct": 78,
+    "pct_ok": true,
+    "brand": true,
+    "code": true,
+    "color": true,
+    "scale": true,
+    "logic_ok": true,
+    "other_code": [],
+    "year_clash": false,
+    "product_ok": true
+   }
+  },
+  {
+   "position": 1,
+   "site_name": "www.ebay.com",
+   "snippet": "Black and gray 1/43 scale box featuring a red Ferrari 250 GT/E. 1/43 FERRARI 250 GT/E 2+2 COUPE PININFARINA 1960 RED MATRIX MX40604-162 NO BBR. BIRAM SCALE ...",
+   "title": "1/43 FERRARI 250 GT/E 2+2 COUPE PININFARINA 1960 ...",
+   "url": "https://www.ebay.com/itm/267338495841",
+   "found_by": [
+    "C"
+   ],
+   "checks": {
+    "total": 9,
+    "found": 9,
+    "pct": 100,
+    "pct_ok": true,
+    "brand": true,
+    "code": true,
+    "color": true,
+    "scale": true,
+    "logic_ok": true,
+    "other_code": [],
+    "year_clash": false,
+    "product_ok": true
+   }
+  },
+  {
+   "position": 2,
+   "site_name": "www.ebay.com",
+   "snippet": "Matrix Ferrari 250Gt 2+2 Coupe 1960 Red 1:43 MX40604 - 162 . Brand New · Matrix . $142.00. $9.00 shipping. Read more",
+   "title": "Matrix Ferrari Diecast Cars, Trucks & Vans for sale",
+   "url": "https://www.ebay.com/b/Matrix-Ferrari-Diecast-Cars-Trucks-Vans/180273/bn_107566856",
+   "found_by": [
+    "B"
+   ],
+   "checks": {
+    "total": 9,
+    "found": 7,
+    "pct": 78,
+    "pct_ok": true,
+    "brand": true,
+    "code": true,
+    "color": true,
+    "scale": true,
+    "logic_ok": true,
+    "other_code": [],
+    "year_clash": false,
+    "product_ok": true
+   }
+  },
+  {
+   "position": 2,
+   "site_name": "touring-modelcars.com",
+   "snippet": "Ferrari 250 GT/E 2+2 Coupe Pininfarina 1960 - red 1:43. Ref: MX40604-162. €79,95 €109,95. /. Tax included. Shipping calculated at checkout.",
+   "title": "Ferrari 250 GT/E 2+2 Coupe Pininfarina 1960 - red 1:43",
+   "url": "https://touring-modelcars.com/en/products/ferrari-250gt-e-2-2-coupe-pininf-red-60",
+   "found_by": [
+    "C"
+   ],
+   "checks": {
+    "total": 9,
+    "found": 8,
+    "pct": 89,
+    "pct_ok": true,
+    "brand": false,
+    "code": true,
+    "color": true,
+    "scale": true,
+    "logic_ok": false,
+    "other_code": [],
+    "year_clash": false,
+    "product_ok": false
+   }
+  },
+  {
+   "position": 3,
+   "site_name": "www.empik.com",
+   "snippet": "Nazwa: Ferrari 250Gt 2+2 Coupe 1960 Red . Producent: MATRIX. Numer id: MX40604-162. Skala: 1/43. Opis: Model wykonany z żywicy, w zestawie mamy gablotke oraz ... Read more",
+   "title": "Matrix Ferrari 250Gt 2+2 Coupe 1960 Red 1:43 Mx40604- ...",
+   "url": "https://www.empik.com/matrix-ferrari-250gt-2-2-coupe-1960-red-1-43-mx40604-162-matrix,p1453973064,zabawki-p",
+   "found_by": [
+    "B"
+   ],
+   "checks": {
+    "total": 9,
+    "found": 7,
+    "pct": 78,
+    "pct_ok": true,
+    "brand": true,
+    "code": true,
+    "color": true,
+    "scale": true,
+    "logic_ok": true,
+    "other_code": [],
+    "year_clash": false,
+    "product_ok": true
+   }
+  },
+  {
+   "position": 3,
+   "site_name": "livecarmodel.com",
+   "snippet": "... Red Bull · Renault · Reynard · Sahara Force India · Sauber Petronas · Scuderia · Shadow ... MX40604-162; Weight: 1.00 LBS; Shipping: Calculated at Checkout.",
+   "title": "1/43 Matrix 1960 Ferrari 250 GT/E 2+2 Coupe Pininfarina ( ...",
+   "url": "https://livecarmodel.com/products/1-43-matrix-1960-ferrari-250-gt-e-2-2-coupe-pininfarina-red-car-model.html?srsltid=AYCX9vJwIMVZTDpfHLwCJwwJcls8XVnKVfiAXNy1rQ_8OVSRSLZBSKX2",
+   "found_by": [
+    "C"
+   ],
+   "checks": {
+    "total": 9,
+    "found": 9,
+    "pct": 100,
+    "pct_ok": true,
+    "brand": true,
+    "code": true,
+    "color": true,
+    "scale": true,
+    "logic_ok": true,
+    "other_code": [],
+    "year_clash": false,
+    "product_ok": true
+   }
+  },
+  {
+   "date": "Jun 11, 2022",
+   "position": 4,
+   "site_name": "diecastsociety.com",
+   "snippet": "Jun 11, 2022 — A slew of new material is upcoming from Matrix Scale Models, all here are noted as 1:43 scale. ... MX40604 - 162 – Ferrari 250GT 2+2 coupe 1960, Red Read more",
+   "title": "Matrix Scale Models August - September New Releases!",
+   "url": "https://diecastsociety.com/matrix-scale-models-august-september-new-releases/",
+   "found_by": [
+    "B"
+   ],
+   "checks": {
+    "total": 9,
+    "found": 7,
+    "pct": 78,
+    "pct_ok": true,
+    "brand": true,
+    "code": true,
+    "color": true,
+    "scale": true,
+    "logic_ok": true,
+    "other_code": [],
+    "year_clash": false,
+    "product_ok": true
+   }
+  },
+  {
+   "position": 4,
+   "site_name": "www.ebay.co.uk",
+   "snippet": "Ferrari 250 GTE 2+2 Coupe Pininfarina 1960 Red Matrix 1:43 MX40604-162 ; Vehicle Make. Ferrari ; Est. delivery. Tue, 14 Jul - Tue, 21 Jul. From Corent, France.",
+   "title": "Ferrari 250 GTE 2+2 Coupe Pininfarina 1960 Red Matrix 1: ...",
+   "url": "https://www.ebay.co.uk/itm/366445569234",
+   "found_by": [
+    "C"
+   ],
+   "checks": {
+    "total": 9,
+    "found": 8,
+    "pct": 89,
+    "pct_ok": true,
+    "brand": true,
+    "code": true,
+    "color": true,
+    "scale": true,
+    "logic_ok": true,
+    "other_code": [],
+    "year_clash": false,
+    "product_ok": true
+   }
+  },
+  {
+   "position": 5,
+   "site_name": "www.diecastlegends.com",
+   "snippet": "Matrix Range Rover P38 1994-2002 - Alveston Red 1:43 model car (MX41208043) ... Matrix Range Rover P38 1994-2002 - Oslo Blue 1:43 model car (MX41208042). Read more",
+   "title": "Matrix",
+   "url": "https://www.diecastlegends.com/brands/matrix",
+   "found_by": [
+    "B"
+   ],
+   "checks": {
+    "total": 9,
+    "found": 3,
+    "pct": 33,
+    "pct_ok": false,
+    "brand": true,
+    "code": false,
+    "color": true,
+    "scale": true,
+    "logic_ok": true,
+    "other_code": [],
+    "year_clash": true,
+    "product_ok": false
+   }
+  },
+  {
+   "position": 5,
+   "site_name": "www.alldiecast.us",
+   "snippet": "Product number : Ferrari 250 MX 40604-161 · Type of diecast car : diecast already assembled. The diecast cars present on this site are 99% metal. · Scale : 1/43",
+   "title": "Ferrari 250 GT /E 2+2 Coupe Pininfarina d 1960 1/43 Matrix",
+   "url": "https://www.alldiecast.us/ferrari/p/133713-ferrari-250-gt-matrix-e-2-2-coupe-pininfarina-d-1960.html",
+   "found_by": [
+    "C"
+   ],
+   "checks": {
+    "total": 9,
+    "found": 7,
+    "pct": 78,
+    "pct_ok": true,
+    "brand": true,
+    "code": false,
+    "color": false,
+    "scale": true,
+    "logic_ok": false,
+    "other_code": [],
+    "year_clash": false,
+    "product_ok": false
+   }
+  },
+  {
+   "position": 6,
+   "site_name": "www.facebook.com",
+   "snippet": "Welcome to the Facebook site of Matrix Scale Models. We create modelcars for collectors. Public In stock: 1:43 MX40108-183 … 1:43 MX40102-142 Romeo",
+   "title": "Matrix Scale Models",
+   "url": "https://www.facebook.com/p/Matrix-Scale-Models-100083031437606/",
+   "found_by": [
+    "B"
+   ],
+   "checks": {
+    "total": 9,
+    "found": 2,
+    "pct": 22,
+    "pct_ok": false,
+    "brand": true,
+    "code": false,
+    "color": false,
+    "scale": true,
+    "logic_ok": false,
+    "other_code": [],
+    "year_clash": false,
+    "product_ok": false
+   }
+  },
+  {
+   "position": 6,
+   "site_name": "www.ferrari.com",
+   "snippet": "This model featured four speeds plus overdrive. The Pininfarina bodywork combined the results of the latest studies on aerodynamics with extremely elegant lines ...",
+   "title": "Ferrari 250 GT 2+2 (1960)",
+   "url": "https://www.ferrari.com/en-EN/auto/250-gt-2-2",
+   "found_by": [
+    "C"
+   ],
+   "checks": {
+    "total": 9,
+    "found": 3,
+    "pct": 33,
+    "pct_ok": false,
+    "brand": false,
+    "code": false,
+    "color": false,
+    "scale": false,
+    "logic_ok": false,
+    "other_code": [],
+    "year_clash": false,
+    "product_ok": false
+   }
+  },
+  {
+   "position": 7,
+   "site_name": "allegro.pl",
+   "snippet": "Kup Matrix Ferrari 250gt 2 w kategorii Modele samochodów skala 1:43 na Allegro - Najlepsze oferty na największej platformie handlowej.",
+   "title": "Matrix Ferrari 250gt 2 - Modele samochodów skala 1:43",
+   "url": "https://allegro.pl/kategoria/samochody-skala-1-43-11734?string=matrix%20ferrari%20250gt%202&srsltid=AYCX9vI7CEBScIu8DitE5-3OBmhG3OljQC4B12T9xrQ9H-WcQ-g5HYjv",
+   "found_by": [
+    "B"
+   ],
+   "checks": {
+    "total": 9,
+    "found": 3,
+    "pct": 33,
+    "pct_ok": false,
+    "brand": true,
+    "code": false,
+    "color": false,
+    "scale": true,
+    "logic_ok": false,
+    "other_code": [],
+    "year_clash": false,
+    "product_ok": false
+   }
+  },
+  {
+   "position": 7,
+   "site_name": "www.supercars.net",
+   "snippet": "1962 Ferrari 250 GTE 2+2 · 1962 Ferrari 250 GTE série III coupé Pininfarina – sold for €166,790. Delivered new in Italy by Parauto ...",
+   "title": "Ferrari 250 GTE 2+2 - The Ultimate Guide",
+   "url": "https://www.supercars.net/blog/1962-ferrari-250-gte-22/",
+   "found_by": [
+    "C"
+   ],
+   "checks": {
+    "total": 9,
+    "found": 2,
+    "pct": 22,
+    "pct_ok": false,
+    "brand": false,
+    "code": false,
+    "color": false,
+    "scale": false,
+    "logic_ok": false,
+    "other_code": [],
+    "year_clash": true,
+    "product_ok": false
+   }
+  },
+  {
+   "position": 8,
+   "site_name": "model-universe.com",
+   "snippet": "Shop Matrix Scale Models: limited edition 1:43 and 1:18 resin classics , from pre-war coachbuilt cars to MG, Aston Martin and Range Rover.",
+   "title": "Matrix Scale Models | 1:43 & 1:18 Resin Classic Cars",
+   "url": "https://model-universe.com/product-category/brand/matrix-scale-models/",
+   "found_by": [
+    "B"
+   ],
+   "checks": {
+    "total": 9,
+    "found": 2,
+    "pct": 22,
+    "pct_ok": false,
+    "brand": true,
+    "code": false,
+    "color": false,
+    "scale": true,
+    "logic_ok": false,
+    "other_code": [],
+    "year_clash": false,
+    "product_ok": false
+   }
+  },
+  {
+   "position": 8,
+   "site_name": "rmsothebys.com",
+   "snippet": "The most evolved iteration of Ferrari's first true 2+2 grand tourer · Retains numbers-matching engine, transmission, and differential per accompanying Massini ...",
+   "title": "1963 Ferrari 250 GTE 2+2 Series III by Pininfarina",
+   "url": "https://rmsothebys.com/auctions/az22/lots/r0005-1963-ferrari-250-gte-22-series-iii-by-pininfarina/",
+   "found_by": [
+    "C"
+   ],
+   "checks": {
+    "total": 9,
+    "found": 2,
+    "pct": 22,
+    "pct_ok": false,
+    "brand": false,
+    "code": false,
+    "color": false,
+    "scale": false,
+    "logic_ok": false,
+    "other_code": [],
+    "year_clash": true,
+    "product_ok": false
+   }
+  },
+  {
+   "position": 9,
+   "site_name": "www.classic.com",
+   "snippet": "There are 7 Ferrari 250 GT/E 2+2 for sale right now - Follow the Market and get notified with new listings and sale prices.",
+   "title": "Ferrari 250 GT/E 2+2 Market",
+   "url": "https://www.classic.com/m/ferrari/250/gte-22/",
+   "found_by": [
+    "C"
+   ],
+   "checks": {
+    "total": 9,
+    "found": 3,
+    "pct": 33,
+    "pct_ok": false,
+    "brand": false,
+    "code": false,
+    "color": false,
+    "scale": false,
+    "logic_ok": false,
+    "other_code": [],
+    "year_clash": false,
+    "product_ok": false
+   }
+  },
+  {
+   "position": 10,
+   "site_name": "diecastmodelcentre.co.uk",
+   "snippet": "Buy the Ferrari 250GT/E 2+2 Coupe Pininfarina Silver 1960 1:43 Scale Matrix Resin Model Car by Matrix for £ 117.99 at Diecast Model Centre.",
+   "title": "Ferrari 250GT/E 2+2 Coupe Pininfarina Silver 1960 1:43 ...",
+   "url": "https://diecastmodelcentre.co.uk/products/ferrari-250gt-e-2-2-coupe-pininfarina-silver-1960-1-43-scale-matrix-resin-model-car?srsltid=AYCX9vL0V2xrp9H-lQwTaMkvP7L3DcpB8ZTNk8Sk-sTsvUdZaE-ZEUPz",
+   "found_by": [
+    "C"
+   ],
+   "checks": {
+    "total": 9,
+    "found": 5,
+    "pct": 56,
+    "pct_ok": false,
+    "brand": true,
+    "code": false,
+    "color": false,
+    "scale": true,
+    "logic_ok": false,
+    "other_code": [],
+    "year_clash": false,
+    "product_ok": false
+   }
+  }
+ ]
+}

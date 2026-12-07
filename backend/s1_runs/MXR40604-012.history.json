@@ -1,0 +1,89 @@
+[
+ {
+  "searched_at": "2026-10-29T14:03:02",
+  "listings": [
+   {
+    "item": "v1|283466892129|0",
+    "seller": "alpimodel",
+    "url": "https://www.ebay.com/itm/283466892129?_skw=MXR40604-012+1%3A43&hash=item41fff18361:g:PIwAAOSw5e9cxr0d",
+    "original": "103.62 USD",
+    "usd": 103.62,
+    "status": "ACTIVE",
+    "located_in": "IT",
+    "coverage": "Worldwide, some excludes",
+    "returns": "14 calendar days"
+   },
+   {
+    "item": "v1|155081725815|0",
+    "seller": "traxmodels",
+    "url": "https://www.ebay.com/itm/155081725815?_skw=MXR40604-012+1%3A43&hash=item241b975777:g:5ZMAAOSwFstca-F1",
+    "original": "253.20 USD",
+    "usd": 253.2,
+    "status": "ACTIVE",
+    "located_in": "GB",
+    "coverage": "Worldwide, some excludes",
+    "returns": "No returns"
+   }
+  ]
+ },
+ {
+  "searched_at": "2026-10-31T15:50:33",
+  "listings": [
+   {
+    "item": "v1|283466892129|0",
+    "seller": "alpimodel",
+    "url": "https://www.ebay.com/itm/283466892129?_skw=MXR40604-012+1%3A43&hash=item41fff18361:g:PIwAAOSw5e9cxr0d",
+    "original": "103.68 USD",
+    "usd": 103.68,
+    "status": "ACTIVE",
+    "located_in": "IT",
+    "coverage": "Worldwide, some excludes",
+    "returns": "14 calendar days"
+   },
+   {
+    "item": "v1|155081725815|0",
+    "seller": "traxmodels",
+    "url": "https://www.ebay.com/itm/155081725815?_skw=MXR40604-012+1%3A43&hash=item241b975777:g:5ZMAAOSwFstca-F1",
+    "original": "254.42 USD",
+    "usd": 254.42,
+    "status": "ACTIVE",
+    "located_in": "GB",
+    "coverage": "Worldwide, some excludes",
+    "returns": "No returns"
+   },
+   {
+    "item": "v1|355227413826|0",
+    "seller": "hooked-on-models",
+    "url": "https://www.ebay.co.uk/itm/355227413826?_skw=MXR40604-012+1%3A43&hash=item52b5342d42:g:hbYAAOSw6GBlYRG~",
+    "original": "79.99 GBP",
+    "usd": 107.18,
+    "status": "ACTIVE",
+    "located_in": "GB",
+    "coverage": "United Kingdom, some excludes",
+    "returns": "14 calendar days"
+   },
+   {
+    "item": "v1|206476978489|0",
+    "seller": "vielzubillig123",
+    "url": "https://www.ebay.de/itm/206476978489?_skw=MXR40604-012+1%3A43&hash=item3012fca939:g:~GsAAeSw10tqPstc",
+    "original": "119.95 EUR",
+    "usd": 134.01,
+    "status": "ACTIVE",
+    "located_in": "DE",
+    "coverage": "Großbritannien, Schweiz, Europäische Union, some excludes",
+    "returns": "No returns"
+   },
+   {
+    "item": "v1|820135339296|0",
+    "seller": "mavabo-modelcars",
+    "url": "https://www.ebay.de/itm/820135339296?_skw=MXR40604-012+1%3A43&hash=itembef3e02520:g:UjEAAeSwSytqhIJN",
+    "original": "84.95 EUR",
+    "usd": 94.91,
+    "status": "ACTIVE",
+    "located_in": "DE",
+    "coverage": "Europäische Union, some excludes",
+    "returns": "14 calendar days"
+   }
+  ]
+ }
+]

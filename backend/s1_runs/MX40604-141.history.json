@@ -1,0 +1,67 @@
+[
+ {
+  "searched_at": "2026-10-29T13:51:34",
+  "listings": [
+   {
+    "item": "v1|236361800756|0",
+    "seller": "collect-world-sarl",
+    "url": "https://www.ebay.com/itm/236361800756?_skw=Ferrari+456+Venice&hash=item370842dc34:g:UdgAAeSwusNqVxFG",
+    "original": "150.11 USD",
+    "usd": 150.11,
+    "status": "ACTIVE",
+    "located_in": "FR",
+    "coverage": "Asia, Australia, Americas, some excludes",
+    "returns": "30 calendar days"
+   },
+   {
+    "item": "v1|176900544331|0",
+    "seller": "marketoy",
+    "url": "https://www.ebay.com/itm/176900544331?_skw=Ferrari+456+Venice&hash=item293018174b:g:q68AAeSw3QFqVUnq",
+    "original": "129.92 USD",
+    "usd": 129.92,
+    "status": "ACTIVE",
+    "located_in": "FR",
+    "coverage": "Worldwide, some excludes",
+    "returns": "60 calendar days"
+   }
+  ]
+ },
+ {
+  "searched_at": "2026-10-31T14:58:27",
+  "listings": [
+   {
+    "item": "v1|236361800756|0",
+    "seller": "collect-world-sarl",
+    "url": "https://www.ebay.com/itm/236361800756?_skw=Ferrari+456+Venice&hash=item370842dc34:g:UdgAAeSwusNqVxFG",
+    "original": "150.11 USD",
+    "usd": 150.11,
+    "status": "ACTIVE",
+    "located_in": "FR",
+    "coverage": "Asia, Australia, Americas, some excludes",
+    "returns": "30 calendar days"
+   },
+   {
+    "item": "v1|176900544331|0",
+    "seller": "marketoy",
+    "url": "https://www.ebay.com/itm/176900544331?_skw=Ferrari+456+Venice&hash=item293018174b:g:q68AAeSw3QFqVUnq",
+    "original": "130.55 USD",
+    "usd": 130.55,
+    "status": "ACTIVE",
+    "located_in": "FR",
+    "coverage": "Worldwide, some excludes",
+    "returns": "60 calendar days"
+   },
+   {
+    "item": "v1|336077856513|0",
+    "seller": "collect-world-sarl",
+    "url": "https://www.ebay.co.uk/itm/336077856513?_skw=Ferrari+456+Venice&hash=item4e3fcd1f01:g:99oAAeSw~LpqVgPT&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7nUvxAvE0s9Ns8lC0mEIl8BOa1IIY1cTkplfCu1nxIobYd8x33pfQc8Rma2sQdCWXYnE1TeJu2UteBBbc5HHoSpRP%2BOa2OpP8eaJlBivWHh09ffIXUiMUUpfA15SHPBWqK%2BxpGBLIOxLY9ty2tlA6j2MRbDCUktbvUn%2B7ZfsMDz5pvo735AqdydWyrOrtfsS1hpC%2F6uQ2TGe8K497Pw4MUiRYi27xwxz%2BweCeLpp03gDopdak8%2FLPvISaG01WUK7AmTOd6cL9W6j8CibF1MvUmN6icbFxSq9mf1A2Jr66zLVg%3D%3D",
+    "original": "123.70 GBP",
+    "usd": 165.74,
+    "status": "ACTIVE",
+    "located_in": "FR",
+    "coverage": "Europe, Americas, Asia, Australia, some excludes",
+    "returns": "60 calendar days"
+   }
+  ]
+ }
+]

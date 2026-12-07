@@ -1,0 +1,45 @@
+[
+ {
+  "searched_at": "2026-10-29T13:47:38",
+  "listings": [
+   {
+    "item": "v1|336703612495|0",
+    "seller": "dfws57",
+    "url": "https://www.ebay.com/itm/336703612495?_skw=MX40604-051+1%3A43&hash=item4e6519664f:g:vtwAAeSwLQFqYa~p",
+    "original": "300.00 USD",
+    "usd": 300.0,
+    "status": "ACTIVE",
+    "located_in": "MY",
+    "coverage": "Worldwide, some excludes",
+    "returns": "30 calendar days"
+   }
+  ]
+ },
+ {
+  "searched_at": "2026-10-31T14:40:56",
+  "listings": [
+   {
+    "item": "v1|336703612495|0",
+    "seller": "dfws57",
+    "url": "https://www.ebay.com/itm/336703612495?_skw=MX40604-051+1%3A43&hash=item4e6519664f:g:vtwAAeSwLQFqYa~p",
+    "original": "300.00 USD",
+    "usd": 300.0,
+    "status": "ACTIVE",
+    "located_in": "MY",
+    "coverage": "Worldwide, some excludes",
+    "returns": "30 calendar days"
+   },
+   {
+    "item": "v1|336705107505|0",
+    "seller": "dfws57",
+    "url": "https://www.ebay.it/itm/336705107505?_skw=MX40604-051+1%3A43&hash=item4e65303631:g:vtwAAeSwLQFqYa~p",
+    "original": "267.48 EUR",
+    "usd": 298.83,
+    "status": "ACTIVE",
+    "located_in": "MY",
+    "coverage": "Italia, some excludes",
+    "returns": "30 calendar days"
+   }
+  ]
+ }
+]
