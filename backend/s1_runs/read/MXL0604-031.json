@@ -1,0 +1,42 @@
+{
+ "mpn": "MXL0604-031",
+ "date": "2026-12-03",
+ "rows": [
+  {
+   "url": "https://www.tacot.com/listings/ferrari-250-gt-coupe-pininfarina-1958-silver-metal-black-top-matrix-89443-0",
+   "domain": "tacot.com",
+   "status": "STOCK OUT",
+   "evidence": "article définitivement épuisé.",
+   "price": "",
+   "has_code": true,
+   "title": "Ferrari - 250 GT Coupé Pininfarina 1958 - Matrix - 1/18 - Autos Miniatures Tacot",
+   "via": "tinyfish",
+   "found_in": "google shopping",
+   "sir": null
+  },
+  {
+   "url": "https://www.facebook.com/",
+   "domain": "facebook.com",
+   "status": "NOT A STORE",
+   "evidence": "",
+   "price": "",
+   "has_code": false,
+   "title": "Facebook - log in or sign up",
+   "via": "tinyfish",
+   "found_in": "google shopping",
+   "sir": null
+  },
+  {
+   "url": "https://diecastsociety.com/matrix-scale-models-new-ferrari-250-gt-coupe-pininfarina/",
+   "domain": "diecastsociety.com",
+   "status": "NOT A STORE",
+   "evidence": "",
+   "price": "",
+   "has_code": true,
+   "title": "Matrix Scale Models New Ferrari 250 GT Coupe Pininfarina • DiecastSociety.com",
+   "via": "tinyfish",
+   "found_in": "google shopping",
+   "sir": null
+  }
+ ]
+}

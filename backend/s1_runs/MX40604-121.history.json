@@ -1,0 +1,44 @@
+[
+ {
+  "searched_at": "2026-10-29T13:51:19",
+  "listings": []
+ },
+ {
+  "searched_at": "2026-10-31T14:57:31",
+  "listings": [
+   {
+    "item": "v1|387270297532|0",
+    "seller": "bmt-21",
+    "url": "https://www.ebay.co.uk/itm/387270297532?_skw=MX40604-121+1%3A43&hash=item5a2b1bc7bc:g:dOcAAOSwBLFmsiuQ",
+    "original": "91.63 GBP",
+    "usd": 122.77,
+    "status": "ACTIVE",
+    "located_in": "FR",
+    "coverage": "Worldwide, some excludes",
+    "returns": "30 calendar days"
+   },
+   {
+    "item": "v1|388028060263|0",
+    "seller": "bmt-21",
+    "url": "https://www.ebay.co.uk/itm/388028060263?_skw=MX40604-121+1%3A43&hash=item5a58465267:g:dOcAAOSwBLFmsiuQ",
+    "original": "103.73 GBP",
+    "usd": 138.99,
+    "status": "ACTIVE",
+    "located_in": "FR",
+    "coverage": "Asia, Europe, Americas, some excludes",
+    "returns": "30 calendar days"
+   },
+   {
+    "item": "v1|388030003446|0",
+    "seller": "bmt-21",
+    "url": "https://www.ebay.de/itm/388030003446?_skw=MX40604-121+1%3A43&hash=item5a5863f8f6:g:dOcAAOSwBLFmsiuQ",
+    "original": "109.95 EUR",
+    "usd": 122.84,
+    "status": "ACTIVE",
+    "located_in": "FR",
+    "coverage": "Europa, some excludes",
+    "returns": "30 calendar days"
+   }
+  ]
+ }
+]

@@ -1,0 +1,42 @@
+{
+ "mpn": "MXL0604-021",
+ "date": "2026-11-13",
+ "rows": [
+  {
+   "url": "https://www.tacot.com/listings/ferrari-250-gt-berlinetta-swb-proto-1960-white-silver-matrix-97784-0",
+   "domain": "tacot.com",
+   "status": "NOT THE MODEL",
+   "evidence": "",
+   "price": "",
+   "has_code": false,
+   "title": "Ferrari - 250 GT Berlinetta SWB Proto 1960 - Matrix - 1/18 - Autos Miniatures Tacot",
+   "via": "tinyfish",
+   "found_in": "google shopping",
+   "sir": null
+  },
+  {
+   "url": "https://www.eautomobilia.com/product/01mtxl0604-161/ferrari-250-gt-cabriolet-series-2-1960-red-matrix-1-18-diecast-resin",
+   "domain": "eautomobilia.com",
+   "status": "NOT THE MODEL",
+   "evidence": "",
+   "price": "",
+   "has_code": false,
+   "title": "Ferrari 250 GT Cabriolet series 2 1960 red Matrix 1:18 Diecast Resin  | eAutomobilia the online division of Wilkinson's Automobilia",
+   "via": "tinyfish",
+   "found_in": "google shopping",
+   "sir": null
+  },
+  {
+   "url": "https://www.alpimodel.com/it/matrix-models/mxl0604-021-ferrari-250-gt-berlinetta-competizione-prototipo-1960-silver--1-18/",
+   "domain": "alpimodel.com",
+   "status": "NOT AVAILABLE",
+   "evidence": "no price and no buy button (inferred)",
+   "price": "",
+   "has_code": true,
+   "title": "MATRIX-MODELS MXL0604-021 Ferrari 250 GT Berlinetta Competizione Prototipo 1960 (Silver)  1/18",
+   "via": "tinyfish",
+   "found_in": "google shopping",
+   "sir": null
+  }
+ ]
+}

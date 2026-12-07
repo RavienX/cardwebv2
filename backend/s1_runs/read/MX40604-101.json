@@ -1,0 +1,54 @@
+{
+ "mpn": "MX40604-101",
+ "date": "2026-11-16",
+ "rows": [
+  {
+   "url": "https://www.tacot.com/listings/ferrari-250-gt-berlinetta-swb-proto-1960-silver-metal-matrix-98053-0",
+   "domain": "tacot.com",
+   "status": "GO",
+   "evidence": "en stock; ",
+   "price": "139.95 EUR",
+   "has_code": true,
+   "title": "Ferrari - 250 GT Berlinetta SWB Proto 1960 - Matrix - 1/43 - Autos Miniatures Tacot",
+   "via": "tinyfish",
+   "found_in": "google shopping",
+   "sir": null
+  },
+  {
+   "url": "https://www.rmtoys.co.uk/products/matrix-1-43-scale-mx40604-101-1960-ferrari-250gt-comp-prototype-met-silver?srsltid=AYCX9vKrpLplgj08a2zDRI376rSGtLYWY7S3wII6E6iQwgfj8lx0_5A5",
+   "domain": "rmtoys.co.uk",
+   "status": "NOT AVAILABLE",
+   "evidence": "no price and no buy button (inferred)",
+   "price": "",
+   "has_code": true,
+   "title": "Matrix 1/43 Scale MX40604-101 - 1960 Ferrari 250GT Comp Prototype - Met Silver",
+   "via": "tinyfish",
+   "found_in": "google shopping",
+   "sir": null
+  },
+  {
+   "url": "https://www.minicarweb.fr/en/produit/ferrari-250-gt-berlinetta-bertone-1960-silver-matrix-1-43/",
+   "domain": "minicarweb.fr",
+   "status": "LISTING PAGE",
+   "evidence": "",
+   "price": "",
+   "has_code": false,
+   "title": "Ferrari 250 GT berlinetta Bertone silver (Matrix) 1:43 - Minicarweb",
+   "via": "tinyfish",
+   "found_in": "google shopping",
+   "sir": null
+  },
+  {
+   "url": "https://www.tacot.com/listings/ferrari-250-gt-berlinetta-swb-proto-1960-red-matrix-98054-0",
+   "domain": "tacot.com",
+   "status": "NOT THE MODEL",
+   "evidence": "",
+   "price": "",
+   "has_code": false,
+   "title": "Ferrari - 250 GT Berlinetta SWB Proto 1960 - Matrix - 1/43 - Autos Miniatures Tacot",
+   "via": "tinyfish",
+   "found_in": "google shopping",
+   "sir": null
+  }
+ ]
+}

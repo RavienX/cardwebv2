@@ -1,0 +1,13 @@
+# Render blueprint: one Docker service serves the website + API. Secrets are filled in the dashboard, never here.
+services:
+  - type: web
+    name: modid
+    runtime: docker
+    healthCheckPath: /api/health
+    envVars:
+      - key: MONGO_URL      # read-only Atlas connection string
+        sync: false
+      - key: SITE_URL       # public address, e.g. https://modid.onrender.com (canonical links + sitemap)
+        sync: false
+      - key: CLICKS_DB
+        value: card_web

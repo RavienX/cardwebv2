@@ -1,0 +1,133 @@
+[
+ {
+  "searched_at": "2026-10-29T13:50:29",
+  "listings": [
+   {
+    "item": "v1|177252121627|0",
+    "seller": "topcollection1111",
+    "url": "https://www.ebay.com/itm/177252121627?_skw=MX40604-102+1%3A43&hash=item29450cbc1b:g:wYEAAOSwtZVi0E0f",
+    "original": "149.34 USD",
+    "usd": 149.34,
+    "status": "ACTIVE",
+    "located_in": "GR",
+    "coverage": "Worldwide, some excludes",
+    "returns": "14 calendar days"
+   }
+  ]
+ },
+ {
+  "searched_at": "2026-10-31T14:53:42",
+  "listings": [
+   {
+    "item": "v1|177252121627|0",
+    "seller": "topcollection1111",
+    "url": "https://www.ebay.com/itm/177252121627?_skw=MX40604-102+1%3A43&hash=item29450cbc1b:g:wYEAAOSwtZVi0E0f",
+    "original": "149.34 USD",
+    "usd": 149.34,
+    "status": "ACTIVE",
+    "located_in": "GR",
+    "coverage": "Worldwide, some excludes",
+    "returns": "14 calendar days"
+   },
+   {
+    "item": "v1|406031016620|0",
+    "seller": "topcollection1111",
+    "url": "https://www.ebay.co.uk/itm/406031016620?_skw=MX40604-102+1%3A43&hash=item5e8955a2ac:g:wYEAAOSwtZVi0E0f",
+    "original": "135.62 GBP",
+    "usd": 181.72,
+    "status": "ACTIVE",
+    "located_in": "GR",
+    "coverage": "Europe, some excludes",
+    "returns": "14 calendar days"
+   },
+   {
+    "item": "v1|406036013380|0",
+    "seller": "topcollection1111",
+    "url": "https://www.ebay.fr/itm/406036013380?_skw=MX40604-102+1%3A43&hash=item5e89a1e144:g:wYEAAOSwtZVi0E0f",
+    "original": "133.38 EUR",
+    "usd": 149.01,
+    "status": "ACTIVE",
+    "located_in": "GR",
+    "coverage": "France, some excludes",
+    "returns": "14 calendar days"
+   },
+   {
+    "item": "v1|406036515602|0",
+    "seller": "topcollection1111",
+    "url": "https://www.ebay.de/itm/406036515602?_skw=MX40604-102+1%3A43&hash=item5e89a98b12:g:wYEAAOSwtZVi0E0f",
+    "original": "133.38 EUR",
+    "usd": 149.01,
+    "status": "ACTIVE",
+    "located_in": "GR",
+    "coverage": "Europa, some excludes",
+    "returns": "14 calendar days"
+   },
+   {
+    "item": "v1|406036565306|0",
+    "seller": "topcollection1111",
+    "url": "https://www.ebay.it/itm/406036565306?_skw=MX40604-102+1%3A43&hash=item5e89aa4d3a:g:wYEAAOSwtZVi0E0f",
+    "original": "133.38 EUR",
+    "usd": 149.01,
+    "status": "ACTIVE",
+    "located_in": "GR",
+    "coverage": "Italia, some excludes",
+    "returns": "14 calendar days"
+   },
+   {
+    "item": "v1|284764147889|0",
+    "seller": "alpimodel",
+    "url": "https://www.ebay.com/itm/284764147889?_skw=MX40604-102+1%3A43&hash=item424d4410b1:g:IhIAAOSwMBZiVvxZ",
+    "original": "115.95 USD",
+    "usd": 115.95,
+    "status": "ACTIVE",
+    "located_in": "IT",
+    "coverage": "Worldwide, some excludes",
+    "returns": "14 calendar days"
+   },
+   {
+    "item": "v1|287651722136|0",
+    "seller": "mmaximodel",
+    "url": "https://www.ebay.com/itm/287651722136?_skw=MX40604-102+1%3A43&hash=item42f960f398:g:HD4AAeSw6Vxq0e0i",
+    "original": "131.69 USD",
+    "usd": 131.69,
+    "status": "ACTIVE",
+    "located_in": "PL",
+    "coverage": null,
+    "returns": null
+   },
+   {
+    "item": "v1|287650799506|0",
+    "seller": "mmaximodel",
+    "url": "https://www.ebay.com/itm/287650799506?_skw=MX40604-102+1%3A43&hash=item42f952df92:g:MdwAAeSwu-1q0V0E",
+    "original": "131.69 USD",
+    "usd": 131.69,
+    "status": "ACTIVE",
+    "located_in": "PL",
+    "coverage": null,
+    "returns": null
+   },
+   {
+    "item": "v1|940015982872|0",
+    "seller": "siara-siarzeski",
+    "url": "https://www.ebay.de/itm/940015982872?_skw=MX40604-102+1%3A43&hash=itemdadd519918:g:D-MAAeSwxW9q0R2Z",
+    "original": "118.00 EUR",
+    "usd": 131.83,
+    "status": "ACTIVE",
+    "located_in": "PL",
+    "coverage": null,
+    "returns": null
+   },
+   {
+    "item": "v1|278410789883|0",
+    "seller": "siara-siarzeski",
+    "url": "https://www.ebay.es/itm/278410789883?_skw=MX40604-102+1%3A43&hash=item40d29383fb:g:YRMAAeSwCJlqt47S",
+    "original": "115.00 EUR",
+    "usd": 128.48,
+    "status": "ACTIVE",
+    "located_in": "PL",
+    "coverage": null,
+    "returns": null
+   }
+  ]
+ }
+]

@@ -1,0 +1,54 @@
+{
+ "mpn": "MX50604-093",
+ "date": "2026-11-13",
+ "rows": [
+  {
+   "url": "https://kelldarrcollection.com/product/matrix-scale-models-1962-ferrari-250-gt-berlinetta-sharknose-1-18/?lang=en",
+   "domain": "kelldarrcollection.com",
+   "status": "NOT THE MODEL",
+   "evidence": "",
+   "price": "",
+   "has_code": false,
+   "title": "Matrix Scale Models 1962 Ferrari 250 GT Berlinetta Sharknose - 1/18 - Kelldarr Collections",
+   "via": "tinyfish",
+   "found_in": "google shopping",
+   "sir": null
+  },
+  {
+   "url": "https://www.minicarweb.fr/produit/ferrari-250-gt-berlinetta-bertone-1960-grise-matrix-1-43e/",
+   "domain": "minicarweb.fr",
+   "status": "NOT THE MODEL",
+   "evidence": "",
+   "price": "",
+   "has_code": false,
+   "title": "Ferrari 250 GT berlinetta Bertone grise (Matrix) 1/43e - Minicarweb",
+   "via": "tinyfish",
+   "found_in": "google shopping",
+   "sir": null
+  },
+  {
+   "url": "https://www.minicarweb.fr/en/produit/ferrari-250-gt-berlinetta-bertone-1960-silver-matrix-1-43/",
+   "domain": "minicarweb.fr",
+   "status": "NOT THE MODEL",
+   "evidence": "",
+   "price": "",
+   "has_code": false,
+   "title": "Ferrari 250 GT berlinetta Bertone silver (Matrix) 1:43 - Minicarweb",
+   "via": "tinyfish",
+   "found_in": "google shopping",
+   "sir": null
+  },
+  {
+   "url": "https://www.alpimodel.com/model/matrix-models/mx50604-093-ferrari-250-gt-berlinetta-passo-corto-lusso-bertone-1962-dark-red--1-43/",
+   "domain": "alpimodel.com",
+   "status": "NOT AVAILABLE",
+   "evidence": "no price and no buy button (inferred)",
+   "price": "",
+   "has_code": true,
+   "title": "MATRIX-MODELS MX50604-093 Ferrari 250 GT Berlinetta Passo Corto Lusso Bertone 1962 (Dark Red)  1/43",
+   "via": "tinyfish",
+   "found_in": "google shopping",
+   "sir": null
+  }
+ ]
+}

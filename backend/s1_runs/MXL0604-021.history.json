@@ -1,0 +1,84 @@
+[
+ {
+  "searched_at": "2026-10-29T13:58:38",
+  "listings": [
+   {
+    "item": "v1|127621663430|0",
+    "seller": "tlgarage",
+    "url": "https://www.ebay.com/itm/127621663430?_skw=MXL0604-021+1%3A18&hash=item1db6d80ac6:g:LjkAAeSwznhpG0xe",
+    "original": "269.95 USD",
+    "usd": 269.95,
+    "status": "ACTIVE",
+    "located_in": "US",
+    "coverage": "Worldwide, some excludes",
+    "returns": "14 calendar days"
+   },
+   {
+    "item": "v1|167081722412|0",
+    "seller": "rmtoysltd",
+    "url": "https://www.ebay.com/itm/167081722412?_skw=MXL0604-021+1%3A18&hash=item26e6d8c22c:g:2l4AAeSwmKxq4l7s",
+    "original": "396.36 USD",
+    "usd": 396.36,
+    "status": "ACTIVE",
+    "located_in": "GB",
+    "coverage": null,
+    "returns": null
+   },
+   {
+    "item": "v1|137400682169|0",
+    "seller": "rmtoysltd",
+    "url": "https://www.ebay.com/itm/137400682169?_skw=MXL0604-021+1%3A18&hash=item1ffdb806b9:g:nfkAAeSwU~JqKZ3o",
+    "original": "432.94 USD",
+    "usd": 432.94,
+    "status": "ACTIVE",
+    "located_in": "GB",
+    "coverage": null,
+    "returns": null
+   },
+   {
+    "item": "v1|167085206241|0",
+    "seller": "rmtoysltd",
+    "url": "https://www.ebay.com/itm/167085206241?_skw=MXL0604-021+1%3A18&hash=item26e70deae1:g:pkcAAeSwts9qSoNQ",
+    "original": "467.99 USD",
+    "usd": 467.99,
+    "status": "ACTIVE",
+    "located_in": "GB",
+    "coverage": null,
+    "returns": null
+   },
+   {
+    "item": "v1|167068724764|0",
+    "seller": "rmtoysltd",
+    "url": "https://www.ebay.fr/itm/167068724764?_skw=MXL0604-021+1%3A18&hash=item26e6126e1c:g:8f0AAeSwHjNqbSIv",
+    "original": "410.99 EUR",
+    "usd": 459.16,
+    "status": "ACTIVE",
+    "located_in": "GB",
+    "coverage": null,
+    "returns": null
+   },
+   {
+    "item": "v1|167877226582|0",
+    "seller": "rmtoysltd",
+    "url": "https://www.ebay.de/itm/167877226582?_skw=MXL0604-021+1%3A18&hash=item2716433056:g:RPEAAeSwe4RqWPaH",
+    "original": "344.99 EUR",
+    "usd": 385.42,
+    "status": "ACTIVE",
+    "located_in": "GB",
+    "coverage": null,
+    "returns": null
+   },
+   {
+    "item": "v1|407010938414|0",
+    "seller": "rmtoysltd",
+    "url": "https://www.ebay.it/itm/407010938414?_skw=MXL0604-021+1%3A18&hash=item5ec3be0e2e:g:Vq8AAeSwBDpqa19q",
+    "original": "342.49 EUR",
+    "usd": 382.63,
+    "status": "ACTIVE",
+    "located_in": "GB",
+    "coverage": null,
+    "returns": null
+   }
+  ]
+ }
+]

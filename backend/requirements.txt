@@ -1,0 +1,4 @@
+fastapi>=0.110
+uvicorn[standard]>=0.29
+pymongo[srv]>=4.7
+Pillow>=10.0

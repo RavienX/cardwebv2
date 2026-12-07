@@ -1,0 +1,43 @@
+# Production on the dedicated server: the app (website + API) behind Caddy, which gets the HTTPS certificate by itself.
+# Run from this folder:  docker compose -f docker-compose.prod.yml --env-file .env up -d --build
+services:
+  app:
+    build:
+      context: ..
+      args:
+        VITE_SHOW_S1: ${VITE_SHOW_S1:-}   # 1 = show the S1 QUERY page (internal)
+        VITE_TURNSTILE_SITEKEY: ${VITE_TURNSTILE_SITEKEY:-}   # Cloudflare Turnstile public key (contact form)
+    restart: unless-stopped
+    environment:
+      MONGO_URL: ${MONGO_URL}
+      SITE_URL: https://${DOMAIN}
+      DB_NAME: ${DB_NAME:-prod_db}
+      CLICKS_DB: ${CLICKS_DB:-card_web}
+      S1_PUBLIC: ${S1_PUBLIC:-}              # 1 = the S1 QUERY tools (preliminary website only)
+      EBAY_APP_ID: ${EBAY_APP_ID:-}
+      EBAY_CERT_ID: ${EBAY_CERT_ID:-}
+      S1_DIR: /app/s1_data
+      TURNSTILE_SECRET: ${TURNSTILE_SECRET:-}
+      PORT: "10000"
+    volumes:
+      - ../images:/app/images:ro
+      - ../s1_data:/app/s1_data     # the saved searches (S1 QUERY); include it in the backup   # the model pictures, named by MPN (MX40604-012_1.jpg ...)
+    expose: ["10000"]          # only Caddy can reach the app; it is not open to the internet
+    logging: { driver: json-file, options: { max-size: "10m", max-file: "5" } }
+
+  caddy:
+    image: caddy:2
+    restart: unless-stopped
+    depends_on: [app]
+    ports: ["80:80", "443:443"]
+    environment:
+      DOMAIN: ${DOMAIN}
+      STAGING_USER: ${STAGING_USER:-}
+      STAGING_HASH: ${STAGING_HASH:-}
+    volumes:
+      - ${CADDYFILE:-./Caddyfile}:/etc/caddy/Caddyfile:ro   # ./Caddyfile.staging for the preliminary website (user + password)
+      - caddy_data:/data       # keeps the certificate between restarts
+    logging: { driver: json-file, options: { max-size: "10m", max-file: "5" } }
+
+volumes:
+  caddy_data:

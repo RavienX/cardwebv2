@@ -1,0 +1,116 @@
+[
+ {
+  "searched_at": "2026-10-21T19:28:30",
+  "listings": [
+   {
+    "item": "v1|800764869233|0",
+    "seller": "kristov95",
+    "url": "https://www.ebay.com/itm/800764869233?_skw=MX50604-151+1%3A43&hash=itemba714e3a71:g:qXsAAOSwgN9kUmL9",
+    "original": "275.31 USD",
+    "usd": 275.31,
+    "status": "ACTIVE",
+    "located_in": "FR",
+    "coverage": "Worldwide, some excludes",
+    "returns": "No returns"
+   },
+   {
+    "item": "v1|366716842633|0",
+    "seller": "kristov95",
+    "url": "https://www.ebay.com/itm/366716842633?_skw=MX50604-151+Matrix&hash=item556206f289:g:qXsAAOSwgN9kUmL9",
+    "original": "279.82 USD",
+    "usd": 279.82,
+    "status": "ACTIVE",
+    "located_in": "FR",
+    "coverage": "Worldwide, some excludes",
+    "returns": "30 calendar days"
+   }
+  ]
+ },
+ {
+  "searched_at": "2026-10-22T20:39:33",
+  "listings": [
+   {
+    "item": "v1|800764869233|0",
+    "seller": "kristov95",
+    "url": "https://www.ebay.com/itm/800764869233?_skw=MX50604-151+1%3A43&hash=itemba714e3a71:g:qXsAAOSwgN9kUmL9",
+    "original": "275.31 USD",
+    "usd": 275.31,
+    "status": "NOT SEEN",
+    "located_in": "FR",
+    "coverage": "Worldwide, some excludes",
+    "returns": "No returns"
+   },
+   {
+    "item": "v1|366716842633|0",
+    "seller": "kristov95",
+    "url": "https://www.ebay.com/itm/366716842633?_skw=MX50604-151+Matrix&hash=item556206f289:g:qXsAAOSwgN9kUmL9",
+    "original": "279.82 USD",
+    "usd": 279.82,
+    "status": "NOT SEEN",
+    "located_in": "FR",
+    "coverage": "Worldwide, some excludes",
+    "returns": "30 calendar days"
+   }
+  ]
+ },
+ {
+  "searched_at": "2026-10-31T14:32:12",
+  "listings": [
+   {
+    "item": "v1|366716858112|0",
+    "seller": "kristov95",
+    "url": "https://www.ebay.de/itm/366716858112?_skw=MX50604-151+1%3A43&hash=item5562072f00:g:qXsAAOSwgN9kUmL9",
+    "original": "294.00 EUR",
+    "usd": 328.46,
+    "status": "ACTIVE",
+    "located_in": "FR",
+    "coverage": "Worldwide, some excludes",
+    "returns": "30 calendar days"
+   },
+   {
+    "item": "v1|800766442252|0",
+    "seller": "kristov95",
+    "url": "https://www.ebay.co.uk/itm/800766442252?_skw=MX50604-151+1%3A43&hash=itemba71663b0c:g:qXsAAOSwgN9kUmL9",
+    "original": "207.96 GBP",
+    "usd": 278.64,
+    "status": "ACTIVE",
+    "located_in": "FR",
+    "coverage": "Worldwide, some excludes",
+    "returns": "30 calendar days"
+   },
+   {
+    "item": "v1|800764869233|0",
+    "seller": "kristov95",
+    "url": "https://www.ebay.co.uk/itm/800764869233?_skw=MX50604-151+1%3A43&hash=itemba714e3a71:g:qXsAAOSwgN9kUmL9&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7kHsaS%2FioolMdfs0Mo9ijQ9CqmRzRCSpaFgQX8AuRNpWIYN%2FlSAU7pFFcUEUiONAGJc77oCa2huaqrZAg1VXYPrI5v3FCa%2Btd6KBggNbrWNs2o4t3Tjl32dmoYyFs82uhRv8LrZrNg8Cqj0YL93PQK37nZvJYUpnbMWQN2QdL%2FM7U8m%2FA9RUZ%2BVkMtXw2C%2BTJYH1de1JMpxVpdE%2FZLbXdshCrERdSLzntlRpMwkiZMOvKxQBAi8DddG9yBqfq1t2ZBCBDG3Ea3T5orEK%2F%2BaHBxVC5IiUBZo%2BhTnYaWl4zIVxA%3D%3D",
+    "original": "204.18 GBP",
+    "usd": 273.58,
+    "status": "ACTIVE",
+    "located_in": "FR",
+    "coverage": "Worldwide, some excludes",
+    "returns": "No returns"
+   },
+   {
+    "item": "v1|366716858107|0",
+    "seller": "kristov95",
+    "url": "https://www.ebay.it/itm/366716858107?_skw=MX50604-151+1%3A43&hash=item5562072efb:g:qXsAAOSwgN9kUmL9",
+    "original": "298.90 EUR",
+    "usd": 333.93,
+    "status": "ACTIVE",
+    "located_in": "FR",
+    "coverage": "Worldwide, some excludes",
+    "returns": "30 calendar days"
+   },
+   {
+    "item": "v1|366717041674|0",
+    "seller": "kristov95",
+    "url": "https://www.ebay.es/itm/366717041674?_skw=MX50604-151+1%3A43&hash=item556209fc0a:g:qXsAAOSwgN9kUmL9",
+    "original": "296.45 EUR",
+    "usd": 331.2,
+    "status": "ACTIVE",
+    "located_in": "FR",
+    "coverage": "Worldwide, some excludes",
+    "returns": "30 calendar days"
+   }
+  ]
+ }
+]

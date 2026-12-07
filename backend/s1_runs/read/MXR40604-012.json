@@ -1,0 +1,66 @@
+{
+ "mpn": "MXR40604-012",
+ "date": "2026-11-13",
+ "rows": [
+  {
+   "url": "https://www.diecastaxis.com/product/ferrari-250-gt-swb-1960-5-stirling-moss-matrix-1-43/",
+   "domain": "diecastaxis.com",
+   "status": "NOT THE MODEL",
+   "evidence": "",
+   "price": "",
+   "has_code": false,
+   "title": "Ferrari 250 GT SWB 1960 #5 Stirling Moss / Matrix 1/43",
+   "via": "tinyfish",
+   "found_in": "google shopping",
+   "sir": null
+  },
+  {
+   "url": "https://www.alpimodel.com/mtx/mxr40604-013.html",
+   "domain": "alpimodel.com",
+   "status": "NOT THE MODEL",
+   "evidence": "",
+   "price": "",
+   "has_code": false,
+   "title": "matrix-models Ferrari 250 GT SWB #7 Winner RAC Tourist Trophy 1961 Stirling Moss (1/43 scale model)",
+   "via": "tinyfish",
+   "found_in": "google shopping",
+   "sir": null
+  },
+  {
+   "url": "https://www.diecastlegends.com/reviews/matrix-1-43-stirling-moss-1960s-ferrari-250-gt-diecast-model-car-review",
+   "domain": "diecastlegends.com",
+   "status": "NOT A STORE",
+   "evidence": "",
+   "price": "",
+   "has_code": false,
+   "title": "Matrix 1:43 Stirling Moss 1960s Ferrari 250 GT Diecast Model Car Review",
+   "via": "tinyfish",
+   "found_in": "google shopping",
+   "sir": null
+  },
+  {
+   "url": "https://www.tacot.com/listings/ferrari-250-gt-swb-rac-tourist-trophy-1960-no7-moss-winner-matrix-89935-0",
+   "domain": "tacot.com",
+   "status": "NOT THE MODEL",
+   "evidence": "",
+   "price": "",
+   "has_code": false,
+   "title": "Ferrari - 250 GT SWB RAC Tourist Trophy 1960 - Matrix - 1/43 - Autos Miniatures Tacot",
+   "via": "tinyfish",
+   "found_in": "google shopping",
+   "sir": null
+  },
+  {
+   "url": "https://www.modellinoshop.it/en/auto-143/50973-matrix-scale-models-mxr40604-012-ferrari-250-gt-passo-corto-n5-winner-nassau-trophy-1960-smoss-1-43-modellino.html",
+   "domain": "modellinoshop.it",
+   "status": "GO",
+   "evidence": "last items in stock; ",
+   "price": "89.98 EUR",
+   "has_code": true,
+   "title": "MATRIX SCALE MODELS MXR40604-012 FERRARI 250 GT PASSO CORTO N.5 WINNER NASSAU TROPHY 1960 S.MOSS 1:43 Modellino",
+   "via": "tinyfish",
+   "found_in": "google shopping",
+   "sir": null
+  }
+ ]
+}

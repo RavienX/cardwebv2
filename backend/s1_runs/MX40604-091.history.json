@@ -1,0 +1,55 @@
+[
+ {
+  "searched_at": "2026-10-29T13:49:43",
+  "listings": []
+ },
+ {
+  "searched_at": "2026-10-31T14:50:33",
+  "listings": [
+   {
+    "item": "v1|145490799123|0",
+    "seller": "pansamochodzik_poland",
+    "url": "https://www.ebay.co.uk/itm/145490799123?_skw=MX40604-091+1%3A43+Matrix+Ferrari&hash=item21dfed6a13:g:cZ4AAOSwfsxldYOi",
+    "original": "152.40 GBP",
+    "usd": 204.2,
+    "status": "ACTIVE",
+    "located_in": "PL",
+    "coverage": "Worldwide, some excludes",
+    "returns": "No returns"
+   },
+   {
+    "item": "v1|336077856479|0",
+    "seller": "collect-world-sarl",
+    "url": "https://www.ebay.co.uk/itm/336077856479?_skw=MX40604-091+1%3A43+Matrix+Ferrari+365&hash=item4e3fcd1edf:g:oVIAAeSwU7hqVgRu",
+    "original": "112.44 GBP",
+    "usd": 150.66,
+    "status": "ACTIVE",
+    "located_in": "FR",
+    "coverage": "Australia, Asia, Europe, Americas, some excludes",
+    "returns": "60 calendar days"
+   },
+   {
+    "item": "v1|126547664694|0",
+    "seller": "marketoy",
+    "url": "https://www.ebay.co.uk/itm/126547664694?_skw=MX40604-091+1%3A43+Matrix+Ferrari+365&hash=item1d76d41f36:g:TbQAAeSwqrFqVRFw",
+    "original": "105.59 GBP",
+    "usd": 141.48,
+    "status": "ACTIVE",
+    "located_in": "FR",
+    "coverage": "Worldwide, some excludes",
+    "returns": "60 calendar days"
+   },
+   {
+    "item": "v1|336209972796|0",
+    "seller": "collect-world-sarl",
+    "url": "https://www.ebay.com/itm/336209972796?_skw=1%3A43+Ferrari+365+GTB%2F4&hash=item4e47ad0e3c:g:eIUAAeSwsIxqVxeZ",
+    "original": "136.46 USD",
+    "usd": 136.46,
+    "status": "ACTIVE",
+    "located_in": "FR",
+    "coverage": "Australia, Americas, Asia, some excludes",
+    "returns": "30 calendar days"
+   }
+  ]
+ }
+]

@@ -1,0 +1,30 @@
+{
+ "mpn": "MXR40604-011",
+ "date": "2026-11-13",
+ "rows": [
+  {
+   "url": "http://grandiepiccoleauto.blogspot.com/2018/12/la-ferrari-250-gt-swb-di-matrix.html",
+   "domain": "grandiepiccoleauto.blogspot.com",
+   "status": "NOT THE MODEL",
+   "evidence": "",
+   "price": "",
+   "has_code": false,
+   "title": "La Ferrari 250 GT SWB di Matrix: qualcosa non torna",
+   "via": "tinyfish",
+   "found_in": "google shopping",
+   "sir": null
+  },
+  {
+   "url": "https://www.diecastaxis.com/product/ferrari-250-gt-swb-1960-5-stirling-moss-matrix-1-43/",
+   "domain": "diecastaxis.com",
+   "status": "NOT THE MODEL",
+   "evidence": "",
+   "price": "",
+   "has_code": false,
+   "title": "Ferrari 250 GT SWB 1960 #5 Stirling Moss / Matrix 1/43",
+   "via": "tinyfish",
+   "found_in": "google shopping",
+   "sir": null
+  }
+ ]
+}

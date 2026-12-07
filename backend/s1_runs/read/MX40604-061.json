@@ -1,0 +1,30 @@
+{
+ "mpn": "MX40604-061",
+ "date": "2026-12-03",
+ "rows": [
+  {
+   "url": "https://www.carmodel.com/ru/matrix-scale-models/mx40604-061/1-43/ferrari/212-inter-coupe-vignale-1953/121370",
+   "domain": "carmodel.com",
+   "status": "GO",
+   "evidence": "price and no sold-out label (inferred); ",
+   "price": "79.95 EUR",
+   "has_code": true,
+   "title": "MATRIX SCALE MODELS MX40604-061 Масштаб 1/43 | FERRARI 212 INTER COUPE VIGNALE 1953 BLACK GREEN",
+   "via": "tinyfish",
+   "found_in": "google shopping",
+   "sir": null
+  },
+  {
+   "url": "https://www.modellinoshop.it/en/auto-143/51838-matrix-mx40604-061-ferrari-212-inter-coupe-vignale-1953-black-green-1-43-modellino.html",
+   "domain": "modellinoshop.it",
+   "status": "STOCK OUT",
+   "evidence": "out of stock; ",
+   "price": "86.94 EUR",
+   "has_code": true,
+   "title": "Matrix MX40604-061 FERRARI 212 INTER COUPE VIGNALE 1953 BLACK/GREEN 1:43 Modellino",
+   "via": "tinyfish",
+   "found_in": "google shopping",
+   "sir": null
+  }
+ ]
+}

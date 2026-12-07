@@ -1,0 +1,67 @@
+[
+ {
+  "searched_at": "2026-10-29T14:03:27",
+  "listings": [
+   {
+    "item": "v1|145467145297|0",
+    "seller": "pansamochodzik_poland",
+    "url": "https://www.ebay.com/itm/145467145297?_skw=MXR40604-021+1%3A43+Matrix+Ferrari+365&hash=item21de847c51:g:sE0AAOSwAuBlZjUK",
+    "original": "144.00 USD",
+    "usd": 144.0,
+    "status": "ACTIVE",
+    "located_in": "PL",
+    "coverage": "Americas, Europe, Asia, Australia, some excludes",
+    "returns": "No returns"
+   }
+  ]
+ },
+ {
+  "searched_at": "2026-10-31T15:52:30",
+  "listings": [
+   {
+    "item": "v1|820263006365|0",
+    "seller": "redomodellismo",
+    "url": "https://www.ebay.de/itm/820263006365?_skw=1%3A43+Ferrari+365+GTB%2F4&hash=itembefb7c309d:g:m6EAAOSwOAxmxvhk",
+    "original": "135.00 EUR",
+    "usd": 150.82,
+    "status": "ACTIVE",
+    "located_in": "IT",
+    "coverage": "Deutschland, some excludes",
+    "returns": "14 calendar days"
+   },
+   {
+    "item": "v1|206539525382|0",
+    "seller": "vielzubillig123",
+    "url": "https://www.ebay.de/itm/206539525382?_skw=MXR40604-021+1%3A43&hash=item3016b70d06:g:TeMAAeSwSGtqTf3V",
+    "original": "89.95 EUR",
+    "usd": 100.49,
+    "status": "ACTIVE",
+    "located_in": "DE",
+    "coverage": "Europäische Union, Schweiz, some excludes",
+    "returns": "No returns"
+   },
+   {
+    "item": "v1|145467145297|0",
+    "seller": "pansamochodzik_poland",
+    "url": "https://www.ebay.com/itm/145467145297?_skw=MXR40604-021+1%3A43+Matrix+Ferrari+365&hash=item21de847c51:g:sE0AAOSwAuBlZjUK",
+    "original": "144.00 USD",
+    "usd": 144.0,
+    "status": "ACTIVE",
+    "located_in": "PL",
+    "coverage": "Americas, Europe, Asia, Australia, some excludes",
+    "returns": "No returns"
+   },
+   {
+    "item": "v1|376120069691|0",
+    "seller": "burbankshouseofhobbies",
+    "url": "https://www.ebay.com/itm/376120069691?_skw=MXR40604-021+1%3A43&hash=item579280ce3b:g:Ce4AAeSwS8JqvC05",
+    "original": "89.99 USD",
+    "usd": 89.99,
+    "status": "ACTIVE",
+    "located_in": "US",
+    "coverage": "United States, some excludes",
+    "returns": "30 calendar days"
+   }
+  ]
+ }
+]

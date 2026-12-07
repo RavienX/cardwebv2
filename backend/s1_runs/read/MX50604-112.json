@@ -1,0 +1,90 @@
+{
+ "mpn": "MX50604-112",
+ "date": "2026-11-13",
+ "rows": [
+  {
+   "url": "https://www.facebook.com/",
+   "domain": "facebook.com",
+   "status": "NOT A STORE",
+   "evidence": "",
+   "price": "",
+   "has_code": false,
+   "title": "Facebook",
+   "via": "tinyfish",
+   "found_in": "google shopping",
+   "sir": null
+  },
+  {
+   "url": "https://www.hmkt.nl/nl/ferrari-250gt-ii-series-cabriolet-open-1960-118-ma.html",
+   "domain": "hmkt.nl",
+   "status": "NOT THE MODEL",
+   "evidence": "",
+   "price": "",
+   "has_code": false,
+   "title": "Ferrari 330 GT Shooting Brake Vignale 1968 - 1:18 - Matrix Scale Model",
+   "via": "tinyfish",
+   "found_in": "google shopping",
+   "sir": null
+  },
+  {
+   "url": "https://www.pinterest.com/pin/matrix-scale-models-mx50604112-scale-143--627548529317501290/",
+   "domain": "pinterest.com",
+   "status": "NOT A STORE",
+   "evidence": "",
+   "price": "",
+   "has_code": true,
+   "title": "MATRIX SCALE MODELS MX50604-112 Scale 1/43 | FERRARI 330GT ch.7963 SHOOTING BRAKE VIGNALE 1968 BEIGE MET | Maserati wagon, Vintage beige station wagon model, Shooting brake conversion",
+   "via": "tinyfish",
+   "found_in": "google shopping",
+   "sir": null
+  },
+  {
+   "url": "https://www.modellinoshop.it/en/auto-143/54988-matrix-scale-models-mx50604-112-ferrari-330-gt-shooting-brake-vignale-1968-metlight-brown-1-43-modellino.html",
+   "domain": "modellinoshop.it",
+   "status": "STOCK OUT",
+   "evidence": "out of stock; ",
+   "price": "99.41 EUR",
+   "has_code": true,
+   "title": "MATRIX SCALE MODELS MX50604-112 FERRARI 330 GT SHOOTING BRAKE VIGNALE 1968 MET.LIGHT BROWN 1:43 Modellino",
+   "via": "tinyfish",
+   "found_in": "google shopping",
+   "sir": null
+  },
+  {
+   "url": "https://www.facebook.com/turker.kusav.2025/posts/1968-ferrari-330-gt-shooting-brakevignale-green-limited-editionmatrix-model-118-/4564066730544506/",
+   "domain": "facebook.com",
+   "status": "NOT A STORE",
+   "evidence": "",
+   "price": "",
+   "has_code": false,
+   "title": "Türker Kusav",
+   "via": "tinyfish",
+   "found_in": "google shopping",
+   "sir": null
+  },
+  {
+   "url": "https://www.tacot.com/listings/ferrari-330-gt-shooting-brake-vignale-1968-green-metal-gold-matrix-94664-0",
+   "domain": "tacot.com",
+   "status": "NOT THE MODEL",
+   "evidence": "",
+   "price": "",
+   "has_code": false,
+   "title": "Ferrari - 330 GT Shooting Brake Vignale 1968 - Matrix - 1/18 - Autos Miniatures Tacot",
+   "via": "tinyfish",
+   "found_in": "google shopping",
+   "sir": null
+  },
+  {
+   "url": "https://modelcars-passion.de/products/ferrari-330-gt-shooting-brake-vignale-1968-matrix-1-43?srsltid=AYCX9vKcZp9rg1xLdh7bcNfBzn5oZ7U9yNQQvGvsG-aa9M9FtAumVqJU",
+   "domain": "modelcars-passion.de",
+   "status": "STOCK OUT",
+   "evidence": "dieses modell ist aktuell leider ausverkauft.",
+   "price": "",
+   "has_code": true,
+   "title": "Ferrari 330 GT Shooting Brake Vignale 1968 - MATRIX - 1:43",
+   "via": "tinyfish",
+   "found_in": "google shopping",
+   "sir": null
+  }
+ ]
+}

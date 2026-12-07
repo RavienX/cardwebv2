@@ -1,0 +1,7145 @@
+{
+ "example": false,
+ "exact": false,
+ "markets": [
+  "EBAY_US",
+  "EBAY_GB",
+  "EBAY_FR",
+  "EBAY_DE",
+  "EBAY_IT",
+  "EBAY_ES"
+ ],
+ "pid": "F4.456.VEN.FAM.xxx.PIN.1993.Silver-Xxx.XXxxx.01-043.M22",
+ "generated_at": "2026-11-13",
+ "mpn": "MX40604-142",
+ "model": {
+  "mpn": "MX40604-142",
+  "scale": "1:43",
+  "brand": "Matrix",
+  "mark": "Ferrari",
+  "model": "456",
+  "version": "Venice",
+  "body_style": "Family Station Wagon",
+  "year": "1993",
+  "color": "Silver"
+ },
+ "key_labels": {
+  "mpn": "MPN",
+  "scale": "Scale",
+  "brand": "Brand",
+  "mark": "Mark",
+  "model": "Model",
+  "version": "Version",
+  "body_style": "Body style",
+  "year": "Year",
+  "color": "Color"
+ },
+ "sources": [
+  {
+   "name": "eBay API",
+   "used": true
+  },
+  {
+   "name": "DataForSEO",
+   "used": true
+  },
+  {
+   "name": "TinyFish",
+   "used": false
+  },
+  {
+   "name": "Firecrawl",
+   "used": false
+  }
+ ],
+ "runs": [
+  {
+   "query": "A",
+   "keys": [
+    "mpn",
+    "scale"
+   ],
+   "text": "MX40604-142 1:43",
+   "run": true,
+   "results": 2,
+   "url": "https://www.ebay.com/sch/i.html?_nkw=MX40604-142+1%3A43"
+  },
+  {
+   "query": "B",
+   "keys": [
+    "mpn",
+    "brand"
+   ],
+   "text": "MX40604-142 Matrix",
+   "run": true,
+   "results": 0,
+   "url": "https://www.ebay.com/sch/i.html?_nkw=MX40604-142+Matrix"
+  },
+  {
+   "query": "C",
+   "keys": [
+    "mpn",
+    "scale",
+    "brand"
+   ],
+   "text": "MX40604-142 1:43 Matrix",
+   "run": true,
+   "results": 5,
+   "url": "https://www.ebay.com/sch/i.html?_nkw=MX40604-142+1%3A43+Matrix"
+  },
+  {
+   "query": "D",
+   "keys": [
+    "mpn",
+    "scale",
+    "brand",
+    "mark"
+   ],
+   "text": "MX40604-142 1:43 Matrix Ferrari",
+   "run": true,
+   "results": 54,
+   "url": "https://www.ebay.com/sch/i.html?_nkw=MX40604-142+1%3A43+Matrix+Ferrari"
+  },
+  {
+   "query": "E",
+   "keys": [
+    "mpn",
+    "scale",
+    "brand",
+    "mark",
+    "model"
+   ],
+   "text": "MX40604-142 1:43 Matrix Ferrari 456",
+   "run": true,
+   "results": 44,
+   "url": "https://www.ebay.com/sch/i.html?_nkw=MX40604-142+1%3A43+Matrix+Ferrari+456"
+  },
+  {
+   "query": "F",
+   "keys": [
+    "mpn",
+    "scale",
+    "brand",
+    "mark",
+    "model",
+    "version"
+   ],
+   "text": "MX40604-142 1:43 Matrix Ferrari 456 Venice",
+   "run": true,
+   "results": 36,
+   "url": "https://www.ebay.com/sch/i.html?_nkw=MX40604-142+1%3A43+Matrix+Ferrari+456+Venice"
+  },
+  {
+   "query": "G",
+   "keys": [
+    "mpn",
+    "scale",
+    "brand",
+    "mark",
+    "model",
+    "version",
+    "body_style"
+   ],
+   "text": "MX40604-142 1:43 Matrix Ferrari 456 Venice Family Station Wagon",
+   "run": true,
+   "results": 49,
+   "url": "https://www.ebay.com/sch/i.html?_nkw=MX40604-142+1%3A43+Matrix+Ferrari+456+Venice+Family+Station+Wagon"
+  },
+  {
+   "query": "H",
+   "keys": [
+    "mpn",
+    "scale",
+    "brand",
+    "mark",
+    "model",
+    "version",
+    "body_style",
+    "year"
+   ],
+   "text": "MX40604-142 1:43 Matrix Ferrari 456 Venice Family Station Wagon 1993",
+   "run": true,
+   "results": 49,
+   "url": "https://www.ebay.com/sch/i.html?_nkw=MX40604-142+1%3A43+Matrix+Ferrari+456+Venice+Family+Station+Wagon+1993"
+  },
+  {
+   "query": "I",
+   "keys": [
+    "mpn",
+    "scale",
+    "brand",
+    "mark",
+    "model",
+    "version",
+    "body_style",
+    "year",
+    "color"
+   ],
+   "text": "MX40604-142 1:43 Matrix Ferrari 456 Venice Family Station Wagon 1993 Silver",
+   "run": true,
+   "results": 45,
+   "url": "https://www.ebay.com/sch/i.html?_nkw=MX40604-142+1%3A43+Matrix+Ferrari+456+Venice+Family+Station+Wagon+1993+Silver"
+  },
+  {
+   "query": "J",
+   "keys": [
+    "mark",
+    "model",
+    "version"
+   ],
+   "text": "Ferrari 456 Venice",
+   "run": true,
+   "results": 40,
+   "url": "https://www.ebay.com/sch/i.html?_nkw=Ferrari+456+Venice"
+  },
+  {
+   "query": "K",
+   "keys": [
+    "mark",
+    "model",
+    "version",
+    "body_style"
+   ],
+   "text": "Ferrari 456 Venice Family Station Wagon",
+   "run": true,
+   "results": 0,
+   "url": "https://www.ebay.com/sch/i.html?_nkw=Ferrari+456+Venice+Family+Station+Wagon"
+  },
+  {
+   "query": "L",
+   "keys": [
+    "scale",
+    "mark",
+    "model",
+    "version"
+   ],
+   "text": "1:43 Ferrari 456 Venice",
+   "run": true,
+   "results": 80,
+   "url": "https://www.ebay.com/sch/i.html?_nkw=1%3A43+Ferrari+456+Venice"
+  }
+ ],
+ "stats": {
+  "results": 404,
+  "unique": 176,
+  "valid": 0
+ },
+ "candidates": [
+  {
+   "market": "EBAY_US",
+   "title": "Matrix 1:18 Ferrari 456 Pininfarina Venice 1993 Silver Car Model",
+   "url": "https://www.ebay.com/itm/298700798897?_skw=Ferrari+456+Venice&hash=item458bf47bb1:g:d-oAAeSwBe5qs-Bp&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7mZEgsP0Yxx9utImWL1JKSc7weBPoN72ZhSayQDdi7lC%2FkLWVbX4wEHXdge%2FdghXSV7sAm59qNIM74wtxzOkTnGEq1pMppfUxIlXyNCf5TNwzIT3ZLXozBUNM6DiQuwAvKL5JvRBTw54CTypvnk4NDciGietyzoSBmTSOEO3wM1M8fhZ37QiJ%2BsFzln4KhB2s4un1Tqw5DMLvBRrt7ZPVbQN5z98phDw33yrx00JkKWsk%2Br1elzgvFzDcJ78GN3WSN7cTUeyjcvkkW4r1CGRgMvRwn%2F6bIbhdUFvGPkLiBIZA%3D%3D",
+   "item": "v1|298700798897|0",
+   "seller": "atomic-diecast",
+   "price": "363.80",
+   "currency": "USD",
+   "price_usd": 363.8,
+   "shipping": "9.50 USD",
+   "condition": "New",
+   "location": "CN",
+   "details": {
+    "coverage": "Worldwide, some excludes",
+    "mpn": null,
+    "color": "as shown",
+    "scale": "1:18",
+    "returns": "No returns",
+    "availability": "IN_STOCK",
+    "aspects": {
+     "Brand": "Matrix",
+     "Autographed": "No",
+     "Customized": "No",
+     "Color": "as shown",
+     "Scale": "1:18",
+     "Material": "Resin",
+     "Gender": "Boys & Girls",
+     "Age Level": "17 Years & Up",
+     "Country of Origin": "China"
+    }
+   },
+   "query": "J",
+   "also": [],
+   "ranks": {
+    "J": 2
+   },
+   "checks": {
+    "total": 9,
+    "found": 6,
+    "pct": 67,
+    "pct_ok": false,
+    "brand": true,
+    "code": false,
+    "color": true,
+    "scale": false,
+    "logic_ok": false,
+    "other_code": [],
+    "year_clash": false,
+    "product_ok": false,
+    "via_details": false
+   },
+   "status": "ACTIVE"
+  },
+  {
+   "market": "EBAY_US",
+   "title": "MATRIX 1993 FERRARI 456 PININFARINA VENICE SHOOTING BRAKE SILVER 1:18*New!",
+   "url": "https://www.ebay.com/itm/316520788934?_skw=Ferrari+456+Venice&hash=item49b21bf3c6:g:~KQAAOSwV55n2wYC",
+   "item": "v1|316520788934|0",
+   "seller": "bpowerful4sure",
+   "price": "799.00",
+   "currency": "USD",
+   "price_usd": 799.0,
+   "shipping": "18.80 USD",
+   "condition": "New",
+   "location": "US",
+   "details": {
+    "coverage": "Worldwide, some excludes",
+    "mpn": null,
+    "color": "Silver",
+    "scale": "1:18",
+    "returns": "30 calendar days",
+    "availability": "IN_STOCK",
+    "aspects": {
+     "Brand": "Matrix",
+     "Series": "456 PININFARINA VENICE SHOOTING BRAKE",
+     "Type": "Car - Passenger",
+     "Vehicle Make": "Ferrari",
+     "Color": "Silver",
+     "Model": "456 PININFARINA VENICE SHOOTING BRAKE",
+     "Scale": "1:18",
+     "Material": "Resin",
+     "Year of Manufacture": "1993",
+     "Country of Origin": "China"
+    }
+   },
+   "query": "J",
+   "also": [],
+   "ranks": {
+    "J": 7
+   },
+   "checks": {
+    "total": 9,
+    "found": 6,
+    "pct": 67,
+    "pct_ok": false,
+    "brand": true,
+    "code": false,
+    "color": true,
+    "scale": false,
+    "logic_ok": false,
+    "other_code": [],
+    "year_clash": false,
+    "product_ok": false,
+    "via_details": false
+   },
+   "status": "ACTIVE"
+  },
+  {
+   "market": "EBAY_GB",
+   "title": "1993 FERRARI 456 GT SEDAN VENICE PINIFARINA DARK GREEN MATRIX MX40604-152 1:43",
+   "url": "https://www.ebay.co.uk/itm/366038443345?_skw=Ferrari+456+Venice&hash=item5539976551:g:LLYAAeSwPGtpMa6a&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7mA6GnsK--oi0XfLwPEDmBypxfKwqAt%2Bw%2BBISkoqfosgEKUnMrK%2F6n98IlhB%2Fjmdj29tY7IL7AT%2BjOrnGlYE3S2pOXFqh0OqCH3J3JJ4Ivq2B0JbRz21GD%2FX8dO5L5DbUf57clk6cAZb0U%2B9iRiqHDOcTp1CtdptVigOgoIAqgLrG2xJMP1u33VqWLTEyl4k229bIUXGAclqA2EzUWM69OgecB%2FEwMqB5%2B1Zhk9OfnXEJnTsvkHBx76ieWgKHYizmLE7I6UywZMNpx8z4bUJAF4Hjr%2BmpEqbM58LSOq7EEkEw%3D%3D",
+   "item": "v1|366038443345|0",
+   "seller": "kristov95",
+   "price": "162.51",
+   "currency": "GBP",
+   "price_usd": 217.75,
+   "shipping": "26.67 GBP",
+   "condition": "Neuf",
+   "location": "FR",
+   "details": {
+    "coverage": "Worldwide, some excludes",
+    "mpn": null,
+    "color": "Vert",
+    "scale": null,
+    "returns": "No returns",
+    "availability": "IN_STOCK",
+    "aspects": {
+     "Marque": "Matrix",
+     "Échelle": "1:43",
+     "Marque du véhicule": "Ferrari",
+     "Type du véhicule": "Voiture de sport",
+     "Matériau": "Résine",
+     "Thème": "MATRIX CARS",
+     "Série": "MATRIX CARS",
+     "Tranche d'âge": "17 ans et plus",
+     "Signé": "Non",
+     "Pays d'origine": "Chine",
+     "Numéro de pièce fabricant": "MX40604-152",
+     "Emballage d'origine": "Emballage d'origine"
+    }
+   },
+   "query": "J",
+   "also": [
+    "L"
+   ],
+   "ranks": {
+    "J": 17,
+    "L": 21
+   },
+   "checks": {
+    "total": 9,
+    "found": 6,
+    "pct": 67,
+    "pct_ok": false,
+    "brand": true,
+    "code": false,
+    "color": false,
+    "scale": true,
+    "logic_ok": false,
+    "other_code": [
+     "MX40604152"
+    ],
+    "year_clash": false,
+    "product_ok": false,
+    "via_details": false
+   },
+   "status": "ACTIVE"
+  },
+  {
+   "market": "EBAY_GB",
+   "title": "Matrix 1:18 Ferrari 456 Pininfarina Venice 1993 Silver Car Model",
+   "url": "https://www.ebay.co.uk/itm/800655025700?_skw=Ferrari+456+Venice&hash=itemba6ac22624:g:nMQAAeSwSbhqpozC",
+   "item": "v1|800655025700|0",
+   "seller": "wsh-diecast",
+   "price": "261.70",
+   "currency": "GBP",
+   "price_usd": 350.65,
+   "shipping": "0.00 GBP",
+   "condition": "New",
+   "location": "CN",
+   "details": {
+    "coverage": "Worldwide, some excludes",
+    "mpn": null,
+    "color": null,
+    "scale": "1:18",
+    "returns": "No returns",
+    "availability": "IN_STOCK",
+    "aspects": {
+     "Brand": "Matrix",
+     "Signed": "No",
+     "Scale": "1:18",
+     "Material": "Diecast, Resin",
+     "Age Level": "17 Years & Up",
+     "Country of Origin": "China"
+    }
+   },
+   "query": "J",
+   "also": [],
+   "ranks": {
+    "J": 20
+   },
+   "checks": {
+    "total": 9,
+    "found": 6,
+    "pct": 67,
+    "pct_ok": false,
+    "brand": true,
+    "code": false,
+    "color": true,
+    "scale": false,
+    "logic_ok": false,
+    "other_code": [],
+    "year_clash": false,
+    "product_ok": false,
+    "via_details": false
+   },
+   "status": "ACTIVE"
+  },
+  {
+   "market": "EBAY_GB",
+   "title": "Matrix 1:18 Ferrari 456 Pininfarina Venice 1993 Silver Car Model",
+   "url": "https://www.ebay.co.uk/itm/800704821985?_skw=Ferrari+456+Venice&hash=itemba6db9fae1:g:mHMAAeSwUWdqs-Br",
+   "item": "v1|800704821985|0",
+   "seller": "wsh-diecast",
+   "price": "271.39",
+   "currency": "GBP",
+   "price_usd": 363.63,
+   "shipping": "0.00 GBP",
+   "condition": "New",
+   "location": "CN",
+   "details": {
+    "coverage": "Worldwide, some excludes",
+    "mpn": null,
+    "color": "as shown",
+    "scale": "1:18",
+    "returns": "No returns",
+    "availability": "IN_STOCK",
+    "aspects": {
+     "Brand": "Matrix",
+     "Autographed": "No",
+     "Customized": "No",
+     "Color": "as shown",
+     "Scale": "1:18",
+     "Material": "Resin",
+     "Gender": "Boys & Girls",
+     "Age Level": "17 Years & Up",
+     "Country of Origin": "China"
+    }
+   },
+   "query": "J",
+   "also": [],
+   "ranks": {
+    "J": 22
+   },
+   "checks": {
+    "total": 9,
+    "found": 6,
+    "pct": 67,
+    "pct_ok": false,
+    "brand": true,
+    "code": false,
+    "color": true,
+    "scale": false,
+    "logic_ok": false,
+    "other_code": [],
+    "year_clash": false,
+    "product_ok": false,
+    "via_details": false
+   },
+   "status": "ACTIVE"
+  },
+  {
+   "market": "EBAY_GB",
+   "title": "1993 FERRARI 456 GT SEDAN VENICE PINIFARINA RED MATRIX MX40604-151 1:43 456GT",
+   "url": "https://www.ebay.co.uk/itm/389334908080?_skw=Ferrari+456+Venice&hash=item5aa62b3cb0:g:EA0AAeSweRNpMqMy",
+   "item": "v1|389334908080|0",
+   "seller": "kristov95",
+   "price": "162.51",
+   "currency": "GBP",
+   "price_usd": 217.75,
+   "shipping": "26.67 GBP",
+   "condition": "Neuf",
+   "location": "FR",
+   "details": {
+    "coverage": "Worldwide, some excludes",
+    "mpn": null,
+    "color": "Rouge",
+    "scale": null,
+    "returns": "No returns",
+    "availability": "IN_STOCK",
+    "aspects": {
+     "Marque": "Matrix",
+     "Échelle": "1:43",
+     "Marque du véhicule": "Ferrari",
+     "Modèle de véhicule": "456 gt SEDAN",
+     "Type du véhicule": "Voiture de sport",
+     "Année du véhicule": "1993",
+     "Matériau": "Résine",
+     "Thème": "MATRIX CARS",
+     "Série": "MATRIX CARS",
+     "Tranche d'âge": "17 ans et plus",
+     "Signé": "Non",
+     "Numéro de pièce fabricant": "MX40604-151"
+    }
+   },
+   "query": "J",
+   "also": [
+    "L"
+   ],
+   "ranks": {
+    "J": 23,
+    "L": 30
+   },
+   "checks": {
+    "total": 9,
+    "found": 6,
+    "pct": 67,
+    "pct_ok": false,
+    "brand": true,
+    "code": false,
+    "color": false,
+    "scale": true,
+    "logic_ok": false,
+    "other_code": [
+     "MX40604151"
+    ],
+    "year_clash": false,
+    "product_ok": false,
+    "via_details": false
+   },
+   "status": "ACTIVE"
+  },
+  {
+   "market": "EBAY_GB",
+   "title": "1993 FERRARI 456 GT SEDAN VENICE PINIFARINA YELLOW MATRIX MX40604-153 1:43 456GT",
+   "url": "https://www.ebay.co.uk/itm/366039856172?_skw=Ferrari+456+Venice&hash=item5539acf42c:g:UUQAAeSw2FtpMqS5",
+   "item": "v1|366039856172|0",
+   "seller": "kristov95",
+   "price": "162.51",
+   "currency": "GBP",
+   "price_usd": 217.75,
+   "shipping": "26.67 GBP",
+   "condition": "Neuf",
+   "location": "FR",
+   "details": {
+    "coverage": "Worldwide, some excludes",
+    "mpn": null,
+    "color": "Jaune",
+    "scale": null,
+    "returns": "No returns",
+    "availability": "IN_STOCK",
+    "aspects": {
+     "Marque": "Matrix",
+     "Échelle": "1:43",
+     "Marque du véhicule": "Ferrari",
+     "Modèle de véhicule": "456 gt SEDAN",
+     "Type du véhicule": "Voiture de sport",
+     "Année du véhicule": "1993",
+     "Matériau": "Résine",
+     "Thème": "MATRIX CARS",
+     "Série": "MATRIX CARS",
+     "Tranche d'âge": "17 ans et plus",
+     "Signé": "Non",
+     "Numéro de pièce fabricant": "MX40604-153"
+    }
+   },
+   "query": "J",
+   "also": [
+    "L"
+   ],
+   "ranks": {
+    "J": 24,
+    "L": 28
+   },
+   "checks": {
+    "total": 9,
+    "found": 6,
+    "pct": 67,
+    "pct_ok": false,
+    "brand": true,
+    "code": false,
+    "color": false,
+    "scale": true,
+    "logic_ok": false,
+    "other_code": [
+     "MX40604153"
+    ],
+    "year_clash": false,
+    "product_ok": false,
+    "via_details": false
+   },
+   "status": "ACTIVE"
+  },
+  {
+   "market": "EBAY_DE",
+   "title": "Ferrari 456 Gt Sedan 1993 Venice Pinifarina Dark Grün Matrix MX40604-152 1:43",
+   "url": "https://www.ebay.de/itm/366739437071?_skw=Ferrari+456+Venice&hash=item55635fb60f:g:LLYAAeSwPGtpMa6a",
+   "item": "v1|366739437071|0",
+   "seller": "kristov95",
+   "price": "234.00",
+   "currency": "EUR",
+   "price_usd": 261.43,
+   "shipping": "19.95 EUR",
+   "condition": "Neu",
+   "location": "FR",
+   "details": {
+    "coverage": "Worldwide, some excludes",
+    "mpn": "MX40604-152",
+    "color": "Grün",
+    "scale": null,
+    "returns": "30 calendar days",
+    "availability": "IN_STOCK",
+    "aspects": {
+     "Marke": "Matrix",
+     "Maßstab": "1:43",
+     "Markierung - fahrzeug": "Ferrari",
+     "Fahrzeugmarke": "Auto sport",
+     "Material": "Harz",
+     "Thema": "MATRIX-AUTOS",
+     "Serie": "MATRIX-AUTOS",
+     "Tranche alter": "17 jahre und vieles mehr",
+     "Unterzeichnet": "Nicht",
+     "Ursprungsland": "China",
+     "Herstellernummer": "MX40604-152",
+     "Originalverpackung": "Originalverpackung"
+    }
+   },
+   "query": "J",
+   "also": [
+    "L"
+   ],
+   "ranks": {
+    "J": 33,
+    "L": 72
+   },
+   "checks": {
+    "total": 9,
+    "found": 6,
+    "pct": 67,
+    "pct_ok": false,
+    "brand": true,
+    "code": false,
+    "color": false,
+    "scale": true,
+    "logic_ok": false,
+    "other_code": [
+     "MX40604152"
+    ],
+    "year_clash": false,
+    "product_ok": false,
+    "via_details": false
+   },
+   "status": "ACTIVE"
+  },
+  {
+   "market": "EBAY_DE",
+   "title": "Ferrari 456 Gt Sedan 1993 Venice Pinifarina Red Matrix MX40604-151 1:43 456GT",
+   "url": "https://www.ebay.de/itm/800792794233?_skw=Ferrari+456+Venice&hash=itemba72f85479:g:EA0AAeSweRNpMqMy",
+   "item": "v1|800792794233|0",
+   "seller": "kristov95",
+   "price": "234.00",
+   "currency": "EUR",
+   "price_usd": 261.43,
+   "shipping": "19.95 EUR",
+   "condition": "Neu",
+   "location": "FR",
+   "details": {
+    "coverage": "Worldwide, some excludes",
+    "mpn": "MX40604-151",
+    "color": "Rot",
+    "scale": null,
+    "returns": "30 calendar days",
+    "availability": "IN_STOCK",
+    "aspects": {
+     "Marke": "Matrix",
+     "Maßstab": "1:43",
+     "Markierung - fahrzeug": "Ferrari",
+     "Modell": "456 GT LIMOUSINE",
+     "Fahrzeugmarke": "Auto sport",
+     "Herstellungsjahr": "1993",
+     "Material": "Harz",
+     "Thema": "MATRIX-AUTOS",
+     "Serie": "MATRIX-AUTOS",
+     "Tranche alter": "17 jahre und vieles mehr",
+     "Unterzeichnet": "Nicht",
+     "Herstellernummer": "MX40604-151"
+    }
+   },
+   "query": "J",
+   "also": [
+    "L"
+   ],
+   "ranks": {
+    "J": 34,
+    "L": 73
+   },
+   "checks": {
+    "total": 9,
+    "found": 6,
+    "pct": 67,
+    "pct_ok": false,
+    "brand": true,
+    "code": false,
+    "color": false,
+    "scale": true,
+    "logic_ok": false,
+    "other_code": [
+     "MX40604151"
+    ],
+    "year_clash": false,
+    "product_ok": false,
+    "via_details": false
+   },
+   "status": "ACTIVE"
+  },
+  {
+   "market": "EBAY_IT",
+   "title": "Ferrari 456 Gt Sedan 1993 Venice Pinifarina Red Matrix MX40604-151 1:43 456GT",
+   "url": "https://www.ebay.it/itm/800766203519?_skw=Ferrari+456+Venice&hash=itemba7162967f:g:EA0AAeSweRNpMqMy",
+   "item": "v1|800766203519|0",
+   "seller": "kristov95",
+   "price": "237.90",
+   "currency": "EUR",
+   "price_usd": 265.78,
+   "shipping": "19.95 EUR",
+   "condition": "Nuovo",
+   "location": "FR",
+   "details": {
+    "coverage": "Worldwide, some excludes",
+    "mpn": "MX40604-151",
+    "color": "Rosso",
+    "scale": null,
+    "returns": "30 calendar days",
+    "availability": "IN_STOCK",
+    "aspects": {
+     "Marca": "Matrix",
+     "Scala": "1:43",
+     "Marca del veicolo": "Ferrari",
+     "Modello veicolo": "456 gt SEDAN",
+     "Tipo veicolo": "Auto sportiva",
+     "Anno del veicolo": "1993",
+     "Materiale": "Resina",
+     "Tema": "AUTO A MATRICE",
+     "Serie": "AUTO A MATRICE",
+     "Bordo età": "17 anni e altro ancora",
+     "Firmato": "Non",
+     "MPN": "MX40604-151"
+    }
+   },
+   "query": "J",
+   "also": [
+    "L"
+   ],
+   "ranks": {
+    "J": 35,
+    "L": 77
+   },
+   "checks": {
+    "total": 9,
+    "found": 6,
+    "pct": 67,
+    "pct_ok": false,
+    "brand": true,
+    "code": false,
+    "color": false,
+    "scale": true,
+    "logic_ok": false,
+    "other_code": [
+     "MX40604151"
+    ],
+    "year_clash": false,
+    "product_ok": false,
+    "via_details": false
+   },
+   "status": "ACTIVE"
+  },
+  {
+   "market": "EBAY_IT",
+   "title": "Ferrari 456 Gt Sedan 1993 Venice Pinifarina Giallo Matrix MX40604-153 1:43",
+   "url": "https://www.ebay.it/itm/366739437416?_skw=Ferrari+456+Venice&hash=item55635fb768:g:UUQAAeSw2FtpMqS5",
+   "item": "v1|366739437416|0",
+   "seller": "kristov95",
+   "price": "237.90",
+   "currency": "EUR",
+   "price_usd": 265.78,
+   "shipping": "19.95 EUR",
+   "condition": "Nuovo",
+   "location": "FR",
+   "details": {
+    "coverage": "Worldwide, some excludes",
+    "mpn": "MX40604-153",
+    "color": "Giallo",
+    "scale": null,
+    "returns": "30 calendar days",
+    "availability": "IN_STOCK",
+    "aspects": {
+     "Marca": "Matrix",
+     "Scala": "1:43",
+     "Marca del veicolo": "Ferrari",
+     "Modello veicolo": "456 GT BERLINA",
+     "Tipo veicolo": "Macchina sportivi",
+     "Anno del veicolo": "1993",
+     "Materiale": "Resina",
+     "Tema": "AUTO A MATRICE",
+     "Serie": "AUTO A MATRICE",
+     "Bordo età": "17 anni e altro ancora",
+     "Firmato": "No",
+     "MPN": "MX40604-153"
+    }
+   },
+   "query": "J",
+   "also": [
+    "L"
+   ],
+   "ranks": {
+    "J": 36,
+    "L": 75
+   },
+   "checks": {
+    "total": 9,
+    "found": 6,
+    "pct": 67,
+    "pct_ok": false,
+    "brand": true,
+    "code": false,
+    "color": false,
+    "scale": true,
+    "logic_ok": false,
+    "other_code": [
+     "MX40604153"
+    ],
+    "year_clash": false,
+    "product_ok": false,
+    "via_details": false
+   },
+   "status": "ACTIVE"
+  },
+  {
+   "market": "EBAY_IT",
+   "title": "FERRARI 456 GT SEDAN 1993 VENICE PININFARINA VERDE SCURO MATRIX MX40604-152 1:43",
+   "url": "https://www.ebay.it/itm/366731035366?_skw=Ferrari+456+Venice&hash=item5562df82e6:g:LLYAAeSwPGtpMa6a",
+   "item": "v1|366731035366|0",
+   "seller": "kristov95",
+   "price": "237.90",
+   "currency": "EUR",
+   "price_usd": 265.78,
+   "shipping": "19.95 EUR",
+   "condition": "Nuovo",
+   "location": "FR",
+   "details": {
+    "coverage": "Worldwide, some excludes",
+    "mpn": "MX40604-152",
+    "color": "Verde",
+    "scale": null,
+    "returns": "30 calendar days",
+    "availability": "IN_STOCK",
+    "aspects": {
+     "Marca": "Matrix",
+     "Scala": "1:43",
+     "Marca del veicolo": "Ferrari",
+     "Tipo veicolo": "Macchina sportivi",
+     "Materiale": "Resina",
+     "Tema": "AUTO A MATRICE",
+     "Serie": "AUTO A MATRICE",
+     "Bordo età": "17 anni e altro ancora",
+     "Firmato": "No",
+     "Paese di origine": "Cina",
+     "MPN": "MX40604-152",
+     "Imballaggio originale": "Imballaggio originale"
+    }
+   },
+   "query": "J",
+   "also": [
+    "L"
+   ],
+   "ranks": {
+    "J": 37,
+    "L": 76
+   },
+   "checks": {
+    "total": 9,
+    "found": 6,
+    "pct": 67,
+    "pct_ok": false,
+    "brand": true,
+    "code": false,
+    "color": false,
+    "scale": true,
+    "logic_ok": false,
+    "other_code": [
+     "MX40604152"
+    ],
+    "year_clash": false,
+    "product_ok": false,
+    "via_details": false
+   },
+   "status": "ACTIVE"
+  },
+  {
+   "market": "EBAY_ES",
+   "title": "Ferrari 456 Gt Sedan 1993 Venice Pinifarina Amarillo Matrix MX40604-153 1:43",
+   "url": "https://www.ebay.es/itm/366761592811?_skw=Ferrari+456+Venice&hash=item5564b1c7eb:g:UUQAAeSw2FtpMqS5",
+   "item": "v1|366761592811|0",
+   "seller": "kristov95",
+   "price": "235.95",
+   "currency": "EUR",
+   "price_usd": 263.6,
+   "shipping": "19.95 EUR",
+   "condition": "Nuevo",
+   "location": "FR",
+   "details": {
+    "coverage": "Worldwide, some excludes",
+    "mpn": null,
+    "color": "Amarillo",
+    "scale": null,
+    "returns": "30 calendar days",
+    "availability": "IN_STOCK",
+    "aspects": {
+     "Marca": "Matrix",
+     "Escala": "1:43",
+     "Fabricante del vehículo": "Ferrari",
+     "Modelo del vehículo": "456 gt SEDÁN",
+     "Tipo de vehículo": "Coche deportivo",
+     "Años del vehículo": "1993",
+     "Material": "Resina",
+     "Tema": "COCHES DE MATRIZ",
+     "Serie": "COCHES DE MATRIZ",
+     "Canto edad": "17 años y más",
+     "Firmado Por": "Sin",
+     "Código de artículo del fabricante": "MX40604-153"
+    }
+   },
+   "query": "J",
+   "also": [
+    "L"
+   ],
+   "ranks": {
+    "J": 40,
+    "L": 78
+   },
+   "checks": {
+    "total": 9,
+    "found": 6,
+    "pct": 67,
+    "pct_ok": false,
+    "brand": true,
+    "code": false,
+    "color": false,
+    "scale": true,
+    "logic_ok": false,
+    "other_code": [
+     "MX40604153"
+    ],
+    "year_clash": false,
+    "product_ok": false,
+    "via_details": false
+   },
+   "status": "ACTIVE"
+  },
+  {
+   "market": "EBAY_GB",
+   "title": "MX40604-151 FERRARI 456 GT Red Sedan - 1993 to 1/43 from MATRIX",
+   "url": "https://www.ebay.co.uk/itm/388027887408?_skw=MX40604-142+1%3A43+Matrix+Ferrari&hash=item5a5843af30:g:LgsAAOSwn5dmp3ba",
+   "item": "v1|388027887408|0",
+   "seller": "bmt-21",
+   "price": "101.22",
+   "currency": "GBP",
+   "price_usd": 135.62,
+   "shipping": "12.66 GBP",
+   "condition": "New",
+   "location": "FR",
+   "query": "D",
+   "also": [
+    "E",
+    "F",
+    "G",
+    "H",
+    "I"
+   ],
+   "ranks": {
+    "D": 32,
+    "E": 13,
+    "F": 9,
+    "G": 14,
+    "H": 15,
+    "I": 14
+   },
+   "checks": {
+    "total": 9,
+    "found": 5,
+    "pct": 56,
+    "pct_ok": false,
+    "brand": true,
+    "code": false,
+    "color": false,
+    "scale": true,
+    "logic_ok": false,
+    "other_code": [
+     "MX40604151"
+    ],
+    "year_clash": false,
+    "product_ok": false,
+    "via_details": false
+   },
+   "status": "ACTIVE"
+  },
+  {
+   "market": "EBAY_GB",
+   "title": "MX40604-152 FERRARI 456 GT Green Sedan - 1993 at 1/43 MATRIX",
+   "url": "https://www.ebay.co.uk/itm/388027888566?_skw=MX40604-142+1%3A43+Matrix+Ferrari&hash=item5a5843b3b6:g:Z04AAOSwtLVmp3df",
+   "item": "v1|388027888566|0",
+   "seller": "bmt-21",
+   "price": "101.22",
+   "currency": "GBP",
+   "price_usd": 135.62,
+   "shipping": "12.66 GBP",
+   "condition": "New",
+   "location": "FR",
+   "query": "D",
+   "also": [
+    "E",
+    "F",
+    "G",
+    "H",
+    "I"
+   ],
+   "ranks": {
+    "D": 33,
+    "E": 14,
+    "F": 12,
+    "G": 15,
+    "H": 16,
+    "I": 15
+   },
+   "checks": {
+    "total": 9,
+    "found": 5,
+    "pct": 56,
+    "pct_ok": false,
+    "brand": true,
+    "code": false,
+    "color": false,
+    "scale": true,
+    "logic_ok": false,
+    "other_code": [
+     "MX40604152"
+    ],
+    "year_clash": false,
+    "product_ok": false,
+    "via_details": false
+   },
+   "status": "ACTIVE"
+  },
+  {
+   "market": "EBAY_GB",
+   "title": "MX40604-153 FERRARI 456 GT Yellow Sedan - 1993 at 1/43 MATRIX",
+   "url": "https://www.ebay.co.uk/itm/388027889689?_skw=MX40604-142+1%3A43+Matrix+Ferrari&hash=item5a5843b819:g:84cAAOSw9Zlmp3Uy",
+   "item": "v1|388027889689|0",
+   "seller": "bmt-21",
+   "price": "101.22",
+   "currency": "GBP",
+   "price_usd": 135.62,
+   "shipping": "12.66 GBP",
+   "condition": "New",
+   "location": "FR",
+   "query": "D",
+   "also": [
+    "E",
+    "F",
+    "G",
+    "H",
+    "I"
+   ],
+   "ranks": {
+    "D": 38,
+    "E": 19,
+    "F": 16,
+    "G": 16,
+    "H": 17,
+    "I": 25
+   },
+   "checks": {
+    "total": 9,
+    "found": 5,
+    "pct": 56,
+    "pct_ok": false,
+    "brand": true,
+    "code": false,
+    "color": false,
+    "scale": true,
+    "logic_ok": false,
+    "other_code": [
+     "MX40604153"
+    ],
+    "year_clash": false,
+    "product_ok": false,
+    "via_details": false
+   },
+   "status": "ACTIVE"
+  },
+  {
+   "market": "EBAY_US",
+   "title": "Matrix 1:18 Ferrari 456 Pininfarina Venice Shooting Brake Silver Red Car",
+   "url": "https://www.ebay.com/itm/397938160193?_skw=Ferrari+456+Venice&hash=item5ca6f67241:g:-4kAAeSwYOtqApHZ",
+   "item": "v1|397938160193|666244214572",
+   "seller": "lyh333",
+   "price": "276.01",
+   "currency": "USD",
+   "price_usd": 276.01,
+   "shipping": "20.00 USD",
+   "condition": "New",
+   "location": "CN",
+   "query": "J",
+   "also": [],
+   "ranks": {
+    "J": 1
+   },
+   "checks": {
+    "total": 9,
+    "found": 5,
+    "pct": 56,
+    "pct_ok": false,
+    "brand": true,
+    "code": false,
+    "color": true,
+    "scale": false,
+    "logic_ok": false,
+    "other_code": [],
+    "year_clash": false,
+    "product_ok": false,
+    "via_details": false
+   },
+   "status": "ACTIVE"
+  },
+  {
+   "market": "EBAY_US",
+   "title": "Matrix 1:18 Ferrari 456 Pininfarina Venice 1993 Red Car Model",
+   "url": "https://www.ebay.com/itm/298700793867?_skw=Ferrari+456+Venice&hash=item458bf4680b:g:l6gAAeSw-Fxqs9~8&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7na%2Bu2E%2B7rZvtSxDKdXVnCeb0G1csIsBWLheIc7%2Fb9kmL3CxbnbRbdIkAdGhOtcEngnqUN1idhGDU1qfm5TbK3o1xwzFYpCqYKImPYGD6z%2F7%2Fwztt9pPpwJ6MU5FivQiQRfixLUnysSr746UvoGINXkA0BugUYL272wFIQWYBlYEsB2U4wNnQwOuSPG6m3MZaym%2FWPMCYb4QMRI2hMGrS%2FrjFLsUHthgQ5QSgrtFsZxlKKVWPc%2B0aU%2B2oj9XYROHzNGr%2F%2B2StRYRA%2BEFOyLIwPVHIRm3PbtuqqtSgsQuAG%2B2A%3D%3D",
+   "item": "v1|298700793867|0",
+   "seller": "atomic-diecast",
+   "price": "363.80",
+   "currency": "USD",
+   "price_usd": 363.8,
+   "shipping": "9.50 USD",
+   "condition": "New",
+   "location": "CN",
+   "query": "J",
+   "also": [],
+   "ranks": {
+    "J": 3
+   },
+   "checks": {
+    "total": 9,
+    "found": 5,
+    "pct": 56,
+    "pct_ok": false,
+    "brand": true,
+    "code": false,
+    "color": false,
+    "scale": false,
+    "logic_ok": false,
+    "other_code": [],
+    "year_clash": false,
+    "product_ok": false,
+    "via_details": false
+   },
+   "status": "ACTIVE"
+  },
+  {
+   "market": "EBAY_US",
+   "title": "MATRIX SCALE MODELS - FERRARI 456 Venice Pinifarina Sedan 1993 Red - Limit...",
+   "url": "https://www.ebay.com/itm/177275908074?_skw=Ferrari+456+Venice&hash=item294677afea:g:FZ4AAeSwWUhqVW9i&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7mVAWmUNKmUQo54TWsdGBnrAdaI0I9k09cqdgLZRkdQMqdo28OMKC%2BYGpE8XF6TNCW9esAXI%2BeWu4qu8auXxAKvEyk9vSVcZWNBu%2BoNo4SWoq7tRRPKcL45wg89V1JtLDAksioT2vtlzpDz9UUE2ru%2BqMhqgGTBYQxYDWE7%2BwW%2BD7o0Wgr6BTt49XvKSk36I%2F%2Bf%2BXs0RkPlmkwDTsPKFqyxyUfnCKBawr4jMeVNcY0Ky0uRfJzt2C%2Fp8L3izegH8scpnernB8heFlwvBNmfj7Mj1mp4rOH%2BjPnGddsBGehl3A%3D%3D",
+   "item": "v1|177275908074|0",
+   "seller": "marketoy",
+   "price": "121.86",
+   "currency": "USD",
+   "price_usd": 121.86,
+   "shipping": "55.74 USD",
+   "condition": "Nuevo",
+   "location": "FR",
+   "query": "J",
+   "also": [
+    "L"
+   ],
+   "ranks": {
+    "J": 4,
+    "L": 4
+   },
+   "checks": {
+    "total": 9,
+    "found": 5,
+    "pct": 56,
+    "pct_ok": false,
+    "brand": true,
+    "code": false,
+    "color": false,
+    "scale": false,
+    "logic_ok": false,
+    "other_code": [],
+    "year_clash": false,
+    "product_ok": false,
+    "via_details": false
+   },
+   "status": "ACTIVE"
+  },
+  {
+   "market": "EBAY_US",
+   "title": "Matrix 1:18 Ferrari 456 Pininfarina Venice Shooting Brake 1993 Collectible Car",
+   "url": "https://www.ebay.com/itm/157869767200?_skw=Ferrari+456+Venice&hash=item24c1c57a20:g:we0AAeSwl5xp8eQ6",
+   "item": "v1|157869767200|0",
+   "seller": "dyxyz1",
+   "price": "329.00",
+   "currency": "USD",
+   "price_usd": 329.0,
+   "shipping": "49.99 USD",
+   "condition": "New",
+   "location": "CN",
+   "query": "J",
+   "also": [],
+   "ranks": {
+    "J": 5
+   },
+   "checks": {
+    "total": 9,
+    "found": 5,
+    "pct": 56,
+    "pct_ok": false,
+    "brand": true,
+    "code": false,
+    "color": false,
+    "scale": false,
+    "logic_ok": false,
+    "other_code": [],
+    "year_clash": false,
+    "product_ok": false,
+    "via_details": false
+   },
+   "status": "ACTIVE"
+  },
+  {
+   "market": "EBAY_US",
+   "title": "MATRIX SCALE MODELS,FERRARI 456 Venice Pinifarina Sedan 1993 Red - Limited to...",
+   "url": "https://www.ebay.com/itm/236361800756?_skw=Ferrari+456+Venice&hash=item370842dc34:g:UdgAAeSwusNqVxFG",
+   "item": "v1|236361800756|0",
+   "seller": "collect-world-sarl",
+   "price": "150.11",
+   "currency": "USD",
+   "price_usd": 150.11,
+   "shipping": "33.50 USD",
+   "condition": "New",
+   "location": "FR",
+   "query": "J",
+   "also": [
+    "L"
+   ],
+   "ranks": {
+    "J": 6,
+    "L": 5
+   },
+   "checks": {
+    "total": 9,
+    "found": 5,
+    "pct": 56,
+    "pct_ok": false,
+    "brand": true,
+    "code": false,
+    "color": false,
+    "scale": false,
+    "logic_ok": false,
+    "other_code": [],
+    "year_clash": false,
+    "product_ok": false,
+    "via_details": false
+   },
+   "status": "ACTIVE"
+  },
+  {
+   "market": "EBAY_US",
+   "title": "MATRIX SCALE MODELS - FERRARI 456 Venice Pinifarina Sedan 1993 Red - Limited ...",
+   "url": "https://www.ebay.com/itm/176900544331?_skw=Ferrari+456+Venice&hash=item293018174b:g:q68AAeSw3QFqVUnq",
+   "item": "v1|176900544331|0",
+   "seller": "marketoy",
+   "price": "130.55",
+   "currency": "USD",
+   "price_usd": 130.55,
+   "shipping": "58.79 USD",
+   "condition": "New",
+   "location": "FR",
+   "query": "J",
+   "also": [
+    "L"
+   ],
+   "ranks": {
+    "J": 9,
+    "L": 9
+   },
+   "checks": {
+    "total": 9,
+    "found": 5,
+    "pct": 56,
+    "pct_ok": false,
+    "brand": true,
+    "code": false,
+    "color": false,
+    "scale": false,
+    "logic_ok": false,
+    "other_code": [],
+    "year_clash": false,
+    "product_ok": false,
+    "via_details": false
+   },
+   "status": "ACTIVE"
+  },
+  {
+   "market": "EBAY_US",
+   "title": "Matrix 1:18 Ferrari 456 Pininfarina Venice Shooting Brake 1993 Collectible Car",
+   "url": "https://www.ebay.com/itm/318383152617?_skw=Ferrari+456+Venice&hash=item4a211d5de9:g:-a0AAeSwThVpmzw~",
+   "item": "v1|318383152617|0",
+   "seller": "njianxuanshang",
+   "price": "359.99",
+   "currency": "USD",
+   "price_usd": 359.99,
+   "shipping": "59.99 USD",
+   "condition": "Used",
+   "location": "CN",
+   "query": "J",
+   "also": [],
+   "ranks": {
+    "J": 11
+   },
+   "checks": {
+    "total": 9,
+    "found": 5,
+    "pct": 56,
+    "pct_ok": false,
+    "brand": true,
+    "code": false,
+    "color": false,
+    "scale": false,
+    "logic_ok": false,
+    "other_code": [],
+    "year_clash": false,
+    "product_ok": false,
+    "via_details": false
+   },
+   "status": "ACTIVE"
+  },
+  {
+   "market": "EBAY_GB",
+   "title": "Matrix 1:18 Ferrari 456 Pininfarina Venice 1993 Red Car Model",
+   "url": "https://www.ebay.co.uk/itm/800704822137?_skw=Ferrari+456+Venice&hash=itemba6db9fb79:g:l6gAAeSw-Fxqs9~8&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7lm%2FVi3dJLC%2F7%2Fsbt3yeeQk2oGzGZBpyE%2B8fItuNNOYDYWqSqV7inFlNfDNONl0XS2bTupEibgq4%2BqSXRzuGHq%2FiN5LJjh3SXjxdlVmHDvZSbxxrDTGlIDSu6%2BWYK5YRhcI4P5JCzrFCgM5rmAQCrGRkbeVB7hxRASDnv%2FzKL%2BOjrWmRzp2C6vby6bgBr8bRm%2BNuvgdFkDM2t6KMg9EwbTcS%2FzxKHYLhna2EZzv0z3hCGGrx9M2jaX7x%2BIzeKLJnsNNyr4RtLpBBi4N1BElcPHTUA1iwZtXzLkwQHr1weLTkQ%3D%3D",
+   "item": "v1|800704822137|0",
+   "seller": "wsh-diecast",
+   "price": "271.39",
+   "currency": "GBP",
+   "price_usd": 363.63,
+   "shipping": "0.00 GBP",
+   "condition": "New",
+   "location": "CN",
+   "query": "J",
+   "also": [],
+   "ranks": {
+    "J": 16
+   },
+   "checks": {
+    "total": 9,
+    "found": 5,
+    "pct": 56,
+    "pct_ok": false,
+    "brand": true,
+    "code": false,
+    "color": false,
+    "scale": false,
+    "logic_ok": false,
+    "other_code": [],
+    "year_clash": false,
+    "product_ok": false,
+    "via_details": false
+   },
+   "status": "ACTIVE"
+  },
+  {
+   "market": "EBAY_GB",
+   "title": "MATRIX SCALE MODELS, FERRARI 456 Venice Pinifarina Sedan 1993 Red - Limited t...",
+   "url": "https://www.ebay.co.uk/itm/336077856513?_skw=Ferrari+456+Venice&hash=item4e3fcd1f01:g:99oAAeSw~LpqVgPT&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7nUvxAvE0s9Ns8lC0mEIl8BOa1IIY1cTkplfCu1nxIobYd8x33pfQc8Rma2sQdCWXYnE1TeJu2UteBBbc5HHoSpRP%2BOa2OpP8eaJlBivWHh09ffIXUiMUUpfA15SHPBWqJ4g%2B%2BAs8QyHiqGaTf5feL6bKTbv6JrHhFzB0EGQqfsKj%2F6C5Zfn%2BnBuVtDsjDTCpzyA%2Fmc7tCt9lMAgS7lYXt%2FT8woYZ5fWZDi%2B2qJ5uv4Mi50xvitQ6lnRyRg4en%2BJZiICOj%2B5tP091SZ5BVomkNEV8uD5ceoyMo%2Ff0eYzE7Ocg%3D%3D",
+   "item": "v1|336077856513|0",
+   "seller": "collect-world-sarl",
+   "price": "123.70",
+   "currency": "GBP",
+   "price_usd": 165.74,
+   "shipping": "20.40 GBP",
+   "condition": "New",
+   "location": "FR",
+   "query": "J",
+   "also": [
+    "L"
+   ],
+   "ranks": {
+    "J": 18,
+    "L": 46
+   },
+   "checks": {
+    "total": 9,
+    "found": 5,
+    "pct": 56,
+    "pct_ok": false,
+    "brand": true,
+    "code": false,
+    "color": false,
+    "scale": false,
+    "logic_ok": false,
+    "other_code": [],
+    "year_clash": false,
+    "product_ok": false,
+    "via_details": false
+   },
+   "status": "ACTIVE"
+  },
+  {
+   "market": "EBAY_GB",
+   "title": "MATRIX SCALE MODELS, FERRARI 456 Venice Pinifarina Sedan 1993 Red - Limited ...",
+   "url": "https://www.ebay.co.uk/itm/336077856519?_skw=Ferrari+456+Venice&hash=item4e3fcd1f07:g:HEAAAeSwGflqmgv1",
+   "item": "v1|336077856519|0",
+   "seller": "collect-world-sarl",
+   "price": "91.59",
+   "currency": "GBP",
+   "price_usd": 122.72,
+   "shipping": "16.63 GBP",
+   "condition": "Neuf",
+   "location": "FR",
+   "query": "J",
+   "also": [
+    "L"
+   ],
+   "ranks": {
+    "J": 21,
+    "L": 65
+   },
+   "checks": {
+    "total": 9,
+    "found": 5,
+    "pct": 56,
+    "pct_ok": false,
+    "brand": true,
+    "code": false,
+    "color": false,
+    "scale": false,
+    "logic_ok": false,
+    "other_code": [],
+    "year_clash": false,
+    "product_ok": false,
+    "via_details": false
+   },
+   "status": "ACTIVE"
+  },
+  {
+   "market": "EBAY_DE",
+   "title": "MATRIX SCALE MODELS - FERRARI 456 Venice Pinifarina Sedan 1993 Rot - Limitier...",
+   "url": "https://www.ebay.de/itm/176900544319?_skw=Ferrari+456+Venice&hash=item293018173f:g:dLAAAeSw1vZqVUlE",
+   "item": "v1|176900544319|0",
+   "seller": "marketoy",
+   "price": "109.19",
+   "currency": "EUR",
+   "price_usd": 121.99,
+   "shipping": "11.50 EUR",
+   "condition": "Neu",
+   "location": "FR",
+   "query": "J",
+   "also": [
+    "L"
+   ],
+   "ranks": {
+    "J": 30,
+    "L": 71
+   },
+   "checks": {
+    "total": 9,
+    "found": 5,
+    "pct": 56,
+    "pct_ok": false,
+    "brand": true,
+    "code": false,
+    "color": false,
+    "scale": false,
+    "logic_ok": false,
+    "other_code": [],
+    "year_clash": false,
+    "product_ok": false,
+    "via_details": false
+   },
+   "status": "ACTIVE"
+  },
+  {
+   "market": "EBAY_DE",
+   "title": "MATRIX SCALE MODELS, FERRARI 456 Venice Pinifarina Sedan 1993 Rot - Limitiert...",
+   "url": "https://www.ebay.de/itm/236212851110?_skw=Ferrari+456+Venice&hash=item36ff6211a6:g:8V0AAeSwgCRqVgPn",
+   "item": "v1|236212851110|0",
+   "seller": "collect-world-sarl",
+   "price": "109.90",
+   "currency": "EUR",
+   "price_usd": 122.78,
+   "shipping": "11.95 EUR",
+   "condition": "Neu",
+   "location": "FR",
+   "query": "J",
+   "also": [
+    "L"
+   ],
+   "ranks": {
+    "J": 32,
+    "L": 74
+   },
+   "checks": {
+    "total": 9,
+    "found": 5,
+    "pct": 56,
+    "pct_ok": false,
+    "brand": true,
+    "code": false,
+    "color": false,
+    "scale": false,
+    "logic_ok": false,
+    "other_code": [],
+    "year_clash": false,
+    "product_ok": false,
+    "via_details": false
+   },
+   "status": "ACTIVE"
+  },
+  {
+   "market": "EBAY_ES",
+   "title": ",MATRIX SCALE MODELS, FERRARI 456 Venice Pinifarina Berlina 1993 Rojo - Limit...",
+   "url": "https://www.ebay.es/itm/236212851112?_skw=Ferrari+456+Venice&hash=item36ff6211a8:g:kl8AAeSwJM5qVgNc&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7kbevigPKxdImTsWIoR9Dgbc18281MehnvNoQNNyZ2U0N2VXdGsK%2BE9h3Bm%2Fiy8u1%2FJxkVUwLTSNiP1Haha8AJE4DGXGDkUDYS3%2BwYiIlCQ6Z4g5fvX2EpoDPGaJmUf15abTNFDeZprccSBOpT%2FQUDikMvFYq41n1v4eQg79MdWRH%2Fve%2Fu0ZZk%2BYn0%2F%2B3YWhFl0yA%2BA8OWK%2FXbvox21boSzbC0wqAb7AZ%2FZdu4vDExVSg4AKAnZpIQtmr%2BagkVdxhMwPPXOWDL6AkIe%2FwjkWg4C9xVGzxPXyMiL7JfPSQtHww%3D%3D",
+   "item": "v1|236212851112|0",
+   "seller": "collect-world-sarl",
+   "price": "110.81",
+   "currency": "EUR",
+   "price_usd": 123.8,
+   "shipping": "11.95 EUR",
+   "condition": "Nuevo",
+   "location": "FR",
+   "query": "J",
+   "also": [
+    "L"
+   ],
+   "ranks": {
+    "J": 38,
+    "L": 79
+   },
+   "checks": {
+    "total": 9,
+    "found": 5,
+    "pct": 56,
+    "pct_ok": false,
+    "brand": true,
+    "code": false,
+    "color": false,
+    "scale": false,
+    "logic_ok": false,
+    "other_code": [],
+    "year_clash": false,
+    "product_ok": false,
+    "via_details": false
+   },
+   "status": "ACTIVE"
+  },
+  {
+   "market": "EBAY_ES",
+   "title": "Ferrari 456 Gt Sedan 1993 Venice Pinifarina Oscuro Verde Matrix MX40604-152 1:",
+   "url": "https://www.ebay.es/itm/800848207678?_skw=Ferrari+456+Venice&hash=itemba7645df3e:g:LLYAAeSwPGtpMa6a",
+   "item": "v1|800848207678|0",
+   "seller": "kristov95",
+   "price": "235.95",
+   "currency": "EUR",
+   "price_usd": 263.6,
+   "shipping": "19.95 EUR",
+   "condition": "Nuevo",
+   "location": "FR",
+   "query": "J",
+   "also": [
+    "L"
+   ],
+   "ranks": {
+    "J": 39,
+    "L": 80
+   },
+   "checks": {
+    "total": 9,
+    "found": 5,
+    "pct": 56,
+    "pct_ok": false,
+    "brand": true,
+    "code": false,
+    "color": false,
+    "scale": false,
+    "logic_ok": false,
+    "other_code": [
+     "MX40604152"
+    ],
+    "year_clash": false,
+    "product_ok": false,
+    "via_details": false
+   },
+   "status": "ACTIVE"
+  },
+  {
+   "market": "EBAY_US",
+   "title": "1:43 MATRIX Ferrari 456Gt Sedan 1993 Green Met MX40604-152 MMC",
+   "url": "https://www.ebay.com/itm/318572616168?_skw=MX40604-142+1%3A43+Matrix+Ferrari&hash=item4a2c6859e8:g:d00AAeSwc5lqU5Zi",
+   "item": "v1|318572616168|0",
+   "seller": "mmc-italia",
+   "price": "120.95",
+   "currency": "USD",
+   "price_usd": 120.95,
+   "shipping": "36.66 USD",
+   "condition": "New",
+   "location": "IT",
+   "query": "D",
+   "also": [
+    "E",
+    "F",
+    "H"
+   ],
+   "ranks": {
+    "D": 4,
+    "E": 2,
+    "F": 1,
+    "H": 1
+   },
+   "checks": {
+    "total": 9,
+    "found": 4,
+    "pct": 44,
+    "pct_ok": false,
+    "brand": true,
+    "code": false,
+    "color": false,
+    "scale": true,
+    "logic_ok": false,
+    "other_code": [
+     "MX40604152"
+    ],
+    "year_clash": false,
+    "product_ok": false,
+    "via_details": false
+   },
+   "status": "ACTIVE"
+  },
+  {
+   "market": "EBAY_US",
+   "title": "Matrix 1/43 Scale MX40604-101 - 1960 Ferrari 250GT Comp Prototype - Met Silver",
+   "url": "https://www.ebay.com/itm/405348900186?_skw=MX40604-142+1%3A43+Matrix+Ferrari&hash=item5e60ad5d5a:g:9ZoAAeSw5YJqTmRl",
+   "item": "v1|405348900186|0",
+   "seller": "rmtoysltd",
+   "price": "216.99",
+   "currency": "USD",
+   "price_usd": 216.99,
+   "shipping": "0.00 USD",
+   "condition": "Used",
+   "location": "GB",
+   "query": "D",
+   "also": [],
+   "ranks": {
+    "D": 5
+   },
+   "checks": {
+    "total": 9,
+    "found": 4,
+    "pct": 44,
+    "pct_ok": false,
+    "brand": true,
+    "code": false,
+    "color": true,
+    "scale": true,
+    "logic_ok": true,
+    "other_code": [
+     "MX40604101"
+    ],
+    "year_clash": true,
+    "product_ok": false,
+    "via_details": false
+   },
+   "status": "ACTIVE"
+  },
+  {
+   "market": "EBAY_US",
+   "title": "Matrix Scale Models MX40604-152 Ferrari - 456Gt Sedan 1993 - Green Met - 1/43",
+   "url": "https://www.ebay.com/itm/940009927764?_skw=MX40604-142+1%3A43+Matrix+Ferrari&hash=itemdadcf53454:g:kbQAAeSwwvJq5Wgc",
+   "item": "v1|940009927764|0",
+   "seller": "model_marris",
+   "price": "128.35",
+   "currency": "USD",
+   "price_usd": 128.35,
+   "shipping": "44.58 USD",
+   "condition": "New",
+   "location": "IT",
+   "query": "D",
+   "also": [
+    "E",
+    "F"
+   ],
+   "ranks": {
+    "D": 6,
+    "E": 3,
+    "F": 2
+   },
+   "checks": {
+    "total": 9,
+    "found": 4,
+    "pct": 44,
+    "pct_ok": false,
+    "brand": true,
+    "code": false,
+    "color": false,
+    "scale": true,
+    "logic_ok": false,
+    "other_code": [
+     "MX40604152"
+    ],
+    "year_clash": false,
+    "product_ok": false,
+    "via_details": false
+   },
+   "status": "ACTIVE"
+  },
+  {
+   "market": "EBAY_US",
+   "title": "Matrix 1:43 Ferrari BB512 Targa 1978 Silver Modified Open Top Sports Car Model",
+   "url": "https://www.ebay.com/itm/298623737989?_skw=MX40604-142+1%3A43+Matrix+Ferrari&hash=item45875ca085:g:c3oAAeSwMCJoZkpe",
+   "item": "v1|298623737989|0",
+   "seller": "atomic-diecast",
+   "price": "111.12",
+   "currency": "USD",
+   "price_usd": 111.12,
+   "shipping": "12.00 USD",
+   "condition": "New",
+   "location": "CN",
+   "query": "D",
+   "also": [],
+   "ranks": {
+    "D": 23
+   },
+   "checks": {
+    "total": 9,
+    "found": 4,
+    "pct": 44,
+    "pct_ok": false,
+    "brand": true,
+    "code": false,
+    "color": true,
+    "scale": true,
+    "logic_ok": true,
+    "other_code": [],
+    "year_clash": true,
+    "product_ok": false,
+    "via_details": false
+   },
+   "status": "ACTIVE"
+  },
+  {
+   "market": "EBAY_GB",
+   "title": "1:43 MATRIX Ferrari 456Gt Sedan 1993 Green Met MX40604-152 Model",
+   "url": "https://www.ebay.co.uk/itm/198491683164?_skw=MX40604-142+1%3A43+Matrix+Ferrari&hash=item2e3706b95c:g:HYUAAeSwimlqUleA",
+   "item": "v1|198491683164|0",
+   "seller": "bimax-models",
+   "price": "102.25",
+   "currency": "GBP",
+   "price_usd": 137.0,
+   "shipping": "9.74 GBP",
+   "condition": "New",
+   "location": "IT",
+   "query": "D",
+   "also": [
+    "E",
+    "F",
+    "G",
+    "H",
+    "I"
+   ],
+   "ranks": {
+    "D": 29,
+    "E": 15,
+    "F": 7,
+    "G": 8,
+    "H": 5,
+    "I": 7
+   },
+   "checks": {
+    "total": 9,
+    "found": 4,
+    "pct": 44,
+    "pct_ok": false,
+    "brand": true,
+    "code": false,
+    "color": false,
+    "scale": true,
+    "logic_ok": false,
+    "other_code": [
+     "MX40604152"
+    ],
+    "year_clash": false,
+    "product_ok": false,
+    "via_details": false
+   },
+   "status": "ACTIVE"
+  },
+  {
+   "market": "EBAY_GB",
+   "title": "Matrix Scale Models MX40604-152 Ferrari - 456Gt Sedan 1993 - Green Met - 1/43",
+   "url": "https://www.ebay.co.uk/itm/257802370938?_skw=MX40604-142+1%3A43+Matrix+Ferrari&hash=item3c0637ff7a:g:kbQAAeSwwvJq5Wgc",
+   "item": "v1|257802370938|0",
+   "seller": "model_marris",
+   "price": "114.95",
+   "currency": "GBP",
+   "price_usd": 154.02,
+   "shipping": "19.91 GBP",
+   "condition": "New",
+   "location": "IT",
+   "query": "D",
+   "also": [
+    "E",
+    "F",
+    "G",
+    "H",
+    "I"
+   ],
+   "ranks": {
+    "D": 34,
+    "E": 17,
+    "F": 13,
+    "G": 19,
+    "H": 18,
+    "I": 16
+   },
+   "checks": {
+    "total": 9,
+    "found": 4,
+    "pct": 44,
+    "pct_ok": false,
+    "brand": true,
+    "code": false,
+    "color": false,
+    "scale": true,
+    "logic_ok": false,
+    "other_code": [
+     "MX40604152"
+    ],
+    "year_clash": false,
+    "product_ok": false,
+    "via_details": false
+   },
+   "status": "ACTIVE"
+  },
+  {
+   "market": "EBAY_GB",
+   "title": "Matrix Ferrari 250GT Berlinetta SWB Competition Silver 1960 1/43 Scale",
+   "url": "https://www.ebay.co.uk/itm/196719083356?_skw=MX40604-142+1%3A43+Matrix+Ferrari&hash=item2dcd5eff5c:g:DU8AAOSwgZ5nCn5a&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7kB7zkI3aLp34kbqMWguuOi67lwqBDvMcQKN0Y8xwHgfiM1ugorkOfkysGnsMyG9xVuDEmi5uwRlV4MrjgGAULM7UXeQlQjZNvGshrRWxdRb1I3cq5O5%2ByexlHgr4z%2FDgs2mSV251VIHzWC8Ei3lZJ8nv1owoHXs%2BK0FNd3RxoNC7D%2FCWX9Id7Ki%2FecrzNVJwbwf0PXMbo3K2e6UK%2FPsE5233hYyjRnQIjNiEQ6SpgDdvINpxJQ2ycf%2B2IqEpp2Uw4GA6Nhf0talp3eBbVkKP0%2BfSS%2Fl3sXJtwpEaT3hn7riyMMKT%2FzyJ33FHhoRyLcjNE%3D",
+   "item": "v1|196719083356|0",
+   "seller": "stranger-tings",
+   "price": "119.99",
+   "currency": "GBP",
+   "price_usd": 160.77,
+   "shipping": "4.95 GBP",
+   "condition": "New",
+   "location": "GB",
+   "query": "D",
+   "also": [
+    "E",
+    "F",
+    "G",
+    "H",
+    "I"
+   ],
+   "ranks": {
+    "D": 39,
+    "E": 29,
+    "F": 17,
+    "G": 24,
+    "H": 24,
+    "I": 18
+   },
+   "checks": {
+    "total": 9,
+    "found": 4,
+    "pct": 44,
+    "pct_ok": false,
+    "brand": true,
+    "code": false,
+    "color": true,
+    "scale": true,
+    "logic_ok": true,
+    "other_code": [],
+    "year_clash": true,
+    "product_ok": false,
+    "via_details": false
+   },
+   "status": "ACTIVE"
+  },
+  {
+   "market": "EBAY_GB",
+   "title": "Matrix 1:43 Scale Ferrari BB512 Targa Straman Silver/Black 1978",
+   "url": "https://www.ebay.co.uk/itm/227207001324?_skw=MX40604-142+1%3A43+Matrix+Ferrari&hash=item34e697b4ec:g:8FoAAeSwHVZphzjT",
+   "item": "v1|227207001324|0",
+   "seller": "jrs_automotive",
+   "price": "115.66",
+   "currency": "GBP",
+   "price_usd": 154.97,
+   "shipping": "0.00 GBP",
+   "condition": "New",
+   "location": "GB",
+   "query": "D",
+   "also": [
+    "E",
+    "G",
+    "H",
+    "I"
+   ],
+   "ranks": {
+    "D": 49,
+    "E": 40,
+    "G": 38,
+    "H": 38,
+    "I": 36
+   },
+   "checks": {
+    "total": 9,
+    "found": 4,
+    "pct": 44,
+    "pct_ok": false,
+    "brand": true,
+    "code": false,
+    "color": true,
+    "scale": true,
+    "logic_ok": true,
+    "other_code": [],
+    "year_clash": true,
+    "product_ok": false,
+    "via_details": false
+   },
+   "status": "ACTIVE"
+  },
+  {
+   "market": "EBAY_GB",
+   "title": "Matrix  Ferrari BB 512 Targa Straman 1978 Silver /   Black  1:43 Scale",
+   "url": "https://www.ebay.co.uk/itm/257665623759?_skw=MX40604-142+1%3A43+Matrix+Ferrari+456&hash=item3bfe1166cf:g:nrMAAOSwI45m~UJc",
+   "item": "v1|257665623759|0",
+   "seller": "dolias101",
+   "price": "82.95",
+   "currency": "GBP",
+   "price_usd": 111.14,
+   "shipping": "5.95 GBP",
+   "condition": "New",
+   "location": "GB",
+   "query": "E",
+   "also": [
+    "G",
+    "H",
+    "I"
+   ],
+   "ranks": {
+    "E": 16,
+    "G": 7,
+    "H": 9,
+    "I": 4
+   },
+   "checks": {
+    "total": 9,
+    "found": 4,
+    "pct": 44,
+    "pct_ok": false,
+    "brand": true,
+    "code": false,
+    "color": true,
+    "scale": true,
+    "logic_ok": true,
+    "other_code": [],
+    "year_clash": true,
+    "product_ok": false,
+    "via_details": false
+   },
+   "status": "ACTIVE"
+  },
+  {
+   "market": "EBAY_GB",
+   "title": "1:43 MATRIX Ferrari 512Bb Targa Straman 1978 Silver Black MX40604-183 Model",
+   "url": "https://www.ebay.co.uk/itm/198375563363?_skw=MX40604-142+1%3A43+Matrix+Ferrari+456+Venice+Family+Station+Wagon&hash=item2e301ae063:g:2EEAAeSwBspqEecM",
+   "item": "v1|198375563363|0",
+   "seller": "bimax-models",
+   "price": "102.25",
+   "currency": "GBP",
+   "price_usd": 137.0,
+   "shipping": "9.74 GBP",
+   "condition": "New",
+   "location": "IT",
+   "query": "G",
+   "also": [],
+   "ranks": {
+    "G": 10
+   },
+   "checks": {
+    "total": 9,
+    "found": 4,
+    "pct": 44,
+    "pct_ok": false,
+    "brand": true,
+    "code": false,
+    "color": true,
+    "scale": true,
+    "logic_ok": true,
+    "other_code": [
+     "MX40604183"
+    ],
+    "year_clash": true,
+    "product_ok": false,
+    "via_details": false
+   },
+   "status": "ACTIVE"
+  },
+  {
+   "market": "EBAY_GB",
+   "title": "Matrix Ferrari 500 Superfast Silver 1965 Speciale Pininfarina 1/43 Scale",
+   "url": "https://www.ebay.co.uk/itm/196719083226?_skw=MX40604-142+1%3A43+Matrix+Ferrari+456+Venice+Family+Station+Wagon&hash=item2dcd5efeda:g:W9MAAOSw1BdnCn5M",
+   "item": "v1|196719083226|0",
+   "seller": "stranger-tings",
+   "price": "103.99",
+   "currency": "GBP",
+   "price_usd": 139.34,
+   "shipping": "4.95 GBP",
+   "condition": "New",
+   "location": "GB",
+   "query": "G",
+   "also": [],
+   "ranks": {
+    "G": 18
+   },
+   "checks": {
+    "total": 9,
+    "found": 4,
+    "pct": 44,
+    "pct_ok": false,
+    "brand": true,
+    "code": false,
+    "color": true,
+    "scale": true,
+    "logic_ok": true,
+    "other_code": [],
+    "year_clash": true,
+    "product_ok": false,
+    "via_details": false
+   },
+   "status": "ACTIVE"
+  },
+  {
+   "market": "EBAY_GB",
+   "title": "MX40604-161 Ferrari 250 GT/E 2+2 Coupe Pininfarina Silver 1/43 Matrix",
+   "url": "https://www.ebay.co.uk/itm/388027383868?_skw=MX40604-142+1%3A43+Matrix+Ferrari+456+Venice+Family+Station+Wagon&hash=item5a583c003c:g:d1kAAOSwOWlnvJEL",
+   "item": "v1|388027383868|0",
+   "seller": "bmt-21",
+   "price": "101.30",
+   "currency": "GBP",
+   "price_usd": 135.73,
+   "shipping": "12.66 GBP",
+   "condition": "New",
+   "location": "FR",
+   "query": "G",
+   "also": [
+    "H"
+   ],
+   "ranks": {
+    "G": 26,
+    "H": 28
+   },
+   "checks": {
+    "total": 9,
+    "found": 4,
+    "pct": 44,
+    "pct_ok": false,
+    "brand": true,
+    "code": false,
+    "color": true,
+    "scale": true,
+    "logic_ok": true,
+    "other_code": [
+     "MX40604161"
+    ],
+    "year_clash": false,
+    "product_ok": false,
+    "via_details": false
+   },
+   "status": "ACTIVE"
+  },
+  {
+   "market": "EBAY_GB",
+   "title": "Matrix 1:43 Scale Ferrari 250GT Berlinetta SWB Competition Silver 1960",
+   "url": "https://www.ebay.co.uk/itm/227205632760?_skw=MX40604-142+1%3A43+Matrix+Ferrari+456+Venice+Family+Station+Wagon&hash=item34e682d2f8:g:QrwAAOSwIcVlWNFN&amdata=enc%3AAQALAAABIOf5zIIojhOf%2BkQK%2Bxzjn7lP%2BREMf%2F514ltuRptmL7Rpc8raGpBGJTIqeJyk2TIfKdz2JKx3%2BEw4HBjHxSC%2FVqR5GyEUWUqUrNHteL%2FZNGeM0oy2Xo%2FFRNEa1WoOeIOOoSd7bxefNAMQ4QKqYBh8SfgVaK8fpqZB%2FqImKTaZiADMxdrY7920TNhyYTv9iohS9e8woDg2FiRNWtw%2BkOl80TaTOa032eK2BAU4uVbP66H1CsCDwN883uC2AH6ikQNF7gFGChyK9bVo9VeYLLz9fS0I6o6mCImihuCl1kVr%2Bv7nG8bup6gn4kUyLqBoCFrK8KSZujgVGOyBUgjnVlHEOmWmLOxSMVXMHjIP6HeviDs3RqHbgYlmirS0b7nZbeoB%2FA%3D%3D",
+   "item": "v1|227205632760|0",
+   "seller": "jrs_automotive",
+   "price": "125.46",
+   "currency": "GBP",
+   "price_usd": 168.1,
+   "shipping": "0.00 GBP",
+   "condition": "New",
+   "location": "GB",
+   "query": "G",
+   "also": [
+    "H",
+    "I"
+   ],
+   "ranks": {
+    "G": 49,
+    "H": 49,
+    "I": 41
+   },
+   "checks": {
+    "total": 9,
+    "found": 4,
+    "pct": 44,
+    "pct_ok": false,
+    "brand": true,
+    "code": false,
+    "color": true,
+    "scale": true,
+    "logic_ok": true,
+    "other_code": [],
+    "year_clash": true,
+    "product_ok": false,
+    "via_details": false
+   },
+   "status": "ACTIVE"
+  },
+  {
+   "market": "EBAY_US",
+   "title": "1:43 BBR ferrari 456 venice cabrio sultan brunei",
+   "url": "https://www.ebay.com/itm/377469638958?_skw=Ferrari+456+Venice&hash=item57e2f1992e:g:lcUAAeSwseRqmlmk",
+   "item": "v1|377469638958|0",
+   "seller": "lindatoys69",
+   "price": "189.72",
+   "currency": "USD",
+   "price_usd": 189.72,
+   "shipping": "78.12 USD",
+   "condition": "Usato",
+   "location": "IT",
+   "query": "J",
+   "also": [
+    "L"
+   ],
+   "ranks": {
+    "J": 8,
+    "L": 2
+   },
+   "checks": {
+    "total": 9,
+    "found": 4,
+    "pct": 44,
+    "pct_ok": false,
+    "brand": false,
+    "code": false,
+    "color": false,
+    "scale": true,
+    "logic_ok": false,
+    "other_code": [],
+    "year_clash": false,
+    "product_ok": false,
+    "via_details": false
+   },
+   "status": "ACTIVE"
+  },
+  {
+   "market": "EBAY_US",
+   "title": "MATRIX SCALE MODELS - FERRARI 456 Venezia Pinifarina Sedan 1993 Red - Lim...",
+   "url": "https://www.ebay.com/itm/126979079201?_skw=Ferrari+456+Venice&hash=item1d908afc21:g:n5gAAeSwvU5qVUn8",
+   "item": "v1|126979079201|0",
+   "seller": "marketoy",
+   "price": "121.86",
+   "currency": "USD",
+   "price_usd": 121.86,
+   "shipping": "55.74 USD",
+   "condition": "Nuovo",
+   "location": "FR",
+   "query": "J",
+   "also": [
+    "L"
+   ],
+   "ranks": {
+    "J": 10,
+    "L": 11
+   },
+   "checks": {
+    "total": 9,
+    "found": 4,
+    "pct": 44,
+    "pct_ok": false,
+    "brand": true,
+    "code": false,
+    "color": false,
+    "scale": false,
+    "logic_ok": false,
+    "other_code": [],
+    "year_clash": false,
+    "product_ok": false,
+    "via_details": false
+   },
+   "status": "ACTIVE"
+  },
+  {
+   "market": "EBAY_FR",
+   "title": "Matrix MAXL0604-182 - Ferrari 456 Pininfarina Venice Shooting Brake  1/18",
+   "url": "https://www.ebay.fr/itm/406474285206?_skw=Ferrari+456+Venice&hash=item5ea3c16096:g:onsAAOSwcKditedu",
+   "item": "v1|406474285206|0",
+   "seller": "kraitsh",
+   "price": "259.95",
+   "currency": "EUR",
+   "price_usd": 290.42,
+   "shipping": "11.00 EUR",
+   "condition": "Neuf",
+   "location": "FR",
+   "query": "J",
+   "also": [],
+   "ranks": {
+    "J": 25
+   },
+   "checks": {
+    "total": 9,
+    "found": 4,
+    "pct": 44,
+    "pct_ok": false,
+    "brand": true,
+    "code": false,
+    "color": false,
+    "scale": false,
+    "logic_ok": false,
+    "other_code": [],
+    "year_clash": false,
+    "product_ok": false,
+    "via_details": false
+   },
+   "status": "ACTIVE"
+  },
+  {
+   "market": "EBAY_FR",
+   "title": ".kit Ferrari 456 Venice Station Wagon Sultan of Brunei - BBR Models kit 1/43",
+   "url": "https://www.ebay.fr/itm/820005839774?_skw=Ferrari+456+Venice&hash=itembeec28239e:g:vx0AAeSw5TlqgHhE",
+   "item": "v1|820005839774|0",
+   "seller": "lotador",
+   "price": "76.10",
+   "currency": "EUR",
+   "price_usd": 85.02,
+   "shipping": "13.70 EUR",
+   "condition": "Neuf",
+   "location": "IT",
+   "query": "J",
+   "also": [
+    "L"
+   ],
+   "ranks": {
+    "J": 26,
+    "L": 66
+   },
+   "checks": {
+    "total": 9,
+    "found": 4,
+    "pct": 44,
+    "pct_ok": false,
+    "brand": false,
+    "code": false,
+    "color": false,
+    "scale": true,
+    "logic_ok": false,
+    "other_code": [],
+    "year_clash": false,
+    "product_ok": false,
+    "via_details": false
+   },
+   "status": "ACTIVE"
+  },
+  {
+   "market": "EBAY_DE",
+   "title": "1:43 FERRARI 456 Venice S.W. \"1994 - Sultan of Brunei\" OVP - ltd.50pcs - BBR125D",
+   "url": "https://www.ebay.de/itm/298685242161?_skw=Ferrari+456+Venice&hash=item458b071b31:g:-iQAAeSwRydqYcHz",
+   "item": "v1|298685242161|0",
+   "seller": "domino*de",
+   "price": "269.95",
+   "currency": "EUR",
+   "price_usd": 301.59,
+   "shipping": "0.00 EUR",
+   "condition": "Gebraucht",
+   "location": "DE",
+   "query": "J",
+   "also": [
+    "L"
+   ],
+   "ranks": {
+    "J": 27,
+    "L": 67
+   },
+   "checks": {
+    "total": 9,
+    "found": 4,
+    "pct": 44,
+    "pct_ok": false,
+    "brand": false,
+    "code": false,
+    "color": false,
+    "scale": true,
+    "logic_ok": false,
+    "other_code": [],
+    "year_clash": true,
+    "product_ok": false,
+    "via_details": false
+   },
+   "status": "ACTIVE"
+  },
+  {
+   "market": "EBAY_DE",
+   "title": "BBR Ferrari 456 Venice SW 1995 - Red BBR125D Neu OVP  1:43",
+   "url": "https://www.ebay.de/itm/267817758001?_skw=Ferrari+456+Venice&hash=item3e5b2ead31:g:0OwAAeSwdGhq1kv1",
+   "item": "v1|267817758001|0",
+   "seller": "for_example_john",
+   "price": "224.95",
+   "currency": "EUR",
+   "price_usd": 251.32,
+   "shipping": "35.00 EUR",
+   "condition": "Neu: Sonstige (siehe Artikelbeschreibung)",
+   "location": "RO",
+   "query": "J",
+   "also": [
+    "L"
+   ],
+   "ranks": {
+    "J": 28,
+    "L": 69
+   },
+   "checks": {
+    "total": 9,
+    "found": 4,
+    "pct": 44,
+    "pct_ok": false,
+    "brand": false,
+    "code": false,
+    "color": false,
+    "scale": true,
+    "logic_ok": false,
+    "other_code": [],
+    "year_clash": true,
+    "product_ok": false,
+    "via_details": false
+   },
+   "status": "ACTIVE"
+  },
+  {
+   "market": "EBAY_DE",
+   "title": "Modellautos 1:43 BBR Ferrari 456 Venice S.W. Sultan Of Brunei Gelb mit OVP",
+   "url": "https://www.ebay.de/itm/227500488516?_skw=Ferrari+456+Venice&hash=item34f815f744:g:uyMAAeSwe-pqlpRj",
+   "item": "v1|227500488516|0",
+   "seller": "modellhort2023",
+   "price": "219.99",
+   "currency": "EUR",
+   "price_usd": 245.77,
+   "shipping": "6.49 EUR",
+   "condition": "Gebraucht",
+   "location": "DE",
+   "query": "J",
+   "also": [
+    "L"
+   ],
+   "ranks": {
+    "J": 29,
+    "L": 68
+   },
+   "checks": {
+    "total": 9,
+    "found": 4,
+    "pct": 44,
+    "pct_ok": false,
+    "brand": false,
+    "code": false,
+    "color": false,
+    "scale": true,
+    "logic_ok": false,
+    "other_code": [],
+    "year_clash": false,
+    "product_ok": false,
+    "via_details": false
+   },
+   "status": "ACTIVE"
+  },
+  {
+   "market": "EBAY_DE",
+   "title": "BBR BBR125D FERRARI 456 VENICE STATION WAGON - 1:43 - VERY GOOD IN SHOW-CASE",
+   "url": "https://www.ebay.de/itm/204331390052?_skw=Ferrari+456+Venice&hash=item2f93199464:g:ZyUAAOSwoQlkWj4J",
+   "item": "v1|204331390052|0",
+   "seller": "smokeycars",
+   "price": "208.00",
+   "currency": "EUR",
+   "price_usd": 232.38,
+   "shipping": "9.95 EUR",
+   "condition": "Tweedehands",
+   "location": "NL",
+   "query": "J",
+   "also": [
+    "L"
+   ],
+   "ranks": {
+    "J": 31,
+    "L": 70
+   },
+   "checks": {
+    "total": 9,
+    "found": 4,
+    "pct": 44,
+    "pct_ok": false,
+    "brand": false,
+    "code": false,
+    "color": false,
+    "scale": true,
+    "logic_ok": false,
+    "other_code": [],
+    "year_clash": false,
+    "product_ok": false,
+    "via_details": false
+   },
+   "status": "ACTIVE"
+  },
+  {
+   "market": "EBAY_US",
+   "title": "Matrix Ferrari 250Gt 2+2 Coupe 1960 Red  1:43 MX40604-162",
+   "url": "https://www.ebay.com/itm/144813351294?_skw=MX40604-142+1%3A43+Matrix+Ferrari&hash=item21b78c617e:g:NxwAAOSwW5tjdRpp",
+   "item": "v1|144813351294|0",
+   "seller": "pansamochodzik_poland",
+   "price": "142.00",
+   "currency": "USD",
+   "price_usd": 142.0,
+   "shipping": "9.00 USD",
+   "condition": "New",
+   "location": "PL",
+   "query": "D",
+   "also": [
+    "E"
+   ],
+   "ranks": {
+    "D": 1,
+    "E": 1
+   },
+   "checks": {
+    "total": 9,
+    "found": 3,
+    "pct": 33,
+    "pct_ok": false,
+    "brand": true,
+    "code": false,
+    "color": false,
+    "scale": true,
+    "logic_ok": false,
+    "other_code": [
+     "MX40604162"
+    ],
+    "year_clash": true,
+    "product_ok": false,
+    "via_details": false
+   },
+   "status": "ACTIVE"
+  },
+  {
+   "market": "EBAY_US",
+   "title": "1:43 MATRIX Ferrari 250Gt 2+2 Coupe 1960 Yellow MX40604-163 MMC",
+   "url": "https://www.ebay.com/itm/318092332691?_skw=MX40604-142+1%3A43+Matrix+Ferrari&hash=item4a0fc7ce93:g:qekAAeSwrdVpzaSU",
+   "item": "v1|318092332691|0",
+   "seller": "mmc-italia",
+   "price": "120.95",
+   "currency": "USD",
+   "price_usd": 120.95,
+   "shipping": "35.18 USD",
+   "condition": "New",
+   "location": "IT",
+   "query": "D",
+   "also": [
+    "E"
+   ],
+   "ranks": {
+    "D": 2,
+    "E": 4
+   },
+   "checks": {
+    "total": 9,
+    "found": 3,
+    "pct": 33,
+    "pct_ok": false,
+    "brand": true,
+    "code": false,
+    "color": false,
+    "scale": true,
+    "logic_ok": false,
+    "other_code": [
+     "MX40604163"
+    ],
+    "year_clash": true,
+    "product_ok": false,
+    "via_details": false
+   },
+   "status": "ACTIVE"
+  },
+  {
+   "market": "EBAY_US",
+   "title": "1:43 MATRIX Ferrari 512Bb Targa Straman 1978 Black MX40604-182 MMC",
+   "url": "https://www.ebay.com/itm/318092330526?_skw=MX40604-142+1%3A43+Matrix+Ferrari&hash=item4a0fc7c61e:g:l24AAeSwx2dpzaQP",
+   "item": "v1|318092330526|0",
+   "seller": "mmc-italia",
+   "price": "120.95",
+   "currency": "USD",
+   "price_usd": 120.95,
+   "shipping": "35.18 USD",
+   "condition": "New",
+   "location": "IT",
+   "query": "D",
+   "also": [
+    "E"
+   ],
+   "ranks": {
+    "D": 3,
+    "E": 5
+   },
+   "checks": {
+    "total": 9,
+    "found": 3,
+    "pct": 33,
+    "pct_ok": false,
+    "brand": true,
+    "code": false,
+    "color": false,
+    "scale": true,
+    "logic_ok": false,
+    "other_code": [
+     "MX40604182"
+    ],
+    "year_clash": true,
+    "product_ok": false,
+    "via_details": false
+   },
+   "status": "ACTIVE"
+  },
+  {
+   "market": "EBAY_US",
+   "title": "Matrix 1:43 Ferrari 250GT SII Pininfarina 1960 Black Open Top Sports Car Model",
+   "url": "https://www.ebay.com/itm/298156591172?_skw=MX40604-142+1%3A43+Matrix+Ferrari&hash=item456b848844:g:QLMAAeSwnRFoZizu",
+   "item": "v1|298156591172|0",
+   "seller": "atomic-diecast",
+   "price": "113.35",
+   "currency": "USD",
+   "price_usd": 113.35,
+   "shipping": "12.00 USD",
+   "condition": "New",
+   "location": "CN",
+   "query": "D",
+   "also": [],
+   "ranks": {
+    "D": 7
+   },
+   "checks": {
+    "total": 9,
+    "found": 3,
+    "pct": 33,
+    "pct_ok": false,
+    "brand": true,
+    "code": false,
+    "color": false,
+    "scale": true,
+    "logic_ok": false,
+    "other_code": [],
+    "year_clash": true,
+    "product_ok": false,
+    "via_details": false
+   },
+   "status": "ACTIVE"
+  },
+  {
+   "market": "EBAY_US",
+   "title": "Matrix Ferrari 365 Gtb/4 Nart #0 Michelo 1:43 MXR40604-02",
+   "url": "https://www.ebay.com/itm/145467145297?_skw=MX40604-142+1%3A43+Matrix+Ferrari&hash=item21de847c51:g:sE0AAOSwAuBlZjUK",
+   "item": "v1|145467145297|0",
+   "seller": "pansamochodzik_poland",
+   "price": "144.00",
+   "currency": "USD",
+   "price_usd": 144.0,
+   "shipping": "9.00 USD",
+   "condition": "New",
+   "location": "PL",
+   "query": "D",
+   "also": [
+    "E"
+   ],
+   "ranks": {
+    "D": 8,
+    "E": 6
+   },
+   "checks": {
+    "total": 9,
+    "found": 3,
+    "pct": 33,
+    "pct_ok": false,
+    "brand": true,
+    "code": false,
+    "color": false,
+    "scale": true,
+    "logic_ok": false,
+    "other_code": [],
+    "year_clash": false,
+    "product_ok": false,
+    "via_details": false
+   },
+   "status": "ACTIVE"
+  },
+  {
+   "market": "EBAY_US",
+   "title": "Matrix 1/43 Ferrari 250GT SII Pininfarina 1960 Black #380",
+   "url": "https://www.ebay.com/itm/157847038808?_skw=MX40604-142+1%3A43+Matrix+Ferrari&hash=item24c06aab58:g:T2QAAeSw-Bhp5eNV",
+   "item": "v1|157847038808|0",
+   "seller": "dyxyz1",
+   "price": "118.00",
+   "currency": "USD",
+   "price_usd": 118.0,
+   "shipping": "5.99 USD",
+   "condition": "New",
+   "location": "CN",
+   "query": "D",
+   "also": [],
+   "ranks": {
+    "D": 9
+   },
+   "checks": {
+    "total": 9,
+    "found": 3,
+    "pct": 33,
+    "pct_ok": false,
+    "brand": true,
+    "code": false,
+    "color": false,
+    "scale": true,
+    "logic_ok": false,
+    "other_code": [],
+    "year_clash": true,
+    "product_ok": false,
+    "via_details": false
+   },
+   "status": "ACTIVE"
+  },
+  {
+   "market": "EBAY_US",
+   "title": "Matrix Scale Models MX40604-163 Ferrari - 250Gt 2+2 Coupe 1960 - Yellow - 1/43",
+   "url": "https://www.ebay.com/itm/257796128970?_skw=MX40604-142+1%3A43+Matrix+Ferrari&hash=item3c05d8c0ca:g:V4sAAeSw0XFq5WkL",
+   "item": "v1|257796128970|0",
+   "seller": "model_marris",
+   "price": "127.18",
+   "currency": "USD",
+   "price_usd": 127.18,
+   "shipping": "44.58 USD",
+   "condition": "New",
+   "location": "IT",
+   "query": "D",
+   "also": [
+    "E"
+   ],
+   "ranks": {
+    "D": 10,
+    "E": 11
+   },
+   "checks": {
+    "total": 9,
+    "found": 3,
+    "pct": 33,
+    "pct_ok": false,
+    "brand": true,
+    "code": false,
+    "color": false,
+    "scale": true,
+    "logic_ok": false,
+    "other_code": [
+     "MX40604163"
+    ],
+    "year_clash": true,
+    "product_ok": false,
+    "via_details": false
+   },
+   "status": "ACTIVE"
+  },
+  {
+   "market": "EBAY_US",
+   "title": "1:43 MATRIX Ferrari 212 Inter Coupe Ch.191 Ghia 1952 Red Black MX50604-152 Model",
+   "url": "https://www.ebay.com/itm/197857218497?_skw=MX40604-142+1%3A43+Matrix+Ferrari&hash=item2e11358fc1:g:0bUAAeSwv89pFmtK",
+   "item": "v1|197857218497|0",
+   "seller": "bimax-models",
+   "price": "121.63",
+   "currency": "USD",
+   "price_usd": 121.63,
+   "shipping": "35.25 USD",
+   "condition": "New",
+   "location": "IT",
+   "query": "D",
+   "also": [],
+   "ranks": {
+    "D": 11
+   },
+   "checks": {
+    "total": 9,
+    "found": 3,
+    "pct": 33,
+    "pct_ok": false,
+    "brand": true,
+    "code": false,
+    "color": false,
+    "scale": true,
+    "logic_ok": false,
+    "other_code": [
+     "MX50604152"
+    ],
+    "year_clash": true,
+    "product_ok": false,
+    "via_details": false
+   },
+   "status": "ACTIVE"
+  },
+  {
+   "market": "EBAY_US",
+   "title": "MATRIX SCALE MODELS,FERRARI 365 GTB/4 NART 1975 Presentation, 1/43, MTXR40604...",
+   "url": "https://www.ebay.com/itm/236361801040?_skw=MX40604-142+1%3A43+Matrix+Ferrari&hash=item370842dd50:g:9-0AAeSwLDFqVxjt",
+   "item": "v1|236361801040|0",
+   "seller": "collect-world-sarl",
+   "price": "158.31",
+   "currency": "USD",
+   "price_usd": 158.31,
+   "shipping": "33.50 USD",
+   "condition": "New",
+   "location": "FR",
+   "query": "D",
+   "also": [
+    "E"
+   ],
+   "ranks": {
+    "D": 12,
+    "E": 7
+   },
+   "checks": {
+    "total": 9,
+    "found": 3,
+    "pct": 33,
+    "pct_ok": false,
+    "brand": true,
+    "code": false,
+    "color": false,
+    "scale": true,
+    "logic_ok": false,
+    "other_code": [],
+    "year_clash": true,
+    "product_ok": false,
+    "via_details": false
+   },
+   "status": "ACTIVE"
+  },
+  {
+   "market": "EBAY_US",
+   "title": "Ferrari 250GT/E Matrix 1/43 2+2 Coupe Pininfarina 1960 #385",
+   "url": "https://www.ebay.com/itm/336611246450?_skw=MX40604-142+1%3A43+Matrix+Ferrari&hash=item4e5f980172:g:swgAAeSw2wxqG6Q4",
+   "item": "v1|336611246450|0",
+   "seller": "flairplatform",
+   "price": "160.00",
+   "currency": "USD",
+   "price_usd": 160.0,
+   "shipping": "40.00 USD",
+   "condition": "New",
+   "location": "CN",
+   "query": "D",
+   "also": [],
+   "ranks": {
+    "D": 13
+   },
+   "checks": {
+    "total": 9,
+    "found": 3,
+    "pct": 33,
+    "pct_ok": false,
+    "brand": true,
+    "code": false,
+    "color": false,
+    "scale": true,
+    "logic_ok": false,
+    "other_code": [],
+    "year_clash": true,
+    "product_ok": false,
+    "via_details": false
+   },
+   "status": "ACTIVE"
+  },
+  {
+   "market": "EBAY_US",
+   "title": "Matrix 1/43 Ferrari 365 GTB/4 NART Presentation 1975 Resin Diecast Model Car",
+   "url": "https://www.ebay.com/itm/860089323122?_skw=MX40604-142+1%3A43+Matrix+Ferrari&hash=itemc841518e72:g:nV8AAeSwyhVq4Mom&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7lnFhzyKoTb0AevGGeK2UJbG1qB1h2VlaqUInZXziBB10vUMUAKW8p3B%2BgsZ0fozv%2FwgSG8YyaXQ2RizbZZzgj%2FfKcGQWJGfbqmAre6sQPcjw8hGW%2BpsFGC9uaEVO%2FbZq2yyTOpdGyFNC7FUISO%2F1EmnTj4LgCJ16uAWQbXew4JrKj%2F2HMV01ZVtQI5Mcf0W2uilrDKlkS8RFB7PBmNb4Vrnrlgoj8xtkxz2oYdx%2FWphq8wmb2UTeC0NcIwqZ1LSGnq8OP3s2L8sYzosYj5fy4QY7kPdh3r7G4PYCLvXMnjbFCnaCXg0Yv4S83K%2FGAmEHQ%3D",
+   "item": "v1|860089323122|0",
+   "seller": "handpicks0412",
+   "price": "254.81",
+   "currency": "USD",
+   "price_usd": 254.81,
+   "shipping": "52.00 USD",
+   "condition": "New",
+   "location": "JP",
+   "query": "D",
+   "also": [
+    "E"
+   ],
+   "ranks": {
+    "D": 14,
+    "E": 8
+   },
+   "checks": {
+    "total": 9,
+    "found": 3,
+    "pct": 33,
+    "pct_ok": false,
+    "brand": true,
+    "code": false,
+    "color": false,
+    "scale": true,
+    "logic_ok": false,
+    "other_code": [],
+    "year_clash": true,
+    "product_ok": false,
+    "via_details": false
+   },
+   "status": "ACTIVE"
+  },
+  {
+   "market": "EBAY_US",
+   "title": "FERRARI 365 GTB/4 NART SPYDER #66 DAYTONA 1978 MATRIX MXR40604-022 1/43",
+   "url": "https://www.ebay.com/itm/177252121636?_skw=MX40604-142+1%3A43+Matrix+Ferrari&hash=item29450cbc24:g:EP4AAOSw269jqtLV&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7kzuxRLCtiuOj5a8MzGTQ4e2HOv72DOUv6B3HkNXsQUQzZf1zWz32%2B4cmUg0xz9T8TaDFob8ToVbgolDjAa0u730FCzaJsYa85htvrJyhI3yqzl2P%2Fi0BB6qBxK9TuqoO%2F5MJLs1t7u%2BY9ngzs9QbDD2gsKvKxYGIzhfLTTtoyFyKi%2FPgvJfFyz--WtbBJ4ZYHeU%2BdG38zFqwF3jTlI5zqlnxVfZNLq4Ot%2FTxh%2BbE7kH2cJ%2BtwxgwQtvGUDjhk9zYp2vW%2F8RCyN6LBns2RVnhP8zPWgTQXpbHRnHgcqEqeE%2B5spKqAYFNzXeX7sQEZHgaM%3D",
+   "item": "v1|177252121636|0",
+   "seller": "topcollection1111",
+   "price": "159.64",
+   "currency": "USD",
+   "price_usd": 159.64,
+   "shipping": "0.00 USD",
+   "condition": "New",
+   "location": "GR",
+   "query": "D",
+   "also": [],
+   "ranks": {
+    "D": 15
+   },
+   "checks": {
+    "total": 9,
+    "found": 3,
+    "pct": 33,
+    "pct_ok": false,
+    "brand": true,
+    "code": false,
+    "color": false,
+    "scale": true,
+    "logic_ok": false,
+    "other_code": [
+     "MXR40604022"
+    ],
+    "year_clash": true,
+    "product_ok": false,
+    "via_details": false
+   },
+   "status": "ACTIVE"
+  },
+  {
+   "market": "EBAY_US",
+   "title": "Matrix 1/43 1960 Ferrari 250GT/E 2+2 Coupé Pininfarina Resin Car Model",
+   "url": "https://www.ebay.com/itm/397742392615?_skw=MX40604-142+1%3A43+Matrix+Ferrari&hash=item5c9b4b4527:g:9B0AAeSwJBpoyNDe&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7lpeM0u9r%2FImf3rTRzUuWCxtZOkp6lKhVNnvVYn59%2FwfT9Bu3rGeICz4SB%2FMrDM9FL93uqKbiQqGYSyHaKyW8zHuht%2BifyfZlENjkox%2FlHgljqtSZVZgKuyz13zAr%2FQA3njzb1h3i5WM%2BE8PfBJTF5WwXNZX8bmfTWjrcomROazZ3cv6waf62Q3Fdoq8HkWn%2BzAINc1NK96Ap9SrLJSFUrHGWyNs7FQ77IC5P3PmwOlLtM9n5WX9C3Eo5t2P1geI81gVke%2BB%2Bvwh1AeshpeHOUmU%2F%2B1KNY63zeNI7YW4svxrCYcyd3yYze3KdDE4sFRI5Q%3D",
+   "item": "v1|397742392615|0",
+   "seller": "lyh333",
+   "price": "142.44",
+   "currency": "USD",
+   "price_usd": 142.44,
+   "shipping": "20.00 USD",
+   "condition": "New",
+   "location": "CN",
+   "query": "D",
+   "also": [],
+   "ranks": {
+    "D": 16
+   },
+   "checks": {
+    "total": 9,
+    "found": 3,
+    "pct": 33,
+    "pct_ok": false,
+    "brand": true,
+    "code": false,
+    "color": false,
+    "scale": true,
+    "logic_ok": false,
+    "other_code": [],
+    "year_clash": true,
+    "product_ok": false,
+    "via_details": false
+   },
+   "status": "ACTIVE"
+  },
+  {
+   "market": "EBAY_US",
+   "title": "MATRIX FERRARI 365GTB/4 NART DAYTONA DEVENDORF ADAMOWICZ KLINE MXR40604-022 1/43",
+   "url": "https://www.ebay.com/itm/206654650569?_skw=MX40604-142+1%3A43+Matrix+Ferrari&hash=item301d93b8c9:g:6w0AAeSwI3FnofZP",
+   "item": "v1|206654650569|0",
+   "seller": "miniature-autoworld",
+   "price": "100.25",
+   "currency": "USD",
+   "price_usd": 100.25,
+   "shipping": "46.79 USD",
+   "condition": "Used",
+   "location": "GB",
+   "query": "D",
+   "also": [],
+   "ranks": {
+    "D": 17
+   },
+   "checks": {
+    "total": 9,
+    "found": 3,
+    "pct": 33,
+    "pct_ok": false,
+    "brand": true,
+    "code": false,
+    "color": false,
+    "scale": true,
+    "logic_ok": false,
+    "other_code": [
+     "MXR40604022"
+    ],
+    "year_clash": false,
+    "product_ok": false,
+    "via_details": false
+   },
+   "status": "ACTIVE"
+  },
+  {
+   "market": "EBAY_US",
+   "title": "Matrix Ferrari 250 GT SWB #5 Winner Nass 1:43 MXR40604-01",
+   "url": "https://www.ebay.com/itm/146456028202?_skw=MX40604-142+1%3A43+Matrix+Ferrari&hash=item221975a42a:g:If8AAeSw2BBn1yJk",
+   "item": "v1|146456028202|0",
+   "seller": "pansamochodzik_poland",
+   "price": "94.99",
+   "currency": "USD",
+   "price_usd": 94.99,
+   "shipping": "10.00 USD",
+   "condition": "New",
+   "location": "PL",
+   "query": "D",
+   "also": [
+    "E",
+    "F"
+   ],
+   "ranks": {
+    "D": 18,
+    "E": 10,
+    "F": 3
+   },
+   "checks": {
+    "total": 9,
+    "found": 3,
+    "pct": 33,
+    "pct_ok": false,
+    "brand": true,
+    "code": false,
+    "color": false,
+    "scale": true,
+    "logic_ok": false,
+    "other_code": [],
+    "year_clash": false,
+    "product_ok": false,
+    "via_details": false
+   },
+   "status": "ACTIVE"
+  },
+  {
+   "market": "EBAY_US",
+   "title": "Diecast Car Scale 1:43 Matrix FERRARI 212 INTER COUPE JUAN PERON GHIA",
+   "url": "https://www.ebay.com/itm/237142501437?_skw=MX40604-142+1%3A43+Matrix+Ferrari&hash=item3736cb683d:g:mggAAOSwKS9mtIWE",
+   "item": "v1|237142501437|0",
+   "seller": "arcadia_modellismo",
+   "price": "192.80",
+   "currency": "USD",
+   "price_usd": 192.8,
+   "shipping": "53.42 USD",
+   "condition": "New",
+   "location": "IT",
+   "query": "D",
+   "also": [
+    "E"
+   ],
+   "ranks": {
+    "D": 19,
+    "E": 9
+   },
+   "checks": {
+    "total": 9,
+    "found": 3,
+    "pct": 33,
+    "pct_ok": false,
+    "brand": true,
+    "code": false,
+    "color": false,
+    "scale": true,
+    "logic_ok": false,
+    "other_code": [],
+    "year_clash": false,
+    "product_ok": false,
+    "via_details": false
+   },
+   "status": "ACTIVE"
+  },
+  {
+   "market": "EBAY_US",
+   "title": "Matrix 1:43 Ferrari 365 GTB/4 NART 1975 Le Mans racing model",
+   "url": "https://www.ebay.com/itm/298508996493?_skw=MX40604-142+1%3A43+Matrix+Ferrari&hash=item458085cf8d:g:D9EAAeSwdDdpsWpU",
+   "item": "v1|298508996493|0",
+   "seller": "atomic-diecast",
+   "price": "92.61",
+   "currency": "USD",
+   "price_usd": 92.61,
+   "shipping": "12.00 USD",
+   "condition": "New",
+   "location": "CN",
+   "query": "D",
+   "also": [],
+   "ranks": {
+    "D": 20
+   },
+   "checks": {
+    "total": 9,
+    "found": 3,
+    "pct": 33,
+    "pct_ok": false,
+    "brand": true,
+    "code": false,
+    "color": false,
+    "scale": true,
+    "logic_ok": false,
+    "other_code": [],
+    "year_clash": true,
+    "product_ok": false,
+    "via_details": false
+   },
+   "status": "ACTIVE"
+  },
+  {
+   "market": "EBAY_US",
+   "title": "Matrix 1:43 1960 Ferrari 250 GT/E 2+2 Pininfarina Giallo Italian Coupe model",
+   "url": "https://www.ebay.com/itm/298655460092?_skw=MX40604-142+1%3A43+Matrix+Ferrari&hash=item458940aafc:g:aRQAAeSwwzRqU2g6",
+   "item": "v1|298655460092|0",
+   "seller": "atomic-diecast",
+   "price": "170.00",
+   "currency": "USD",
+   "price_usd": 170.0,
+   "shipping": "0.00 USD",
+   "condition": "Used",
+   "location": "CN",
+   "query": "D",
+   "also": [],
+   "ranks": {
+    "D": 21
+   },
+   "checks": {
+    "total": 9,
+    "found": 3,
+    "pct": 33,
+    "pct_ok": false,
+    "brand": true,
+    "code": false,
+    "color": false,
+    "scale": true,
+    "logic_ok": false,
+    "other_code": [],
+    "year_clash": true,
+    "product_ok": false,
+    "via_details": false
+   },
+   "status": "ACTIVE"
+  },
+  {
+   "market": "EBAY_US",
+   "title": "Matrix 1/43 1952 Ferrari 212Inter CoupéJuan Perón Chia #191EL Red 1962 Car Model",
+   "url": "https://www.ebay.com/itm/298623738167?_skw=MX40604-142+1%3A43+Matrix+Ferrari&hash=item45875ca137:g:jlMAAeSweO1ozWr3",
+   "item": "v1|298623738167|0",
+   "seller": "atomic-diecast",
+   "price": "158.71",
+   "currency": "USD",
+   "price_usd": 158.71,
+   "shipping": "12.00 USD",
+   "condition": "New",
+   "location": "CN",
+   "query": "D",
+   "also": [],
+   "ranks": {
+    "D": 22
+   },
+   "checks": {
+    "total": 9,
+    "found": 3,
+    "pct": 33,
+    "pct_ok": false,
+    "brand": true,
+    "code": false,
+    "color": false,
+    "scale": true,
+    "logic_ok": false,
+    "other_code": [],
+    "year_clash": true,
+    "product_ok": false,
+    "via_details": false
+   },
+   "status": "ACTIVE"
+  },
+  {
+   "market": "EBAY_US",
+   "title": "Matrix 1/43 1960 Ferrari 250GT/E 2+2 Coupé Pininfarina Resin Car Model",
+   "url": "https://www.ebay.com/itm/407047673531?_skw=MX40604-142+1%3A43+Matrix+Ferrari&hash=item5ec5ee96bb:g:9B0AAeSwJBpoyNDe",
+   "item": "v1|407047673531|0",
+   "seller": "yeqinh-z",
+   "price": "151.86",
+   "currency": "USD",
+   "price_usd": 151.86,
+   "shipping": "5.00 USD",
+   "condition": "New",
+   "location": "CN",
+   "query": "D",
+   "also": [],
+   "ranks": {
+    "D": 24
+   },
+   "checks": {
+    "total": 9,
+    "found": 3,
+    "pct": 33,
+    "pct_ok": false,
+    "brand": true,
+    "code": false,
+    "color": false,
+    "scale": true,
+    "logic_ok": false,
+    "other_code": [],
+    "year_clash": true,
+    "product_ok": false,
+    "via_details": false
+   },
+   "status": "ACTIVE"
+  },
+  {
+   "market": "EBAY_US",
+   "title": "Matrix 1/43 1960 Ferrari 250GT/E 2+2 Coupé Pininfarina Resin Car Model",
+   "url": "https://www.ebay.com/itm/398383958429?_skw=MX40604-142+1%3A43+Matrix+Ferrari&hash=item5cc188c99d:g:9B0AAeSwJBpoyNDe",
+   "item": "v1|398383958429|0",
+   "seller": "ahuautomodelspecialtyshop",
+   "price": "159.45",
+   "currency": "USD",
+   "price_usd": 159.45,
+   "shipping": "5.00 USD",
+   "condition": "New",
+   "location": "CN",
+   "query": "D",
+   "also": [],
+   "ranks": {
+    "D": 25
+   },
+   "checks": {
+    "total": 9,
+    "found": 3,
+    "pct": 33,
+    "pct_ok": false,
+    "brand": true,
+    "code": false,
+    "color": false,
+    "scale": true,
+    "logic_ok": false,
+    "other_code": [],
+    "year_clash": true,
+    "product_ok": false,
+    "via_details": false
+   },
+   "status": "ACTIVE"
+  },
+  {
+   "market": "EBAY_GB",
+   "title": "1:43 MATRIX Ferrari 250Gt 2+2 Coupe 1960 Yellow MX40604-163 Model",
+   "url": "https://www.ebay.co.uk/itm/198228589206?_skw=MX40604-142+1%3A43+Matrix+Ferrari&hash=item2e27583a96:g:umYAAeSwmGVpxYxn",
+   "item": "v1|198228589206|0",
+   "seller": "bimax-models",
+   "price": "102.25",
+   "currency": "GBP",
+   "price_usd": 137.0,
+   "shipping": "9.74 GBP",
+   "condition": "New",
+   "location": "IT",
+   "query": "D",
+   "also": [
+    "E",
+    "F",
+    "G",
+    "H",
+    "I"
+   ],
+   "ranks": {
+    "D": 26,
+    "E": 18,
+    "F": 6,
+    "G": 5,
+    "H": 6,
+    "I": 6
+   },
+   "checks": {
+    "total": 9,
+    "found": 3,
+    "pct": 33,
+    "pct_ok": false,
+    "brand": true,
+    "code": false,
+    "color": false,
+    "scale": true,
+    "logic_ok": false,
+    "other_code": [
+     "MX40604163"
+    ],
+    "year_clash": true,
+    "product_ok": false,
+    "via_details": false
+   },
+   "status": "ACTIVE"
+  },
+  {
+   "market": "EBAY_GB",
+   "title": "Matrix Scale Models MX40604-163 Ferrari - 250Gt 2+2 Coupe 1960 - Yellow - 1/43",
+   "url": "https://www.ebay.co.uk/itm/860038634288?_skw=MX40604-142+1%3A43+Matrix+Ferrari&hash=itemc83e4c1b30:g:V4sAAeSw0XFq5WkL",
+   "item": "v1|860038634288|0",
+   "seller": "model_marris",
+   "price": "113.90",
+   "currency": "GBP",
+   "price_usd": 152.61,
+   "shipping": "19.91 GBP",
+   "condition": "New",
+   "location": "IT",
+   "query": "D",
+   "also": [
+    "E",
+    "F",
+    "G",
+    "H",
+    "I"
+   ],
+   "ranks": {
+    "D": 27,
+    "E": 24,
+    "F": 14,
+    "G": 17,
+    "H": 22,
+    "I": 22
+   },
+   "checks": {
+    "total": 9,
+    "found": 3,
+    "pct": 33,
+    "pct_ok": false,
+    "brand": true,
+    "code": false,
+    "color": false,
+    "scale": true,
+    "logic_ok": false,
+    "other_code": [
+     "MX40604163"
+    ],
+    "year_clash": true,
+    "product_ok": false,
+    "via_details": false
+   },
+   "status": "ACTIVE"
+  },
+  {
+   "market": "EBAY_GB",
+   "title": "VERY RARE! MATRIX:  FERRARI SUPER AMERICA: RED : 1:43: MIB!",
+   "url": "https://www.ebay.co.uk/itm/168661323780?_skw=MX40604-142+1%3A43+Matrix+Ferrari&hash=item2744ff9004:g:MQ8AAeSwCdRqSSOM",
+   "item": "v1|168661323780|0",
+   "seller": "miuramania70",
+   "price": "98.98",
+   "currency": "GBP",
+   "price_usd": 132.62,
+   "shipping": "3.38 GBP",
+   "condition": "Used",
+   "location": "GB",
+   "query": "D",
+   "also": [
+    "E",
+    "F",
+    "H",
+    "I"
+   ],
+   "ranks": {
+    "D": 28,
+    "E": 20,
+    "F": 8,
+    "H": 8,
+    "I": 5
+   },
+   "checks": {
+    "total": 9,
+    "found": 3,
+    "pct": 33,
+    "pct_ok": false,
+    "brand": true,
+    "code": false,
+    "color": false,
+    "scale": true,
+    "logic_ok": false,
+    "other_code": [],
+    "year_clash": false,
+    "product_ok": false,
+    "via_details": false
+   },
+   "status": "ACTIVE"
+  },
+  {
+   "market": "EBAY_GB",
+   "title": "MATRIX FERRARI 330 LMB 1963 LE MANS SALMON SEARS MXR40604-031 1/43",
+   "url": "https://www.ebay.co.uk/itm/205265969756?_skw=MX40604-142+1%3A43+Matrix+Ferrari&hash=item2fcace225c:g:UlUAAeSwEYhnohYa",
+   "item": "v1|205265969756|0",
+   "seller": "miniature-autoworld",
+   "price": "114.99",
+   "currency": "GBP",
+   "price_usd": 154.07,
+   "shipping": "4.95 GBP",
+   "condition": "Used",
+   "location": "GB",
+   "query": "D",
+   "also": [
+    "E",
+    "F",
+    "G",
+    "H",
+    "I"
+   ],
+   "ranks": {
+    "D": 30,
+    "E": 21,
+    "F": 10,
+    "G": 12,
+    "H": 12,
+    "I": 12
+   },
+   "checks": {
+    "total": 9,
+    "found": 3,
+    "pct": 33,
+    "pct_ok": false,
+    "brand": true,
+    "code": false,
+    "color": false,
+    "scale": true,
+    "logic_ok": false,
+    "other_code": [
+     "MXR40604031"
+    ],
+    "year_clash": true,
+    "product_ok": false,
+    "via_details": false
+   },
+   "status": "ACTIVE"
+  },
+  {
+   "market": "EBAY_GB",
+   "title": "Matrix 1:43 Scale Ferrari 250GT SWB Nassau TT PC #5 1960 New Boxed",
+   "url": "https://www.ebay.co.uk/itm/335716030548?_skw=MX40604-142+1%3A43+Matrix+Ferrari&hash=item4e2a3c1854:g:kY8AAOSwTgpnVETR",
+   "item": "v1|335716030548|0",
+   "seller": "mancavediecasts",
+   "price": "79.99",
+   "currency": "GBP",
+   "price_usd": 107.18,
+   "shipping": "0.00 GBP",
+   "condition": "New",
+   "location": "GB",
+   "query": "D",
+   "also": [
+    "E",
+    "F",
+    "G",
+    "H",
+    "I"
+   ],
+   "ranks": {
+    "D": 31,
+    "E": 23,
+    "F": 11,
+    "G": 9,
+    "H": 11,
+    "I": 9
+   },
+   "checks": {
+    "total": 9,
+    "found": 3,
+    "pct": 33,
+    "pct_ok": false,
+    "brand": true,
+    "code": false,
+    "color": false,
+    "scale": true,
+    "logic_ok": false,
+    "other_code": [],
+    "year_clash": true,
+    "product_ok": false,
+    "via_details": false
+   },
+   "status": "ACTIVE"
+  },
+  {
+   "market": "EBAY_GB",
+   "title": "Matrix 1:43 Scale Ferrari 342 America Vignale White 1952",
+   "url": "https://www.ebay.co.uk/itm/227499600856?_skw=MX40604-142+1%3A43+Matrix+Ferrari&hash=item34f8086bd8:g:SS8AAOSwcHVlWNh1",
+   "item": "v1|227499600856|0",
+   "seller": "jrs_automotive",
+   "price": "113.39",
+   "currency": "GBP",
+   "price_usd": 151.93,
+   "shipping": "0.00 GBP",
+   "condition": "New",
+   "location": "GB",
+   "query": "D",
+   "also": [
+    "E",
+    "F",
+    "G",
+    "H",
+    "I"
+   ],
+   "ranks": {
+    "D": 35,
+    "E": 25,
+    "F": 15,
+    "G": 13,
+    "H": 14,
+    "I": 13
+   },
+   "checks": {
+    "total": 9,
+    "found": 3,
+    "pct": 33,
+    "pct_ok": false,
+    "brand": true,
+    "code": false,
+    "color": false,
+    "scale": true,
+    "logic_ok": false,
+    "other_code": [],
+    "year_clash": true,
+    "product_ok": false,
+    "via_details": false
+   },
+   "status": "ACTIVE"
+  },
+  {
+   "market": "EBAY_GB",
+   "title": "Matrix 1/43 Scale MXR40604-032 - Ferrari 330LMB SA #47 '63 Bridgehampton USA 3rd",
+   "url": "https://www.ebay.co.uk/itm/137667113060?_skw=MX40604-142+1%3A43+Matrix+Ferrari&hash=item200d997064:g:23cAAeSw7tlq3cjp",
+   "item": "v1|137667113060|0",
+   "seller": "rmtoysltd",
+   "price": "149.99",
+   "currency": "GBP",
+   "price_usd": 200.97,
+   "shipping": "0.00 GBP",
+   "condition": "Used",
+   "location": "GB",
+   "query": "D",
+   "also": [
+    "E",
+    "F",
+    "G",
+    "H",
+    "I"
+   ],
+   "ranks": {
+    "D": 36,
+    "E": 26,
+    "F": 18,
+    "G": 20,
+    "H": 20,
+    "I": 20
+   },
+   "checks": {
+    "total": 9,
+    "found": 3,
+    "pct": 33,
+    "pct_ok": false,
+    "brand": true,
+    "code": false,
+    "color": false,
+    "scale": true,
+    "logic_ok": false,
+    "other_code": [
+     "MXR40604032"
+    ],
+    "year_clash": false,
+    "product_ok": false,
+    "via_details": false
+   },
+   "status": "ACTIVE"
+  },
+  {
+   "market": "EBAY_GB",
+   "title": "Matrix 1/43 Scale MXR40604-033 - Ferrari 330LMB SA #11 1963 24h LM-Retired - Red",
+   "url": "https://www.ebay.co.uk/itm/407173673677?_skw=MX40604-142+1%3A43+Matrix+Ferrari&hash=item5ecd7132cd:g:1Q0AAeSwDY9q3ckC",
+   "item": "v1|407173673677|0",
+   "seller": "rmtoysltd",
+   "price": "109.99",
+   "currency": "GBP",
+   "price_usd": 147.37,
+   "shipping": "0.00 GBP",
+   "condition": "Used",
+   "location": "GB",
+   "query": "D",
+   "also": [
+    "E",
+    "F",
+    "G",
+    "H",
+    "I"
+   ],
+   "ranks": {
+    "D": 37,
+    "E": 27,
+    "F": 19,
+    "G": 22,
+    "H": 19,
+    "I": 19
+   },
+   "checks": {
+    "total": 9,
+    "found": 3,
+    "pct": 33,
+    "pct_ok": false,
+    "brand": true,
+    "code": false,
+    "color": false,
+    "scale": true,
+    "logic_ok": false,
+    "other_code": [
+     "MXR40604033"
+    ],
+    "year_clash": true,
+    "product_ok": false,
+    "via_details": false
+   },
+   "status": "ACTIVE"
+  },
+  {
+   "market": "EBAY_GB",
+   "title": "MATRIX SCALE MODELS, FERRARI 365 GTB/4 NART 1975 Presentation, 1/43, MTXR4060...",
+   "url": "https://www.ebay.co.uk/itm/336077860525?_skw=MX40604-142+1%3A43+Matrix+Ferrari&hash=item4e3fcd2ead:g:weEAAeSwFuJqVgTW&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7krQda6O%2FhY2sK4lsoWv8WI3EQejckSS23trsHLx9C6DnQrbQ0Cla6J3JD5%2BeR8%2FNYs%2BjEzd1u%2B5IlT4Dl0G0ahTNYTCMKGQ7YUGz3l37fmHvpk2GpqWqPrujtI7pSaLf2%2BA3EMyJ7iiBjd0%2BF1045SyZUC%2BIIrFpy1%2Bm1m5w7CbAHxfbhD3WSHi%2BG5%2FY3hSK4Av1miD3CQEBVfccaljEY4Snsm1Qz1uXvxsdShRuf67RePUsI%2BCUwfpm0%2FMijhv6xdPXQSu8WbkPUpsnWkhtXugr9Pe1dnwNipEH%2Ftylt%2BtWO9T13DjvyNugZQFUKilfI%3D",
+   "item": "v1|336077860525|0",
+   "seller": "collect-world-sarl",
+   "price": "130.44",
+   "currency": "GBP",
+   "price_usd": 174.78,
+   "shipping": "20.40 GBP",
+   "condition": "New",
+   "location": "FR",
+   "query": "D",
+   "also": [
+    "E",
+    "G",
+    "H",
+    "I"
+   ],
+   "ranks": {
+    "D": 40,
+    "E": 38,
+    "G": 29,
+    "H": 30,
+    "I": 29
+   },
+   "checks": {
+    "total": 9,
+    "found": 3,
+    "pct": 33,
+    "pct_ok": false,
+    "brand": true,
+    "code": false,
+    "color": false,
+    "scale": true,
+    "logic_ok": false,
+    "other_code": [],
+    "year_clash": true,
+    "product_ok": false,
+    "via_details": false
+   },
+   "status": "ACTIVE"
+  },
+  {
+   "market": "EBAY_GB",
+   "title": "MATRIX MXR40604-032 1/43 Ferrari 330LMB SA 1963 Bridgehampton Double 500 USA",
+   "url": "https://www.ebay.co.uk/itm/237115891380?_skw=MX40604-142+1%3A43+Matrix+Ferrari&hash=item3735355eb4:g:2~AAAeSw3DRpw8U~&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7nKubC%2Fgk8uI0yACMRgSrrtoh0e0eVMpk0iNteipQStm6UVKkL0rnK4pgTJRknTJ5Bc31ovmYeVnOo57Oj59v0J%2FkYHcWE29SblkU4bZJkcNr7amhYN4iDl4Ika8shF12Rb9XAtgvcra5Nt1UA8ZJ7%2BnP8%2FVFubpjYthswjvbwCHcL1apgsedKTEwtGG67wHmW3qYjtmUJ7DVCv7T99l3SX6Viz8oY0LRxc3J4xFuFG5RELvw4jxMl5nuBEAXIfNJWYjieFmG8u6OMIxXgsCMOjlG7%2FTi5WClApsup%2FugmeDApthnzJ5VvbcmovZB6jTc8%3D",
+   "item": "v1|237115891380|0",
+   "seller": "akitsushima-models",
+   "price": "211.07",
+   "currency": "GBP",
+   "price_usd": 282.81,
+   "shipping": "0.00 GBP",
+   "condition": "New",
+   "location": "JP",
+   "query": "D",
+   "also": [
+    "E",
+    "F",
+    "G",
+    "H",
+    "I"
+   ],
+   "ranks": {
+    "D": 41,
+    "E": 34,
+    "F": 25,
+    "G": 34,
+    "H": 35,
+    "I": 33
+   },
+   "checks": {
+    "total": 9,
+    "found": 3,
+    "pct": 33,
+    "pct_ok": false,
+    "brand": true,
+    "code": false,
+    "color": false,
+    "scale": true,
+    "logic_ok": false,
+    "other_code": [
+     "MXR40604032"
+    ],
+    "year_clash": true,
+    "product_ok": false,
+    "via_details": false
+   },
+   "status": "ACTIVE"
+  },
+  {
+   "market": "EBAY_GB",
+   "title": "Matrix Ferrari 250GT Berlinetta SWB Competition White 1960 1/43 Scale",
+   "url": "https://www.ebay.co.uk/itm/196719083689?_skw=MX40604-142+1%3A43+Matrix+Ferrari&hash=item2dcd5f00a9:g:LSEAAOSwKJlnCn5k",
+   "item": "v1|196719083689|0",
+   "seller": "stranger-tings",
+   "price": "119.99",
+   "currency": "GBP",
+   "price_usd": 160.77,
+   "shipping": "4.95 GBP",
+   "condition": "New",
+   "location": "GB",
+   "query": "D",
+   "also": [
+    "E",
+    "F",
+    "G",
+    "H",
+    "I"
+   ],
+   "ranks": {
+    "D": 42,
+    "E": 30,
+    "F": 21,
+    "G": 25,
+    "H": 25,
+    "I": 23
+   },
+   "checks": {
+    "total": 9,
+    "found": 3,
+    "pct": 33,
+    "pct_ok": false,
+    "brand": true,
+    "code": false,
+    "color": false,
+    "scale": true,
+    "logic_ok": false,
+    "other_code": [],
+    "year_clash": true,
+    "product_ok": false,
+    "via_details": false
+   },
+   "status": "ACTIVE"
+  },
+  {
+   "market": "EBAY_GB",
+   "title": "Matrix Ferrari 250GT Berlinetta SWB Competition Red 1960 1/43 Scale",
+   "url": "https://www.ebay.co.uk/itm/196719083405?_skw=MX40604-142+1%3A43+Matrix+Ferrari&hash=item2dcd5eff8d:g:ObkAAOSwWRNnCn5f",
+   "item": "v1|196719083405|0",
+   "seller": "stranger-tings",
+   "price": "119.99",
+   "currency": "GBP",
+   "price_usd": 160.77,
+   "shipping": "4.95 GBP",
+   "condition": "New",
+   "location": "GB",
+   "query": "D",
+   "also": [
+    "E",
+    "F",
+    "G",
+    "H",
+    "I"
+   ],
+   "ranks": {
+    "D": 43,
+    "E": 31,
+    "F": 22,
+    "G": 27,
+    "H": 26,
+    "I": 24
+   },
+   "checks": {
+    "total": 9,
+    "found": 3,
+    "pct": 33,
+    "pct_ok": false,
+    "brand": true,
+    "code": false,
+    "color": false,
+    "scale": true,
+    "logic_ok": false,
+    "other_code": [],
+    "year_clash": true,
+    "product_ok": false,
+    "via_details": false
+   },
+   "status": "ACTIVE"
+  },
+  {
+   "market": "EBAY_GB",
+   "title": "Matrix Ferrari BB512 Targa Straman Black 1978 1/43 Scale",
+   "url": "https://www.ebay.co.uk/itm/196719088535?_skw=MX40604-142+1%3A43+Matrix+Ferrari&hash=item2dcd5f1397:g:f3kAAOSwvRhnCn9-",
+   "item": "v1|196719088535|0",
+   "seller": "stranger-tings",
+   "price": "111.99",
+   "currency": "GBP",
+   "price_usd": 150.05,
+   "shipping": "4.95 GBP",
+   "condition": "New",
+   "location": "GB",
+   "query": "D",
+   "also": [
+    "E",
+    "F",
+    "G",
+    "H",
+    "I"
+   ],
+   "ranks": {
+    "D": 44,
+    "E": 33,
+    "F": 24,
+    "G": 30,
+    "H": 29,
+    "I": 27
+   },
+   "checks": {
+    "total": 9,
+    "found": 3,
+    "pct": 33,
+    "pct_ok": false,
+    "brand": true,
+    "code": false,
+    "color": false,
+    "scale": true,
+    "logic_ok": false,
+    "other_code": [],
+    "year_clash": true,
+    "product_ok": false,
+    "via_details": false
+   },
+   "status": "ACTIVE"
+  },
+  {
+   "market": "EBAY_GB",
+   "title": "MATRIX MXR40604-031 1/43 Ferrari 330LMB VIN #4725 SA 1963 24H Le Mans 5th #12",
+   "url": "https://www.ebay.co.uk/itm/237123112652?_skw=MX40604-142+1%3A43+Matrix+Ferrari&hash=item3735a38ecc:g:3mIAAeSwaKZpw8S4",
+   "item": "v1|237123112652|0",
+   "seller": "akitsushima-models",
+   "price": "188.98",
+   "currency": "GBP",
+   "price_usd": 253.21,
+   "shipping": "0.00 GBP",
+   "condition": "New",
+   "location": "JP",
+   "query": "D",
+   "also": [
+    "E",
+    "F",
+    "G",
+    "H",
+    "I"
+   ],
+   "ranks": {
+    "D": 45,
+    "E": 32,
+    "F": 23,
+    "G": 33,
+    "H": 34,
+    "I": 28
+   },
+   "checks": {
+    "total": 9,
+    "found": 3,
+    "pct": 33,
+    "pct_ok": false,
+    "brand": true,
+    "code": false,
+    "color": false,
+    "scale": true,
+    "logic_ok": false,
+    "other_code": [
+     "MXR40604031"
+    ],
+    "year_clash": true,
+    "product_ok": false,
+    "via_details": false
+   },
+   "status": "ACTIVE"
+  },
+  {
+   "market": "EBAY_GB",
+   "title": "Matrix Ferrari 400 Superamerica P.C. Red 1960 1/43 Scale",
+   "url": "https://www.ebay.co.uk/itm/196719083184?_skw=MX40604-142+1%3A43+Matrix+Ferrari&hash=item2dcd5efeb0:g:pNsAAOSw4NpnCn5G",
+   "item": "v1|196719083184|0",
+   "seller": "stranger-tings",
+   "price": "111.99",
+   "currency": "GBP",
+   "price_usd": 150.05,
+   "shipping": "4.95 GBP",
+   "condition": "New",
+   "location": "GB",
+   "query": "D",
+   "also": [
+    "E",
+    "F",
+    "G",
+    "H",
+    "I"
+   ],
+   "ranks": {
+    "D": 46,
+    "E": 36,
+    "F": 26,
+    "G": 31,
+    "H": 31,
+    "I": 30
+   },
+   "checks": {
+    "total": 9,
+    "found": 3,
+    "pct": 33,
+    "pct_ok": false,
+    "brand": true,
+    "code": false,
+    "color": false,
+    "scale": true,
+    "logic_ok": false,
+    "other_code": [],
+    "year_clash": true,
+    "product_ok": false,
+    "via_details": false
+   },
+   "status": "ACTIVE"
+  },
+  {
+   "market": "EBAY_GB",
+   "title": "Matrix Ferrari 365GTB/4 NART Daytona #66 1978 1/43 Scale",
+   "url": "https://www.ebay.co.uk/itm/196719094774?_skw=MX40604-142+1%3A43+Matrix+Ferrari&hash=item2dcd5f2bf6:g:zWoAAOSwfbFnCoBl",
+   "item": "v1|196719094774|0",
+   "seller": "stranger-tings",
+   "price": "95.99",
+   "currency": "GBP",
+   "price_usd": 128.62,
+   "shipping": "4.95 GBP",
+   "condition": "New",
+   "location": "GB",
+   "query": "D",
+   "also": [
+    "E",
+    "F",
+    "G",
+    "H"
+   ],
+   "ranks": {
+    "D": 47,
+    "E": 35,
+    "F": 27,
+    "G": 36,
+    "H": 36
+   },
+   "checks": {
+    "total": 9,
+    "found": 3,
+    "pct": 33,
+    "pct_ok": false,
+    "brand": true,
+    "code": false,
+    "color": false,
+    "scale": true,
+    "logic_ok": false,
+    "other_code": [],
+    "year_clash": true,
+    "product_ok": false,
+    "via_details": false
+   },
+   "status": "ACTIVE"
+  },
+  {
+   "market": "EBAY_GB",
+   "title": "1:43 MATRIX Ferrari 365 Gtb/4 Nart Spider Open Michelotti Pres 1974 MXR40604-024",
+   "url": "https://www.ebay.co.uk/itm/198599471183?_skw=MX40604-142+1%3A43+Matrix+Ferrari&hash=item2e3d73704f:g:bAkAAeSwtwVqkJmw",
+   "item": "v1|198599471183|0",
+   "seller": "bimax-models",
+   "price": "102.25",
+   "currency": "GBP",
+   "price_usd": 137.0,
+   "shipping": "9.74 GBP",
+   "condition": "New",
+   "location": "IT",
+   "query": "D",
+   "also": [
+    "E",
+    "F",
+    "G",
+    "H",
+    "I"
+   ],
+   "ranks": {
+    "D": 48,
+    "E": 39,
+    "F": 29,
+    "G": 37,
+    "H": 37,
+    "I": 35
+   },
+   "checks": {
+    "total": 9,
+    "found": 3,
+    "pct": 33,
+    "pct_ok": false,
+    "brand": true,
+    "code": false,
+    "color": false,
+    "scale": true,
+    "logic_ok": false,
+    "other_code": [
+     "MXR40604024"
+    ],
+    "year_clash": true,
+    "product_ok": false,
+    "via_details": false
+   },
+   "status": "ACTIVE"
+  },
+  {
+   "market": "EBAY_GB",
+   "title": "Matrix 1:43 Scale Ferrari BB512 Targa Straman Black 1978",
+   "url": "https://www.ebay.co.uk/itm/227207001325?_skw=MX40604-142+1%3A43+Matrix+Ferrari&hash=item34e697b4ed:g:szAAAeSwi85phzgK",
+   "item": "v1|227207001325|0",
+   "seller": "jrs_automotive",
+   "price": "115.66",
+   "currency": "GBP",
+   "price_usd": 154.97,
+   "shipping": "0.00 GBP",
+   "condition": "New",
+   "location": "GB",
+   "query": "D",
+   "also": [
+    "E",
+    "G",
+    "H",
+    "I"
+   ],
+   "ranks": {
+    "D": 50,
+    "E": 41,
+    "G": 41,
+    "H": 39,
+    "I": 37
+   },
+   "checks": {
+    "total": 9,
+    "found": 3,
+    "pct": 33,
+    "pct_ok": false,
+    "brand": true,
+    "code": false,
+    "color": false,
+    "scale": true,
+    "logic_ok": false,
+    "other_code": [],
+    "year_clash": true,
+    "product_ok": false,
+    "via_details": false
+   },
+   "status": "ACTIVE"
+  },
+  {
+   "market": "EBAY_GB",
+   "title": "Matrix 1:43 Scale Ferrari 400 Superamerica P.C. Red 1960",
+   "url": "https://www.ebay.co.uk/itm/227205590653?_skw=MX40604-142+1%3A43+Matrix+Ferrari&hash=item34e6822e7d:g:8CUAAOSwyARmh~K~",
+   "item": "v1|227205590653|0",
+   "seller": "jrs_automotive",
+   "price": "117.06",
+   "currency": "GBP",
+   "price_usd": 156.85,
+   "shipping": "0.00 GBP",
+   "condition": "New",
+   "location": "GB",
+   "query": "D",
+   "also": [
+    "F",
+    "G",
+    "H",
+    "I"
+   ],
+   "ranks": {
+    "D": 51,
+    "F": 30,
+    "G": 40,
+    "H": 41,
+    "I": 39
+   },
+   "checks": {
+    "total": 9,
+    "found": 3,
+    "pct": 33,
+    "pct_ok": false,
+    "brand": true,
+    "code": false,
+    "color": false,
+    "scale": true,
+    "logic_ok": false,
+    "other_code": [],
+    "year_clash": true,
+    "product_ok": false,
+    "via_details": false
+   },
+   "status": "ACTIVE"
+  },
+  {
+   "market": "EBAY_GB",
+   "title": "Matrix 1:43 Scale Ferrari 365GTB/4 NART Le Mans #46 1975",
+   "url": "https://www.ebay.co.uk/itm/227205588339?_skw=MX40604-142+1%3A43+Matrix+Ferrari&hash=item34e6822573:g:H4IAAOSwE7llWNyt",
+   "item": "v1|227205588339|0",
+   "seller": "jrs_automotive",
+   "price": "109.59",
+   "currency": "GBP",
+   "price_usd": 146.84,
+   "shipping": "0.00 GBP",
+   "condition": "New",
+   "location": "GB",
+   "query": "D",
+   "also": [
+    "E",
+    "F",
+    "G",
+    "H"
+   ],
+   "ranks": {
+    "D": 52,
+    "E": 42,
+    "F": 34,
+    "G": 44,
+    "H": 43
+   },
+   "checks": {
+    "total": 9,
+    "found": 3,
+    "pct": 33,
+    "pct_ok": false,
+    "brand": true,
+    "code": false,
+    "color": false,
+    "scale": true,
+    "logic_ok": false,
+    "other_code": [],
+    "year_clash": true,
+    "product_ok": false,
+    "via_details": false
+   },
+   "status": "ACTIVE"
+  },
+  {
+   "market": "EBAY_GB",
+   "title": "Matrix Ferrari 365 Gtb/4 Nart #0 Michelo 1:43 MXR40604-02",
+   "url": "https://www.ebay.co.uk/itm/145490799123?_skw=MX40604-142+1%3A43+Matrix+Ferrari&hash=item21dfed6a13:g:cZ4AAOSwfsxldYOi",
+   "item": "v1|145490799123|0",
+   "seller": "pansamochodzik_poland",
+   "price": "152.40",
+   "currency": "GBP",
+   "price_usd": 204.2,
+   "shipping": "8.40 GBP",
+   "condition": "New",
+   "location": "PL",
+   "query": "D",
+   "also": [
+    "E",
+    "F",
+    "G",
+    "H",
+    "I"
+   ],
+   "ranks": {
+    "D": 53,
+    "E": 43,
+    "F": 31,
+    "G": 45,
+    "H": 45,
+    "I": 43
+   },
+   "checks": {
+    "total": 9,
+    "found": 3,
+    "pct": 33,
+    "pct_ok": false,
+    "brand": true,
+    "code": false,
+    "color": false,
+    "scale": true,
+    "logic_ok": false,
+    "other_code": [],
+    "year_clash": false,
+    "product_ok": false,
+    "via_details": false
+   },
+   "status": "ACTIVE"
+  },
+  {
+   "market": "EBAY_GB",
+   "title": "Matrix 1:43 Scale Ferrari 365GTB/4 NART Daytona #66 1978",
+   "url": "https://www.ebay.co.uk/itm/227205614405?_skw=MX40604-142+1%3A43+Matrix+Ferrari&hash=item34e6828b45:g:dLYAAOSw-GJlWNxS&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7l3BMGhZwxbECapcgSpRUGqu6THtxGt26bCDgNjHGckkpibt4iCDU07VRx6alpn7HOw08vBvvWQ9567atCOF01afDDcAuGZaSjrsf8ofDpFJtVlE500vYW2nK%2BN6YAyyEPjlzJd68Dp50La8SGHjI00j9bDV3P%2FFhOwuZ0obDOHI1Cwwjvcc1um8AsF8XdvXZt3q4JXxqZ89%2FYSwXRwgg7Sr5elzYsCa4tHgv04gsGBMGOQM6zSTW2ngyaBQby2caW02f5hq3CvTCSIqaEuKq3WDAKFktbvvZsutN7CCh5Vjr6j5oQxhyFIEGytwnXBeNY%3D",
+   "item": "v1|227205614405|0",
+   "seller": "jrs_automotive",
+   "price": "101.19",
+   "currency": "GBP",
+   "price_usd": 135.58,
+   "shipping": "0.00 GBP",
+   "condition": "New",
+   "location": "GB",
+   "query": "D",
+   "also": [
+    "E",
+    "F",
+    "G",
+    "H",
+    "I"
+   ],
+   "ranks": {
+    "D": 54,
+    "E": 44,
+    "F": 36,
+    "G": 47,
+    "H": 48,
+    "I": 45
+   },
+   "checks": {
+    "total": 9,
+    "found": 3,
+    "pct": 33,
+    "pct_ok": false,
+    "brand": true,
+    "code": false,
+    "color": false,
+    "scale": true,
+    "logic_ok": false,
+    "other_code": [],
+    "year_clash": true,
+    "product_ok": false,
+    "via_details": false
+   },
+   "status": "ACTIVE"
+  },
+  {
+   "market": "EBAY_GB",
+   "title": "Matrix  Ferrari BB 512 Targa Straman 1978 Red / Black 1:43 Scale",
+   "url": "https://www.ebay.co.uk/itm/257731640041?_skw=MX40604-142+1%3A43+Matrix+Ferrari+456&hash=item3c0200bae9:g:dHIAAOSwax1m~T8-",
+   "item": "v1|257731640041|0",
+   "seller": "dolias101",
+   "price": "82.95",
+   "currency": "GBP",
+   "price_usd": 111.14,
+   "shipping": "5.95 GBP",
+   "condition": "New",
+   "location": "GB",
+   "query": "E",
+   "also": [
+    "G",
+    "H",
+    "I"
+   ],
+   "ranks": {
+    "E": 12,
+    "G": 1,
+    "H": 2,
+    "I": 1
+   },
+   "checks": {
+    "total": 9,
+    "found": 3,
+    "pct": 33,
+    "pct_ok": false,
+    "brand": true,
+    "code": false,
+    "color": false,
+    "scale": true,
+    "logic_ok": false,
+    "other_code": [],
+    "year_clash": true,
+    "product_ok": false,
+    "via_details": false
+   },
+   "status": "ACTIVE"
+  },
+  {
+   "market": "EBAY_GB",
+   "title": "MATRIX 1/43 FERRARI 212 INTER GHIA COUPE 1952 JUAN PERÒN RED/BLACK MX50604-152",
+   "url": "https://www.ebay.co.uk/itm/336857139668?_skw=MX40604-142+1%3A43+Matrix+Ferrari+456&hash=item4e6e4009d4:g:OKcAAeSwUwJq2ek3",
+   "item": "v1|336857139668|0",
+   "seller": "hyperhyper-it",
+   "price": "110.64",
+   "currency": "GBP",
+   "price_usd": 148.25,
+   "shipping": "14.71 GBP",
+   "condition": "New",
+   "location": "IT",
+   "query": "E",
+   "also": [
+    "F",
+    "G",
+    "H",
+    "I"
+   ],
+   "ranks": {
+    "E": 22,
+    "F": 5,
+    "G": 3,
+    "H": 4,
+    "I": 3
+   },
+   "checks": {
+    "total": 9,
+    "found": 3,
+    "pct": 33,
+    "pct_ok": false,
+    "brand": true,
+    "code": false,
+    "color": false,
+    "scale": true,
+    "logic_ok": false,
+    "other_code": [
+     "MX50604152"
+    ],
+    "year_clash": true,
+    "product_ok": false,
+    "via_details": false
+   },
+   "status": "ACTIVE"
+  },
+  {
+   "market": "EBAY_GB",
+   "title": "Matrix Ferrari 365GTB/4 NART Michelotti 1974 1/43 Scale",
+   "url": "https://www.ebay.co.uk/itm/196719094849?_skw=MX40604-142+1%3A43+Matrix+Ferrari+456&hash=item2dcd5f2c41:g:7yEAAOSwF15nCoBq",
+   "item": "v1|196719094849|0",
+   "seller": "stranger-tings",
+   "price": "110.99",
+   "currency": "GBP",
+   "price_usd": 148.71,
+   "shipping": "4.95 GBP",
+   "condition": "New",
+   "location": "GB",
+   "query": "E",
+   "also": [
+    "F",
+    "G",
+    "H",
+    "I"
+   ],
+   "ranks": {
+    "E": 28,
+    "F": 20,
+    "G": 23,
+    "H": 23,
+    "I": 21
+   },
+   "checks": {
+    "total": 9,
+    "found": 3,
+    "pct": 33,
+    "pct_ok": false,
+    "brand": true,
+    "code": false,
+    "color": false,
+    "scale": true,
+    "logic_ok": false,
+    "other_code": [],
+    "year_clash": true,
+    "product_ok": false,
+    "via_details": false
+   },
+   "status": "ACTIVE"
+  },
+  {
+   "market": "EBAY_GB",
+   "title": "MATRIX SCALE MODELS - FERRARI 365 GTB/4 NART 1975 Presentation - 1/43 - MTXR4...",
+   "url": "https://www.ebay.co.uk/itm/126979090870?_skw=MX40604-142+1%3A43+Matrix+Ferrari+456&hash=item1d908b29b6:g:XWAAAeSwBEtqVUqN",
+   "item": "v1|126979090870|0",
+   "seller": "marketoy",
+   "price": "122.63",
+   "currency": "GBP",
+   "price_usd": 164.31,
+   "shipping": "20.34 GBP",
+   "condition": "New",
+   "location": "FR",
+   "query": "E",
+   "also": [
+    "G",
+    "H",
+    "I"
+   ],
+   "ranks": {
+    "E": 37,
+    "G": 32,
+    "H": 33,
+    "I": 32
+   },
+   "checks": {
+    "total": 9,
+    "found": 3,
+    "pct": 33,
+    "pct_ok": false,
+    "brand": true,
+    "code": false,
+    "color": false,
+    "scale": true,
+    "logic_ok": false,
+    "other_code": [],
+    "year_clash": true,
+    "product_ok": false,
+    "via_details": false
+   },
+   "status": "ACTIVE"
+  },
+  {
+   "market": "EBAY_GB",
+   "title": "MATRIX MX40604-043 1/43 Ferrari 400 Superamerica Pininfarina Cabriolet red 1960",
+   "url": "https://www.ebay.co.uk/itm/237140802327?_skw=MX40604-142+1%3A43+Matrix+Ferrari+456+Venice&hash=item3736b17b17:g:MIwAAeSwM-xqp2OF",
+   "item": "v1|237140802327|0",
+   "seller": "akitsushima-models",
+   "price": "179.51",
+   "currency": "GBP",
+   "price_usd": 240.52,
+   "shipping": "0.00 GBP",
+   "condition": "New",
+   "location": "JP",
+   "query": "F",
+   "also": [
+    "G",
+    "H",
+    "I"
+   ],
+   "ranks": {
+    "F": 4,
+    "G": 2,
+    "H": 3,
+    "I": 2
+   },
+   "checks": {
+    "total": 9,
+    "found": 3,
+    "pct": 33,
+    "pct_ok": false,
+    "brand": true,
+    "code": false,
+    "color": false,
+    "scale": true,
+    "logic_ok": false,
+    "other_code": [
+     "MX40604043"
+    ],
+    "year_clash": true,
+    "product_ok": false,
+    "via_details": false
+   },
+   "status": "ACTIVE"
+  },
+  {
+   "market": "EBAY_GB",
+   "title": "1:43 MATRIX Ferrari 212 Inter Coupe Ch.191 Ghia 1952 Red Black MX50604-152 Model",
+   "url": "https://www.ebay.co.uk/itm/198225418360?_skw=MX40604-142+1%3A43+Matrix+Ferrari+456+Venice&hash=item2e2727d878:g:8dEAAeSwvqRpxFI8",
+   "item": "v1|198225418360|0",
+   "seller": "bimax-models",
+   "price": "101.26",
+   "currency": "GBP",
+   "price_usd": 135.68,
+   "shipping": "9.74 GBP",
+   "condition": "New",
+   "location": "IT",
+   "query": "F",
+   "also": [
+    "G",
+    "H",
+    "I"
+   ],
+   "ranks": {
+    "F": 28,
+    "G": 35,
+    "H": 32,
+    "I": 34
+   },
+   "checks": {
+    "total": 9,
+    "found": 3,
+    "pct": 33,
+    "pct_ok": false,
+    "brand": true,
+    "code": false,
+    "color": false,
+    "scale": true,
+    "logic_ok": false,
+    "other_code": [
+     "MX50604152"
+    ],
+    "year_clash": true,
+    "product_ok": false,
+    "via_details": false
+   },
+   "status": "ACTIVE"
+  },
+  {
+   "market": "EBAY_GB",
+   "title": "MX50604-181 FERRARI - 375MM ch.0476am GHIA COUPE 1954 au 1/43 de MATRIX",
+   "url": "https://www.ebay.co.uk/itm/388027646945?_skw=MX40604-142+1%3A43+Matrix+Ferrari+456+Venice&hash=item5a584003e1:g:4HAAAOSwZPVoF85T&amdata=enc%3AAQALAAABEOf5zIIojhOf%2BkQK%2Bxzjn7nvBOifyPcHqd7EgTIuzV1BDBnxagJnzEiPH6H6FFrTbpSDymOVGFLj0%2ByvRAVnN0zd88Qelk9A1sJRKU%2BuTKmelchqydf%2BbXxnc3pBpeyLM4W3tug9ktNyW%2BpFlHL9NbLtKBgy2qYbjEH1vJvXreMTkXMfJPb0tQu3SUqIjuS0BEYR3ZgzbxiB6mncDJ1%2FV2ZWJ44FVYe7DiRgM7BF6t2CjqsyB07xi%2FtA%2Fmb3BKXQdxPRhtfhuGktanZzuMaFTaW4NuWnVhG68tmpvRPIIahLR%2BduTQIdWzEDtVGRtsl9SURGq5vKir2GvkHJ9k0b1SppZVUdJGE4K5KdpyI0m%2FoB",
+   "item": "v1|388027646945|0",
+   "seller": "bmt-21",
+   "price": "101.30",
+   "currency": "GBP",
+   "price_usd": 135.73,
+   "shipping": "12.66 GBP",
+   "condition": "New",
+   "location": "FR",
+   "query": "F",
+   "also": [
+    "G",
+    "H",
+    "I"
+   ],
+   "ranks": {
+    "F": 32,
+    "G": 39,
+    "H": 40,
+    "I": 31
+   },
+   "checks": {
+    "total": 9,
+    "found": 3,
+    "pct": 33,
+    "pct_ok": false,
+    "brand": true,
+    "code": false,
+    "color": false,
+    "scale": true,
+    "logic_ok": false,
+    "other_code": [
+     "MX50604181"
+    ],
+    "year_clash": true,
+    "product_ok": false,
+    "via_details": false
+   },
+   "status": "ACTIVE"
+  },
+  {
+   "market": "EBAY_GB",
+   "title": "Matrix 1:43 Scale Ferrari 250GT Berlinetta SWB Competition Red 1960",
+   "url": "https://www.ebay.co.uk/itm/227205612006?_skw=MX40604-142+1%3A43+Matrix+Ferrari+456+Venice&hash=item34e68281e6:g:kzwAAOSwJKFlWNEz",
+   "item": "v1|227205612006|0",
+   "seller": "jrs_automotive",
+   "price": "125.46",
+   "currency": "GBP",
+   "price_usd": 168.1,
+   "shipping": "0.00 GBP",
+   "condition": "New",
+   "location": "GB",
+   "query": "F",
+   "also": [
+    "G",
+    "H",
+    "I"
+   ],
+   "ranks": {
+    "F": 33,
+    "G": 42,
+    "H": 42,
+    "I": 38
+   },
+   "checks": {
+    "total": 9,
+    "found": 3,
+    "pct": 33,
+    "pct_ok": false,
+    "brand": true,
+    "code": false,
+    "color": false,
+    "scale": true,
+    "logic_ok": false,
+    "other_code": [],
+    "year_clash": true,
+    "product_ok": false,
+    "via_details": false
+   },
+   "status": "ACTIVE"
+  },
+  {
+   "market": "EBAY_GB",
+   "title": "Matrix 1:43 Scale Ferrari 365GTB/4 NART Michelotti 1974",
+   "url": "https://www.ebay.co.uk/itm/227205701653?_skw=MX40604-142+1%3A43+Matrix+Ferrari+456+Venice&hash=item34e683e015:g:WAoAAOSwhAZlWNyp",
+   "item": "v1|227205701653|0",
+   "seller": "jrs_automotive",
+   "price": "116.12",
+   "currency": "GBP",
+   "price_usd": 155.59,
+   "shipping": "0.00 GBP",
+   "condition": "New",
+   "location": "GB",
+   "query": "F",
+   "also": [
+    "G",
+    "H",
+    "I"
+   ],
+   "ranks": {
+    "F": 35,
+    "G": 43,
+    "H": 44,
+    "I": 42
+   },
+   "checks": {
+    "total": 9,
+    "found": 3,
+    "pct": 33,
+    "pct_ok": false,
+    "brand": true,
+    "code": false,
+    "color": false,
+    "scale": true,
+    "logic_ok": false,
+    "other_code": [],
+    "year_clash": true,
+    "product_ok": false,
+    "via_details": false
+   },
+   "status": "ACTIVE"
+  },
+  {
+   "market": "EBAY_GB",
+   "title": "1:43 MATRIX Ferrari 512Bb Targa Straman 1978 Black MX40604-182 Model",
+   "url": "https://www.ebay.co.uk/itm/198228591145?_skw=MX40604-142+1%3A43+Matrix+Ferrari+456+Venice+Family+Station+Wagon&hash=item2e27584229:g:H4AAAeSw2QVpxYzK",
+   "item": "v1|198228591145|0",
+   "seller": "bimax-models",
+   "price": "102.25",
+   "currency": "GBP",
+   "price_usd": 137.0,
+   "shipping": "9.74 GBP",
+   "condition": "New",
+   "location": "IT",
+   "query": "G",
+   "also": [
+    "H",
+    "I"
+   ],
+   "ranks": {
+    "G": 4,
+    "H": 7,
+    "I": 10
+   },
+   "checks": {
+    "total": 9,
+    "found": 3,
+    "pct": 33,
+    "pct_ok": false,
+    "brand": true,
+    "code": false,
+    "color": false,
+    "scale": true,
+    "logic_ok": false,
+    "other_code": [
+     "MX40604182"
+    ],
+    "year_clash": true,
+    "product_ok": false,
+    "via_details": false
+   },
+   "status": "ACTIVE"
+  },
+  {
+   "market": "EBAY_GB",
+   "title": "Matrix  Ferrari BB 512 Targa Straman 1978  Black 1:43 Scale",
+   "url": "https://www.ebay.co.uk/itm/267749634644?_skw=MX40604-142+1%3A43+Matrix+Ferrari+456+Venice+Family+Station+Wagon&hash=item3e571f3254:g:bI8AAOSw1plm~UFG",
+   "item": "v1|267749634644|0",
+   "seller": "dolias101",
+   "price": "82.95",
+   "currency": "GBP",
+   "price_usd": 111.14,
+   "shipping": "5.95 GBP",
+   "condition": "New",
+   "location": "GB",
+   "query": "G",
+   "also": [
+    "H",
+    "I"
+   ],
+   "ranks": {
+    "G": 6,
+    "H": 10,
+    "I": 8
+   },
+   "checks": {
+    "total": 9,
+    "found": 3,
+    "pct": 33,
+    "pct_ok": false,
+    "brand": true,
+    "code": false,
+    "color": false,
+    "scale": true,
+    "logic_ok": false,
+    "other_code": [],
+    "year_clash": true,
+    "product_ok": false,
+    "via_details": false
+   },
+   "status": "ACTIVE"
+  },
+  {
+   "market": "EBAY_GB",
+   "title": "Matrix Scale Models 1/43rd Scale Ferrari 2121 Inter Coupe Peron Ghia 1952 red",
+   "url": "https://www.ebay.co.uk/itm/257290856210?_skw=MX40604-142+1%3A43+Matrix+Ferrari+456+Venice+Family+Station+Wagon&hash=item3be7bae712:g:y6MAAOSwh4hj8NmN",
+   "item": "v1|257290856210|0",
+   "seller": "dolias101",
+   "price": "79.99",
+   "currency": "GBP",
+   "price_usd": 107.18,
+   "shipping": "5.95 GBP",
+   "condition": "Used",
+   "location": "GB",
+   "query": "G",
+   "also": [
+    "H",
+    "I"
+   ],
+   "ranks": {
+    "G": 11,
+    "H": 13,
+    "I": 11
+   },
+   "checks": {
+    "total": 9,
+    "found": 3,
+    "pct": 33,
+    "pct_ok": false,
+    "brand": true,
+    "code": false,
+    "color": false,
+    "scale": true,
+    "logic_ok": false,
+    "other_code": [],
+    "year_clash": true,
+    "product_ok": false,
+    "via_details": false
+   },
+   "status": "ACTIVE"
+  },
+  {
+   "market": "EBAY_GB",
+   "title": "Matrix Scale Models 1/43rd Scale 1956 Ferrari 250GT Berlinetta Speciale #0425GT",
+   "url": "https://www.ebay.co.uk/itm/267749634623?_skw=MX40604-142+1%3A43+Matrix+Ferrari+456+Venice+Family+Station+Wagon&hash=item3e571f323f:g:0uEAAOSwRQpisdCl",
+   "item": "v1|267749634623|0",
+   "seller": "dolias101",
+   "price": "79.95",
+   "currency": "GBP",
+   "price_usd": 107.12,
+   "shipping": "5.95 GBP",
+   "condition": "New",
+   "location": "GB",
+   "query": "G",
+   "also": [
+    "H",
+    "I"
+   ],
+   "ranks": {
+    "G": 21,
+    "H": 21,
+    "I": 17
+   },
+   "checks": {
+    "total": 9,
+    "found": 3,
+    "pct": 33,
+    "pct_ok": false,
+    "brand": true,
+    "code": false,
+    "color": false,
+    "scale": true,
+    "logic_ok": false,
+    "other_code": [],
+    "year_clash": true,
+    "product_ok": false,
+    "via_details": false
+   },
+   "status": "ACTIVE"
+  },
+  {
+   "market": "EBAY_GB",
+   "title": "Matrix Ferrari 375 MM Coupe by Ghia #0476AM 1954 1/43 Scale",
+   "url": "https://www.ebay.co.uk/itm/196719091546?_skw=MX40604-142+1%3A43+Matrix+Ferrari+456+Venice+Family+Station+Wagon&hash=item2dcd5f1f5a:g:8-kAAOSwDeZnCn~~",
+   "item": "v1|196719091546|0",
+   "seller": "stranger-tings",
+   "price": "110.99",
+   "currency": "GBP",
+   "price_usd": 148.71,
+   "shipping": "4.95 GBP",
+   "condition": "New",
+   "location": "GB",
+   "query": "G",
+   "also": [
+    "H",
+    "I"
+   ],
+   "ranks": {
+    "G": 28,
+    "H": 27,
+    "I": 26
+   },
+   "checks": {
+    "total": 9,
+    "found": 3,
+    "pct": 33,
+    "pct_ok": false,
+    "brand": true,
+    "code": false,
+    "color": false,
+    "scale": true,
+    "logic_ok": false,
+    "other_code": [],
+    "year_clash": true,
+    "product_ok": false,
+    "via_details": false
+   },
+   "status": "ACTIVE"
+  },
+  {
+   "market": "EBAY_GB",
+   "title": "Matrix 1:43 Scale Ferrari 375 MM Coupe by Ghia #0476AM 1954",
+   "url": "https://www.ebay.co.uk/itm/227205606841?_skw=MX40604-142+1%3A43+Matrix+Ferrari+456+Venice+Family+Station+Wagon&hash=item34e6826db9:g:r9YAAOSwU05lWNej",
+   "item": "v1|227205606841|0",
+   "seller": "jrs_automotive",
+   "price": "116.12",
+   "currency": "GBP",
+   "price_usd": 155.59,
+   "shipping": "0.00 GBP",
+   "condition": "New",
+   "location": "GB",
+   "query": "G",
+   "also": [
+    "H",
+    "I"
+   ],
+   "ranks": {
+    "G": 46,
+    "H": 46,
+    "I": 40
+   },
+   "checks": {
+    "total": 9,
+    "found": 3,
+    "pct": 33,
+    "pct_ok": false,
+    "brand": true,
+    "code": false,
+    "color": false,
+    "scale": true,
+    "logic_ok": false,
+    "other_code": [],
+    "year_clash": true,
+    "product_ok": false,
+    "via_details": false
+   },
+   "status": "ACTIVE"
+  },
+  {
+   "market": "EBAY_GB",
+   "title": "Matrix 1:43 Scale Ferrari 250GT Berlinetta SWB Competition White 1960",
+   "url": "https://www.ebay.co.uk/itm/227205812206?_skw=MX40604-142+1%3A43+Matrix+Ferrari+456+Venice+Family+Station+Wagon&hash=item34e6858fee:g:wdIAAOSwv89lWNDs",
+   "item": "v1|227205812206|0",
+   "seller": "jrs_automotive",
+   "price": "125.46",
+   "currency": "GBP",
+   "price_usd": 168.1,
+   "shipping": "0.00 GBP",
+   "condition": "New",
+   "location": "GB",
+   "query": "G",
+   "also": [
+    "H",
+    "I"
+   ],
+   "ranks": {
+    "G": 48,
+    "H": 47,
+    "I": 44
+   },
+   "checks": {
+    "total": 9,
+    "found": 3,
+    "pct": 33,
+    "pct_ok": false,
+    "brand": true,
+    "code": false,
+    "color": false,
+    "scale": true,
+    "logic_ok": false,
+    "other_code": [],
+    "year_clash": true,
+    "product_ok": false,
+    "via_details": false
+   },
+   "status": "ACTIVE"
+  },
+  {
+   "market": "EBAY_GB",
+   "title": "FERRARI 456 VENICE COUPE' PINIFARINA SULTANO del BRUNEI 1995 MOUNTED by KIT BBR",
+   "url": "https://www.ebay.co.uk/itm/127931663050?_skw=Ferrari+456+Venice&hash=item1dc95242ca:g:X0IAAeSwTAVqNbXy",
+   "item": "v1|127931663050|0",
+   "seller": "maurbo8",
+   "price": "110.01",
+   "currency": "GBP",
+   "price_usd": 147.4,
+   "shipping": "24.00 GBP",
+   "condition": "Usato",
+   "location": "IT",
+   "query": "J",
+   "also": [
+    "L"
+   ],
+   "ranks": {
+    "J": 15,
+    "L": 16
+   },
+   "checks": {
+    "total": 9,
+    "found": 3,
+    "pct": 33,
+    "pct_ok": false,
+    "brand": false,
+    "code": false,
+    "color": false,
+    "scale": false,
+    "logic_ok": false,
+    "other_code": [],
+    "year_clash": true,
+    "product_ok": false,
+    "via_details": false
+   },
+   "status": "ACTIVE"
+  },
+  {
+   "market": "EBAY_GB",
+   "title": "A4 Photo Blueprint Ferrari 456 GT Venice Wagon 2000 01",
+   "url": "https://www.ebay.co.uk/itm/403298240168?_skw=Ferrari+456+Venice&hash=item5de672c6a8:i:403298240168",
+   "item": "v1|403298240168|0",
+   "seller": "red.rat.gifts",
+   "price": "9.99",
+   "currency": "GBP",
+   "price_usd": 13.39,
+   "shipping": "1.99 GBP",
+   "condition": "Unspecified",
+   "location": "GB",
+   "query": "J",
+   "also": [],
+   "ranks": {
+    "J": 19
+   },
+   "checks": {
+    "total": 9,
+    "found": 3,
+    "pct": 33,
+    "pct_ok": false,
+    "brand": false,
+    "code": false,
+    "color": false,
+    "scale": false,
+    "logic_ok": false,
+    "other_code": [],
+    "year_clash": false,
+    "product_ok": false,
+    "via_details": false
+   },
+   "status": "ACTIVE"
+  },
+  {
+   "market": "EBAY_US",
+   "title": "1/43 Ferrari 456 M from 1998  in Dark Blue  on  Leather base AB1254",
+   "url": "https://www.ebay.com/itm/800682159239?_skw=1%3A43+Ferrari+456+Venice&hash=itemba6c602c87:g:~MAAAeSwSZJqrZ5Y",
+   "item": "v1|800682159239|0",
+   "seller": "autex",
+   "price": "59.96",
+   "currency": "USD",
+   "price_usd": 59.96,
+   "shipping": "14.00 USD",
+   "condition": "Used",
+   "location": "US",
+   "query": "L",
+   "also": [],
+   "ranks": {
+    "L": 1
+   },
+   "checks": {
+    "total": 9,
+    "found": 3,
+    "pct": 33,
+    "pct_ok": false,
+    "brand": false,
+    "code": false,
+    "color": false,
+    "scale": true,
+    "logic_ok": false,
+    "other_code": [],
+    "year_clash": true,
+    "product_ok": false,
+    "via_details": false
+   },
+   "status": "ACTIVE"
+  },
+  {
+   "market": "EBAY_US",
+   "title": "Ferrari 456 M 1:43",
+   "url": "https://www.ebay.com/itm/116794489137?_skw=1%3A43+Ferrari+456+Venice&hash=item1b317e7931:g:ADQAAOSwOt5mNQSE",
+   "item": "v1|116794489137|0",
+   "seller": "jmariete43",
+   "price": "11.20",
+   "currency": "USD",
+   "price_usd": 11.2,
+   "shipping": "15.00 USD",
+   "condition": "Used",
+   "location": "ES",
+   "query": "L",
+   "also": [],
+   "ranks": {
+    "L": 3
+   },
+   "checks": {
+    "total": 9,
+    "found": 3,
+    "pct": 33,
+    "pct_ok": false,
+    "brand": false,
+    "code": false,
+    "color": false,
+    "scale": true,
+    "logic_ok": false,
+    "other_code": [],
+    "year_clash": false,
+    "product_ok": false,
+    "via_details": false
+   },
+   "status": "ACTIVE"
+  },
+  {
+   "market": "EBAY_US",
+   "title": "Ferrari 456 GT Stradale, diecast 1/43 scale",
+   "url": "https://www.ebay.com/itm/175312710716?_skw=1%3A43+Ferrari+456+Venice&hash=item28d173ac3c:g:ENUAAOSwLw9iofI8",
+   "item": "v1|175312710716|0",
+   "seller": "justbob425",
+   "price": "40.00",
+   "currency": "USD",
+   "price_usd": 40.0,
+   "shipping": null,
+   "condition": "Used",
+   "location": "US",
+   "query": "L",
+   "also": [],
+   "ranks": {
+    "L": 6
+   },
+   "checks": {
+    "total": 9,
+    "found": 3,
+    "pct": 33,
+    "pct_ok": false,
+    "brand": false,
+    "code": false,
+    "color": false,
+    "scale": true,
+    "logic_ok": false,
+    "other_code": [],
+    "year_clash": false,
+    "product_ok": false,
+    "via_details": false
+   },
+   "status": "ACTIVE"
+  },
+  {
+   "market": "EBAY_US",
+   "title": "Die Cast 1/43 \"Ferrari 456 M\"",
+   "url": "https://www.ebay.com/itm/237115935795?_skw=1%3A43+Ferrari+456+Venice&hash=item3735360c33:g:zNYAAOSwWH9m68d1",
+   "item": "v1|237115935795|0",
+   "seller": "rabbitcollection2",
+   "price": "17.61",
+   "currency": "USD",
+   "price_usd": 17.61,
+   "shipping": "20.13 USD",
+   "condition": "New",
+   "location": "IT",
+   "query": "L",
+   "also": [],
+   "ranks": {
+    "L": 8
+   },
+   "checks": {
+    "total": 9,
+    "found": 3,
+    "pct": 33,
+    "pct_ok": false,
+    "brand": false,
+    "code": false,
+    "color": false,
+    "scale": true,
+    "logic_ok": false,
+    "other_code": [],
+    "year_clash": false,
+    "product_ok": false,
+    "via_details": false
+   },
+   "status": "ACTIVE"
+  },
+  {
+   "market": "EBAY_US",
+   "title": "1992 Ferrari 456 M 1/43 Edicola Blu",
+   "url": "https://www.ebay.com/itm/358822420674?_skw=1%3A43+Ferrari+456+Venice&hash=item538b7ba0c2:g:apQAAeSwzrlp6mIC",
+   "item": "v1|358822420674|0",
+   "seller": "rikideals",
+   "price": "33.53",
+   "currency": "USD",
+   "price_usd": 33.53,
+   "shipping": "25.10 USD",
+   "condition": "Used",
+   "location": "IT",
+   "query": "L",
+   "also": [],
+   "ranks": {
+    "L": 10
+   },
+   "checks": {
+    "total": 9,
+    "found": 3,
+    "pct": 33,
+    "pct_ok": false,
+    "brand": false,
+    "code": false,
+    "color": false,
+    "scale": true,
+    "logic_ok": false,
+    "other_code": [],
+    "year_clash": true,
+    "product_ok": false,
+    "via_details": false
+   },
+   "status": "ACTIVE"
+  },
+  {
+   "market": "EBAY_US",
+   "title": "Out-of-print 1/43 scale Detail Cars Ferrari 456 GT Metallic Blue, manufactured",
+   "url": "https://www.ebay.com/itm/366745740900?_skw=1%3A43+Ferrari+456+Venice&hash=item5563bfe664:g:zxIAAeSwB8dq1ndI",
+   "item": "v1|366745740900|0",
+   "seller": "jp_hobby_dshop",
+   "price": "79.79",
+   "currency": "USD",
+   "price_usd": 79.79,
+   "shipping": "17.00 USD",
+   "condition": "Used",
+   "location": "JP",
+   "query": "L",
+   "also": [],
+   "ranks": {
+    "L": 12
+   },
+   "checks": {
+    "total": 9,
+    "found": 3,
+    "pct": 33,
+    "pct_ok": false,
+    "brand": false,
+    "code": false,
+    "color": false,
+    "scale": true,
+    "logic_ok": false,
+    "other_code": [],
+    "year_clash": false,
+    "product_ok": false,
+    "via_details": false
+   },
+   "status": "ACTIVE"
+  },
+  {
+   "market": "EBAY_US",
+   "title": "Out-of-print 1/43 scale Detail Cars Ferrari 456 GT Metallic Blue, manufactured",
+   "url": "https://www.ebay.com/itm/940033273632?_skw=1%3A43+Ferrari+456+Venice&hash=itemdade596f20:g:D-8AAeSwHuRq2hWV",
+   "item": "v1|940033273632|0",
+   "seller": "kumsjapan",
+   "price": "126.51",
+   "currency": "USD",
+   "price_usd": 126.51,
+   "shipping": "0.00 USD",
+   "condition": "Used",
+   "location": "JP",
+   "query": "L",
+   "also": [],
+   "ranks": {
+    "L": 13
+   },
+   "checks": {
+    "total": 9,
+    "found": 3,
+    "pct": 33,
+    "pct_ok": false,
+    "brand": false,
+    "code": false,
+    "color": false,
+    "scale": true,
+    "logic_ok": false,
+    "other_code": [],
+    "year_clash": false,
+    "product_ok": false,
+    "via_details": false
+   },
+   "status": "ACTIVE"
+  },
+  {
+   "market": "EBAY_US",
+   "title": "1992 Ferrari 456 GT Edicola 1/43 Blu",
+   "url": "https://www.ebay.com/itm/406283218743?_skw=1%3A43+Ferrari+456+Venice&hash=item5e985def37:g:N5QAAeSwl31o22cX&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7kDZywC4DMIuhke%2FbEfEAxz6jYH8RWmIg5ejigYPXYvcTfVhEiouHaXzcW0eMb3okdyPDVtEY3HdUyGpYNoeKBA7JDFnOuWaPBvpjNgN3VyfSew25rjX774fvLS%2Fxmd2SoFRbt8E3tQnWHAmtt8LN%2BKWPjhvp4w5yMIq%2BqkCi0NUNTdthpUTGFJa2mR0lKaKoaSHSpL7w3sWIC9R8bEZ8dSMfxEkrmGbbI5o6DniUjZZAfWx0j1BVIxjrh7QKjsvA4bhDYFUFg0OOKTHjZxn6kAe%2BdkPMJUSF9wKqIJDw%2Bq5A%3D%3D",
+   "item": "v1|406283218743|0",
+   "seller": "rikitoys",
+   "price": "55.89",
+   "currency": "USD",
+   "price_usd": 55.89,
+   "shipping": "34.85 USD",
+   "condition": "Used",
+   "location": "IT",
+   "query": "L",
+   "also": [],
+   "ranks": {
+    "L": 14
+   },
+   "checks": {
+    "total": 9,
+    "found": 3,
+    "pct": 33,
+    "pct_ok": false,
+    "brand": false,
+    "code": false,
+    "color": false,
+    "scale": true,
+    "logic_ok": false,
+    "other_code": [],
+    "year_clash": true,
+    "product_ok": false,
+    "via_details": false
+   },
+   "status": "ACTIVE"
+  },
+  {
+   "market": "EBAY_US",
+   "title": "Ferrari Collection 1/43  Ferrari 456 M **USA SELLER** 24/96",
+   "url": "https://www.ebay.com/itm/184430289344?_skw=1%3A43+Ferrari+456+Venice&hash=item2af0e6e1c0:g:bC0AAOSwtfNfUFVY",
+   "item": "v1|184430289344|0",
+   "seller": "gamerhunter",
+   "price": "49.99",
+   "currency": "USD",
+   "price_usd": 49.99,
+   "shipping": "8.00 USD",
+   "condition": "New",
+   "location": "US",
+   "query": "L",
+   "also": [],
+   "ranks": {
+    "L": 15
+   },
+   "checks": {
+    "total": 9,
+    "found": 3,
+    "pct": 33,
+    "pct_ok": false,
+    "brand": false,
+    "code": false,
+    "color": false,
+    "scale": true,
+    "logic_ok": false,
+    "other_code": [],
+    "year_clash": false,
+    "product_ok": false,
+    "via_details": false
+   },
+   "status": "ACTIVE"
+  },
+  {
+   "market": "EBAY_GB",
+   "title": "Detail Cars 1/43 Scale ART190 - 1992 Ferrari 456 GT - Blue",
+   "url": "https://www.ebay.co.uk/itm/133532492429?_skw=1%3A43+Ferrari+456+Venice&hash=item1f1728228d:g:k~AAAeSwSRdq4dzR&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7lrB1e7j7FO0T1twoQpoEvezT93cN08tzBs0XE1D00Jy2KHkrH42HYd65bIXDOOeJt9ySXvejvHpwz6SbfvfiqUUTyfnnX3kGEVO3CZC9myWP5u8hCeakSp1iAvL4IiFk3SGlYFx5h7ct9IiduSFkwFhHP%2BQMJ07VvlwTkNbZ8mg6gei3zLF%2B4Wjq%2BK8YmvNvIYlGJNdBinLiD1a0Lhvcw11MZZM0gwL0sx9cPqJaK5LEyzSsfkf2jURe35SZczS%2FAVWX3INbRPrMsCuowii%2B9U%2BEOCwt0enV0AX4zqN7KntQ%3D%3D",
+   "item": "v1|133532492429|0",
+   "seller": "rmtoysltd",
+   "price": "24.99",
+   "currency": "GBP",
+   "price_usd": 33.48,
+   "shipping": "0.00 GBP",
+   "condition": "Used",
+   "location": "GB",
+   "query": "L",
+   "also": [],
+   "ranks": {
+    "L": 44
+   },
+   "checks": {
+    "total": 9,
+    "found": 3,
+    "pct": 33,
+    "pct_ok": false,
+    "brand": false,
+    "code": false,
+    "color": false,
+    "scale": true,
+    "logic_ok": false,
+    "other_code": [],
+    "year_clash": true,
+    "product_ok": false,
+    "via_details": false
+   },
+   "status": "ACTIVE"
+  },
+  {
+   "market": "EBAY_GB",
+   "title": "1/43 BOX MODEL 8425 FERRARI 250 TDF STRADALE IN SILVER BLUE",
+   "url": "https://www.ebay.co.uk/itm/327338163471?_skw=1%3A43+Ferrari+456+Venice&hash=item4c36dffd0f:g:600AAeSw1cJqdeZ~",
+   "item": "v1|327338163471|0",
+   "seller": "f1marketplace",
+   "price": "18.00",
+   "currency": "GBP",
+   "price_usd": 24.12,
+   "shipping": "5.00 GBP",
+   "condition": "Used",
+   "location": "GB",
+   "query": "L",
+   "also": [],
+   "ranks": {
+    "L": 50
+   },
+   "checks": {
+    "total": 9,
+    "found": 3,
+    "pct": 33,
+    "pct_ok": false,
+    "brand": false,
+    "code": false,
+    "color": true,
+    "scale": true,
+    "logic_ok": false,
+    "other_code": [],
+    "year_clash": false,
+    "product_ok": false,
+    "via_details": false
+   },
+   "status": "ACTIVE"
+  },
+  {
+   "market": "EBAY_US",
+   "title": "Matrix Nac 300126 1/43 Scale",
+   "url": "https://www.ebay.com/itm/357736132856?_skw=MX40604-142+1%3A43+Matrix&hash=item534abc30f8:g:gQcAAeSw~5Bo6sVp",
+   "item": "v1|357736132856|0",
+   "seller": "mtr-4444",
+   "price": "500.00",
+   "currency": "USD",
+   "price_usd": 500.0,
+   "shipping": "125.00 USD",
+   "condition": null,
+   "location": "US",
+   "query": "C",
+   "also": [],
+   "ranks": {
+    "C": 1
+   },
+   "checks": {
+    "total": 9,
+    "found": 2,
+    "pct": 22,
+    "pct_ok": false,
+    "brand": true,
+    "code": false,
+    "color": false,
+    "scale": true,
+    "logic_ok": false,
+    "other_code": [],
+    "year_clash": false,
+    "product_ok": false,
+    "via_details": false
+   },
+   "status": "ACTIVE"
+  },
+  {
+   "market": "EBAY_US",
+   "title": "Matrix 1/43 Scale MX50905-021 - 1965 Iso Daytona 6000 Prototype #2 - Red",
+   "url": "https://www.ebay.com/itm/405252146063?_skw=MX40604-142+1%3A43+Matrix&hash=item5e5ae9038f:g:tSYAAeSwhyJqTi6t&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7laPIaaMeshxb4KiqwEdhiJwH0MDaHdVD8KyJAKdGRkvRvDa6cTB%2FP0uNEF4oDB9zXC6954R3lWAbCof2rWcdLh%2BGIkpVCDNTxlZnFN0vDeS8cqUXOO3d2iTwJmCWlf9eNq5AWWXEI1n2Qoj3etPIahNWyJb00nsLBj%2FIQaAA4MgTV707%2Fx42QBWXvO20uuQVLXENspdtLeCpot%2BpZ6nJoHl54lzOVqbaRqKLRtIA2GQITfy%2Bj1UfIDJz8nqEheUi%2FlZutRH%2BKZ5AkvolIHHCi6TfR1h8o8mLnKukt%2FbVRf%2FXdRMINCAylr4gCMbUBEQVQ%3D",
+   "item": "v1|405252146063|0",
+   "seller": "rmtoysltd",
+   "price": "197.99",
+   "currency": "USD",
+   "price_usd": 197.99,
+   "shipping": "0.00 USD",
+   "condition": "Used",
+   "location": "GB",
+   "query": "C",
+   "also": [],
+   "ranks": {
+    "C": 2
+   },
+   "checks": {
+    "total": 9,
+    "found": 2,
+    "pct": 22,
+    "pct_ok": false,
+    "brand": true,
+    "code": false,
+    "color": false,
+    "scale": true,
+    "logic_ok": false,
+    "other_code": [],
+    "year_clash": true,
+    "product_ok": false,
+    "via_details": false
+   },
+   "status": "ACTIVE"
+  },
+  {
+   "market": "EBAY_US",
+   "title": "1:43 MATRIX Pegaso Z-102 2-Series Saoutchik Cabriolet Open 1954 MX41608-021 Mode",
+   "url": "https://www.ebay.com/itm/198626695693?_skw=MX40604-142+1%3A43+Matrix&hash=item2e3f12da0d:g:f0MAAeSwg25qn6gM&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7m%2FAkSzBH8efJ2lAN6S4LOiWTU7OtyPI0N7K24jQKEJADQIzDMcvHbt4FZ6OulAAOtyI7FQE9qhnRExynkN9t3LzIEqGWe0pwMv8HE7GkYfxOHhUSdkCnq03fz1F5wN1miDyzmk%2BKWZDUQ6fjw1biEBixR%2Fb8QYAOHwqcnpc8shDzS22mUAfr5t%2Fi4MSGH8P515AdubDEnZdADe42SoSEEosK7j2q4sQg1y9fD9bGP5YOitjAnP1eUdlbdtPxCAUO4GIMD50wYAHa%2F7RFAopHRQNibUs%2B6fnkEjFxNYPgKE6A%3D%3D",
+   "item": "v1|198626695693|0",
+   "seller": "bimax-models",
+   "price": "115.92",
+   "currency": "USD",
+   "price_usd": 115.92,
+   "shipping": "36.05 USD",
+   "condition": "New",
+   "location": "IT",
+   "query": "C",
+   "also": [],
+   "ranks": {
+    "C": 3
+   },
+   "checks": {
+    "total": 9,
+    "found": 2,
+    "pct": 22,
+    "pct_ok": false,
+    "brand": true,
+    "code": false,
+    "color": false,
+    "scale": true,
+    "logic_ok": false,
+    "other_code": [],
+    "year_clash": true,
+    "product_ok": false,
+    "via_details": false
+   },
+   "status": "ACTIVE"
+  },
+  {
+   "market": "EBAY_DE",
+   "title": "Matrix 1/43 Scale MX50905-021 - 1965 Iso Daytona 6000 Prototype #2 - Red",
+   "url": "https://www.ebay.de/itm/137117639945?_skw=MX40604-142+1%3A43+Matrix&hash=item1fecd92509:g:caAAAeSwIoZqW-mR&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7nyTaL0zlyTyeLhVsoeqxoQgxkEc0Y0oO56M%2FJyUG2MSgI3PzkTDftp5IdixCU6iQTNvVEYzfArcjhL223GeeJ1C1vJmRSnRFyytmgc3hMapqMiwha82vAFBoJtt9iTXdTj21G%2FjNh2uOERuA4YZgCO96EqSbllEp77Ic5fQBqRzmhtl4TEveRnMTHrFDxjK%2BzW6DH7q6INQa7WAp%2BuPtPEydIh5n0vjw9o9ORhCHUV70IxeYzL3PHSBLOYxPlcOvR%2BPtu67yvJtBLJt4kKLmVKpG%2BfHqXdRuKsiTPPqDzJDLf%2FAb8dRR1lkwltuquIjuw%3D",
+   "item": "v1|137117639945|0",
+   "seller": "rmtoysltd",
+   "price": "174.99",
+   "currency": "EUR",
+   "price_usd": 195.5,
+   "shipping": "0.00 EUR",
+   "condition": "Gebraucht",
+   "location": "GB",
+   "query": "C",
+   "also": [],
+   "ranks": {
+    "C": 4
+   },
+   "checks": {
+    "total": 9,
+    "found": 2,
+    "pct": 22,
+    "pct_ok": false,
+    "brand": true,
+    "code": false,
+    "color": false,
+    "scale": true,
+    "logic_ok": false,
+    "other_code": [],
+    "year_clash": true,
+    "product_ok": false,
+    "via_details": false
+   },
+   "status": "ACTIVE"
+  },
+  {
+   "market": "EBAY_DE",
+   "title": "1:43 MATRIX Pegaso Z-102 2-Series Saoutchik Cabriolet Open 1954 MX41608-022 Mode",
+   "url": "https://www.ebay.de/itm/318909542081?_skw=MX40604-142+1%3A43+Matrix&hash=item4a407d6ec1:g:a40AAeSwlYNqtDj1&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7npVbD4AG3KTXjXalSJn1lE3amLekFXlkNUjkGqGbIal1GvIZUXs1p%2B6y5a6cQx%2FzMqET5zoNTyIGQ7eE1iSYXdxk6MtHP1UlxBWkRVkASQMbhlxwF19r6FSE7AqZ68g%2BuiKPAKtcnGmGtxioN%2FxP1Ar%2FBYsMrsbFBeydOHbWBlrg%2BGgIYNopaNC%2BaQCP3yKF2KHoyRRND109MeaaCdENF8uAnljOuPV%2BrzEk6a9Hpv26olHWyvIG2PEeEuykZKuQHIxIS83qO8R7YjPUS1JRo7oXM1wslNemg5dGXvM2A0sg5M%2FBElHMMq8b0Vbg0S7gI%3D",
+   "item": "v1|318909542081|0",
+   "seller": "mmc-italia",
+   "price": "104.95",
+   "currency": "EUR",
+   "price_usd": 117.25,
+   "shipping": "8.95 EUR",
+   "condition": "Neu",
+   "location": "IT",
+   "query": "C",
+   "also": [],
+   "ranks": {
+    "C": 5
+   },
+   "checks": {
+    "total": 9,
+    "found": 2,
+    "pct": 22,
+    "pct_ok": false,
+    "brand": true,
+    "code": false,
+    "color": false,
+    "scale": true,
+    "logic_ok": false,
+    "other_code": [],
+    "year_clash": true,
+    "product_ok": false,
+    "via_details": false
+   },
+   "status": "ACTIVE"
+  },
+  {
+   "market": "EBAY_US",
+   "title": "Ferrari 456/550/575 (ferrari) (Libreria Scuderia 9)",
+   "url": "https://www.ebay.com/itm/355133113358?_skw=Ferrari+456+Venice&hash=item52af95440e:g:9AUAAeSwjs1pgfIe",
+   "item": "v1|355133113358|0",
+   "seller": "nodotake_japan",
+   "price": "87.89",
+   "currency": "USD",
+   "price_usd": 87.89,
+   "shipping": "23.00 USD",
+   "condition": "Acceptable",
+   "location": "JP",
+   "query": "J",
+   "also": [],
+   "ranks": {
+    "J": 12
+   },
+   "checks": {
+    "total": 9,
+    "found": 2,
+    "pct": 22,
+    "pct_ok": false,
+    "brand": false,
+    "code": false,
+    "color": false,
+    "scale": false,
+    "logic_ok": false,
+    "other_code": [],
+    "year_clash": false,
+    "product_ok": false,
+    "via_details": false
+   },
+   "status": "ACTIVE"
+  },
+  {
+   "market": "EBAY_US",
+   "title": "1998 FERRARI 456 GT + 456M GTA ROAD BOOK (RED) - EXTREMELY RARE",
+   "url": "https://www.ebay.com/itm/397143384133?_skw=Ferrari+456+Venice&hash=item5c77972045:g:~BsAAeSwz~Vo6Tt9",
+   "item": "v1|397143384133|0",
+   "seller": "concourscollective",
+   "price": "250.00",
+   "currency": "USD",
+   "price_usd": 250.0,
+   "shipping": null,
+   "condition": "Used",
+   "location": "US",
+   "query": "J",
+   "also": [],
+   "ranks": {
+    "J": 13
+   },
+   "checks": {
+    "total": 9,
+    "found": 2,
+    "pct": 22,
+    "pct_ok": false,
+    "brand": false,
+    "code": false,
+    "color": false,
+    "scale": false,
+    "logic_ok": false,
+    "other_code": [],
+    "year_clash": true,
+    "product_ok": false,
+    "via_details": false
+   },
+   "status": "ACTIVE"
+  },
+  {
+   "market": "EBAY_US",
+   "title": "AUTOMOBILES CLASSIQUES n°102 1999 Special Ferrari 456 Venezia 250 GT  [SC7B]",
+   "url": "https://www.ebay.com/itm/384206957551?_skw=Ferrari+456+Venice&hash=item597484ebef:g:lGcAAOSwy6Rgu6~l&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7mFygqN7Lqqy3oLt9St3y%2FPSXhnL38YGqSjLNiFYhsPz67mqyUtyeiOUMrqEiH4DW%2BkQkZPfcUa7p7W%2FHhrNn69PcLY8Skpc8pUw1KD4LJCRLEE%2FhWyLeE%2B8X%2FWYPhx5RwLYAtupov%2BTqPY1l4566NcPYTXGpLEeGj1bZAMkzb0YjYAmj%2Bchoh%2FdHlH3tnUouo0RfBaHYKhFqDeN0OZ8Ehky3e6fmGtBbomhurnB3aqkPxvRPhuVBKHQmYMbxJBrZ%2BbMnJsDyt3FW2x5g9ncmU7qiovN2Y4gxbTIaCXl1Bd7g%3D%3D",
+   "item": "v1|384206957551|0",
+   "seller": "cicos755",
+   "price": "10.77",
+   "currency": "USD",
+   "price_usd": 10.77,
+   "shipping": "44.64 USD",
+   "condition": "Buone condizioni",
+   "location": "IT",
+   "query": "J",
+   "also": [],
+   "ranks": {
+    "J": 14
+   },
+   "checks": {
+    "total": 9,
+    "found": 2,
+    "pct": 22,
+    "pct_ok": false,
+    "brand": false,
+    "code": false,
+    "color": false,
+    "scale": false,
+    "logic_ok": false,
+    "other_code": [],
+    "year_clash": true,
+    "product_ok": false,
+    "via_details": false
+   },
+   "status": "ACTIVE"
+  },
+  {
+   "market": "EBAY_US",
+   "title": "Ferrari 456M 1/43 Red IXO Maranello Collectible Model [Age 13+]",
+   "url": "https://www.ebay.com/itm/860018345921?_skw=1%3A43+Ferrari+456+Venice&hash=itemc83d1687c1:g:LOwAAeSwRbVqxe~~",
+   "item": "v1|860018345921|0",
+   "seller": "fulinsa-38",
+   "price": "155.30",
+   "currency": "USD",
+   "price_usd": 155.3,
+   "shipping": "0.00 USD",
+   "condition": "Used",
+   "location": "JP",
+   "query": "L",
+   "also": [],
+   "ranks": {
+    "L": 7
+   },
+   "checks": {
+    "total": 9,
+    "found": 2,
+    "pct": 22,
+    "pct_ok": false,
+    "brand": false,
+    "code": false,
+    "color": false,
+    "scale": true,
+    "logic_ok": false,
+    "other_code": [],
+    "year_clash": false,
+    "product_ok": false,
+    "via_details": false
+   },
+   "status": "ACTIVE"
+  },
+  {
+   "market": "EBAY_GB",
+   "title": "LOOKSMART 1/43 FERRARI 849 TESTAROSSA 2025 ASSETTO FIORANO GRIGIO GTS LS562H",
+   "url": "https://www.ebay.co.uk/itm/336857141468?_skw=1%3A43+Ferrari+456+Venice&hash=item4e6e4010dc:g:u3EAAeSw6SNq2enO",
+   "item": "v1|336857141468|0",
+   "seller": "hyperhyper-it",
+   "price": "143.86",
+   "currency": "GBP",
+   "price_usd": 192.76,
+   "shipping": "14.71 GBP",
+   "condition": "New",
+   "location": "IT",
+   "query": "L",
+   "also": [],
+   "ranks": {
+    "L": 17
+   },
+   "checks": {
+    "total": 9,
+    "found": 2,
+    "pct": 22,
+    "pct_ok": false,
+    "brand": false,
+    "code": false,
+    "color": false,
+    "scale": true,
+    "logic_ok": false,
+    "other_code": [],
+    "year_clash": false,
+    "product_ok": false,
+    "via_details": false
+   },
+   "status": "ACTIVE"
+  },
+  {
+   "market": "EBAY_GB",
+   "title": "Ferrari California 2008 - Red Ferrari Collection - cases 1:43",
+   "url": "https://www.ebay.co.uk/itm/198473264469?_skw=1%3A43+Ferrari+456+Venice&hash=item2e35edad55:g:0KEAAeSw5w9qR~3d",
+   "item": "v1|198473264469|0",
+   "seller": "stranger-tings",
+   "price": "17.99",
+   "currency": "GBP",
+   "price_usd": 24.1,
+   "shipping": "4.95 GBP",
+   "condition": "New",
+   "location": "GB",
+   "query": "L",
+   "also": [],
+   "ranks": {
+    "L": 18
+   },
+   "checks": {
+    "total": 9,
+    "found": 2,
+    "pct": 22,
+    "pct_ok": false,
+    "brand": false,
+    "code": false,
+    "color": false,
+    "scale": true,
+    "logic_ok": false,
+    "other_code": [],
+    "year_clash": false,
+    "product_ok": false,
+    "via_details": false
+   },
+   "status": "ACTIVE"
+  },
+  {
+   "market": "EBAY_GB",
+   "title": "1/43 Q4128\tFERRARI 500F2  WINNER GERMAN GP53  GIUSEPPE FARINA",
+   "url": "https://www.ebay.co.uk/itm/137691395043?_skw=1%3A43+Ferrari+456+Venice&hash=item200f0bf3e3:g:zcgAAeSwEQFqmG8L",
+   "item": "v1|137691395043|0",
+   "seller": "143modelcars2.0",
+   "price": "13.74",
+   "currency": "GBP",
+   "price_usd": 18.41,
+   "shipping": "2.26 GBP",
+   "condition": "Used",
+   "location": "GB",
+   "query": "L",
+   "also": [],
+   "ranks": {
+    "L": 19
+   },
+   "checks": {
+    "total": 9,
+    "found": 2,
+    "pct": 22,
+    "pct_ok": false,
+    "brand": false,
+    "code": false,
+    "color": false,
+    "scale": true,
+    "logic_ok": false,
+    "other_code": [],
+    "year_clash": false,
+    "product_ok": false,
+    "via_details": false
+   },
+   "status": "ACTIVE"
+  },
+  {
+   "market": "EBAY_GB",
+   "title": "1/43 7116\tFERRARI 412 P BRANDS HATCH 67 RED \t\t\tBANG",
+   "url": "https://www.ebay.co.uk/itm/137811965444?_skw=1%3A43+Ferrari+456+Venice&hash=item20163bb604:g:iX8AAeSwz45qwoWp",
+   "item": "v1|137811965444|0",
+   "seller": "143modelcars2.0",
+   "price": "13.74",
+   "currency": "GBP",
+   "price_usd": 18.41,
+   "shipping": "2.26 GBP",
+   "condition": "Used",
+   "location": "GB",
+   "query": "L",
+   "also": [],
+   "ranks": {
+    "L": 20
+   },
+   "checks": {
+    "total": 9,
+    "found": 2,
+    "pct": 22,
+    "pct_ok": false,
+    "brand": false,
+    "code": false,
+    "color": false,
+    "scale": true,
+    "logic_ok": false,
+    "other_code": [],
+    "year_clash": false,
+    "product_ok": false,
+    "via_details": false
+   },
+   "status": "ACTIVE"
+  },
+  {
+   "market": "EBAY_GB",
+   "title": "BEST Model 9099 Ferrari 330 GTC 1966 Bianco/White 1/43 ",
+   "url": "https://www.ebay.co.uk/itm/327430407384?_skw=1%3A43+Ferrari+456+Venice&hash=item4c3c5f84d8:g:d8kAAeSw6jJq5It3",
+   "item": "v1|327430407384|0",
+   "seller": "maidinblack",
+   "price": "21.49",
+   "currency": "GBP",
+   "price_usd": 28.79,
+   "shipping": "2.26 GBP",
+   "condition": "Used",
+   "location": "GB",
+   "query": "L",
+   "also": [],
+   "ranks": {
+    "L": 22
+   },
+   "checks": {
+    "total": 9,
+    "found": 2,
+    "pct": 22,
+    "pct_ok": false,
+    "brand": false,
+    "code": false,
+    "color": false,
+    "scale": true,
+    "logic_ok": false,
+    "other_code": [],
+    "year_clash": true,
+    "product_ok": false,
+    "via_details": false
+   },
+   "status": "ACTIVE"
+  },
+  {
+   "market": "EBAY_GB",
+   "title": "IXO FER066 Le Mans Ferrari 550 Maranello #51 2005 Mint Condition Boxed 1:43",
+   "url": "https://www.ebay.co.uk/itm/178490007994?_skw=1%3A43+Ferrari+456+Venice&hash=item298ed561ba:g:ZpkAAeSwBeNqAKf0",
+   "item": "v1|178490007994|0",
+   "seller": "willcull1963",
+   "price": "30.00",
+   "currency": "GBP",
+   "price_usd": 40.2,
+   "shipping": "3.65 GBP",
+   "condition": "Used",
+   "location": "GB",
+   "query": "L",
+   "also": [],
+   "ranks": {
+    "L": 23
+   },
+   "checks": {
+    "total": 9,
+    "found": 2,
+    "pct": 22,
+    "pct_ok": false,
+    "brand": false,
+    "code": false,
+    "color": false,
+    "scale": true,
+    "logic_ok": false,
+    "other_code": [],
+    "year_clash": false,
+    "product_ok": false,
+    "via_details": false
+   },
+   "status": "ACTIVE"
+  },
+  {
+   "market": "EBAY_GB",
+   "title": "Ferrari 456M GT 1998 1:43 Ixo Hachette Diecast modelcar",
+   "url": "https://www.ebay.co.uk/itm/154749410455?_skw=1%3A43+Ferrari+456+Venice&hash=item2407c89c97:g:ygUAAeSwmGpqMa2c",
+   "item": "v1|154749410455|0",
+   "seller": "juguetes_reciclados",
+   "price": "17.99",
+   "currency": "GBP",
+   "price_usd": 24.1,
+   "shipping": "9.00 GBP",
+   "condition": "New",
+   "location": "ES",
+   "query": "L",
+   "also": [],
+   "ranks": {
+    "L": 24
+   },
+   "checks": {
+    "total": 9,
+    "found": 2,
+    "pct": 22,
+    "pct_ok": false,
+    "brand": false,
+    "code": false,
+    "color": false,
+    "scale": true,
+    "logic_ok": false,
+    "other_code": [],
+    "year_clash": true,
+    "product_ok": false,
+    "via_details": false
+   },
+   "status": "ACTIVE"
+  },
+  {
+   "market": "EBAY_GB",
+   "title": "1:43 BRUMM FERRARI 330P4  157 #1",
+   "url": "https://www.ebay.co.uk/itm/257821870062?_skw=1%3A43+Ferrari+456+Venice&hash=item3c076187ee:g:fKYAAeSwrABqt9gu",
+   "item": "v1|257821870062|0",
+   "seller": "nickr1411",
+   "price": "9.73",
+   "currency": "GBP",
+   "price_usd": 13.04,
+   "shipping": "2.26 GBP",
+   "condition": "Used",
+   "location": "GB",
+   "query": "L",
+   "also": [],
+   "ranks": {
+    "L": 25
+   },
+   "checks": {
+    "total": 9,
+    "found": 2,
+    "pct": 22,
+    "pct_ok": false,
+    "brand": false,
+    "code": false,
+    "color": false,
+    "scale": true,
+    "logic_ok": false,
+    "other_code": [],
+    "year_clash": false,
+    "product_ok": false,
+    "via_details": false
+   },
+   "status": "ACTIVE"
+  },
+  {
+   "market": "EBAY_GB",
+   "title": "RARE FERRARI 456M 1:43 SCALE DARK BLUE COLOUR  NO BOX",
+   "url": "https://www.ebay.co.uk/itm/198622912971?_skw=1%3A43+Ferrari+456+Venice&hash=item2e3ed921cb:g:I-cAAeSwjU9qnYRi",
+   "item": "v1|198622912971|0",
+   "seller": "carys1101",
+   "price": "50.00",
+   "currency": "GBP",
+   "price_usd": 66.99,
+   "shipping": "0.00 GBP",
+   "condition": "Used",
+   "location": "GB",
+   "query": "L",
+   "also": [],
+   "ranks": {
+    "L": 26
+   },
+   "checks": {
+    "total": 9,
+    "found": 2,
+    "pct": 22,
+    "pct_ok": false,
+    "brand": false,
+    "code": false,
+    "color": false,
+    "scale": true,
+    "logic_ok": false,
+    "other_code": [],
+    "year_clash": false,
+    "product_ok": false,
+    "via_details": false
+   },
+   "status": "ACTIVE"
+  },
+  {
+   "market": "EBAY_GB",
+   "title": "1/43 IXO Ferrari 456M 1998 in red - MIB",
+   "url": "https://www.ebay.co.uk/itm/227505854333?_skw=1%3A43+Ferrari+456+Venice&hash=item34f867d77d:g:-noAAeSwzf9qmuAt",
+   "item": "v1|227505854333|0",
+   "seller": "badgern999",
+   "price": "23.53",
+   "currency": "GBP",
+   "price_usd": 31.53,
+   "shipping": "3.38 GBP",
+   "condition": "Used",
+   "location": "GB",
+   "query": "L",
+   "also": [],
+   "ranks": {
+    "L": 27
+   },
+   "checks": {
+    "total": 9,
+    "found": 2,
+    "pct": 22,
+    "pct_ok": false,
+    "brand": false,
+    "code": false,
+    "color": false,
+    "scale": true,
+    "logic_ok": false,
+    "other_code": [],
+    "year_clash": true,
+    "product_ok": false,
+    "via_details": false
+   },
+   "status": "ACTIVE"
+  },
+  {
+   "market": "EBAY_GB",
+   "title": "Altaya 1/43 Scale 30424H - Ferrari 512 S #55 1000km Nurburgring 1970 - Red",
+   "url": "https://www.ebay.co.uk/itm/137718167963?_skw=1%3A43+Ferrari+456+Venice&hash=item2010a4799b:g:w7cAAeSwHa9q4xJe&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7l5nCjZ2R7UMlKFeEwPmos0iuslfOnHguQUXaGzRZ1wkEaZw84XftlMLkrrlNrlzghB0XKUIv8LR01xTuqcZk04yUYc4C41Flpn9fbXIZkCsRYGCOST0NLj0E3Jij66bWDpENMf4gwSFk8Cx%2FOKOfc4rzuPlFxkBcbe8DUrTR7t6dxgJxgXbJk6rQa1OBvyBLXyoPzUBmJcD25E7YPxsqPLQcrW%2FNwCr%2BvR5lHGqc%2F1ngjjUWOywue4FzCagriZgrnWu9Nu8NK82u06lXBBh04VaTX108VXideuYqwyG%2FaurQ%3D%3D",
+   "item": "v1|137718167963|0",
+   "seller": "rmtoysltd",
+   "price": "26.99",
+   "currency": "GBP",
+   "price_usd": 36.16,
+   "shipping": "0.00 GBP",
+   "condition": "Used",
+   "location": "GB",
+   "query": "L",
+   "also": [],
+   "ranks": {
+    "L": 29
+   },
+   "checks": {
+    "total": 9,
+    "found": 2,
+    "pct": 22,
+    "pct_ok": false,
+    "brand": false,
+    "code": false,
+    "color": false,
+    "scale": true,
+    "logic_ok": false,
+    "other_code": [],
+    "year_clash": true,
+    "product_ok": false,
+    "via_details": false
+   },
+   "status": "ACTIVE"
+  },
+  {
+   "market": "EBAY_GB",
+   "title": "IXO 1/43 LA STORIA FERRARI F412T 1B  #27 JEAN ALESI BELGIUM GP SPA 1994 SF22/94",
+   "url": "https://www.ebay.co.uk/itm/160922427365?_skw=1%3A43+Ferrari+456+Venice&hash=item2577b95fe5:g:JekAAOSwVktgAFqN",
+   "item": "v1|160922427365|0",
+   "seller": "son-of-the-corner-shop",
+   "price": "23.99",
+   "currency": "GBP",
+   "price_usd": 32.14,
+   "shipping": "0.00 GBP",
+   "condition": "New",
+   "location": "GB",
+   "query": "L",
+   "also": [],
+   "ranks": {
+    "L": 31
+   },
+   "checks": {
+    "total": 9,
+    "found": 2,
+    "pct": 22,
+    "pct_ok": false,
+    "brand": false,
+    "code": false,
+    "color": false,
+    "scale": true,
+    "logic_ok": false,
+    "other_code": [],
+    "year_clash": true,
+    "product_ok": false,
+    "via_details": false
+   },
+   "status": "ACTIVE"
+  },
+  {
+   "market": "EBAY_GB",
+   "title": "Ferrari 330 TR 1962 - Red Ferrari Collection - cases 1:43",
+   "url": "https://www.ebay.co.uk/itm/198473265580?_skw=1%3A43+Ferrari+456+Venice&hash=item2e35edb1ac:g:QPYAAeSwXcZqR~5p",
+   "item": "v1|198473265580|0",
+   "seller": "stranger-tings",
+   "price": "17.99",
+   "currency": "GBP",
+   "price_usd": 24.1,
+   "shipping": "4.95 GBP",
+   "condition": "New",
+   "location": "GB",
+   "query": "L",
+   "also": [],
+   "ranks": {
+    "L": 32
+   },
+   "checks": {
+    "total": 9,
+    "found": 2,
+    "pct": 22,
+    "pct_ok": false,
+    "brand": false,
+    "code": false,
+    "color": false,
+    "scale": true,
+    "logic_ok": false,
+    "other_code": [],
+    "year_clash": true,
+    "product_ok": false,
+    "via_details": false
+   },
+   "status": "ACTIVE"
+  },
+  {
+   "market": "EBAY_GB",
+   "title": "FERRARI 330 P4 1967 MONZA 1000KM RACE ENTRY RED 1:43 BRUMM MODEL *BOXED*",
+   "url": "https://www.ebay.co.uk/itm/336869570824?_skw=1%3A43+Ferrari+456+Venice&hash=item4e6efdb908:g:7tsAAOSwspRe5Px6",
+   "item": "v1|336869570824|0",
+   "seller": "collectors-models",
+   "price": "19.99",
+   "currency": "GBP",
+   "price_usd": 26.78,
+   "shipping": "4.50 GBP",
+   "condition": "Used",
+   "location": "GB",
+   "query": "L",
+   "also": [],
+   "ranks": {
+    "L": 33
+   },
+   "checks": {
+    "total": 9,
+    "found": 2,
+    "pct": 22,
+    "pct_ok": false,
+    "brand": false,
+    "code": false,
+    "color": false,
+    "scale": true,
+    "logic_ok": false,
+    "other_code": [],
+    "year_clash": true,
+    "product_ok": false,
+    "via_details": false
+   },
+   "status": "ACTIVE"
+  },
+  {
+   "market": "EBAY_GB",
+   "title": "1:43 BRUMM FERRARI 330P4  160 #20 ",
+   "url": "https://www.ebay.co.uk/itm/257821868891?_skw=1%3A43+Ferrari+456+Venice&hash=item3c0761835b:g:J24AAeSw3EVqjCXR",
+   "item": "v1|257821868891|0",
+   "seller": "nickr1411",
+   "price": "11.86",
+   "currency": "GBP",
+   "price_usd": 15.89,
+   "shipping": "2.26 GBP",
+   "condition": "New",
+   "location": "GB",
+   "query": "L",
+   "also": [],
+   "ranks": {
+    "L": 34
+   },
+   "checks": {
+    "total": 9,
+    "found": 2,
+    "pct": 22,
+    "pct_ok": false,
+    "brand": false,
+    "code": false,
+    "color": false,
+    "scale": true,
+    "logic_ok": false,
+    "other_code": [],
+    "year_clash": false,
+    "product_ok": false,
+    "via_details": false
+   },
+   "status": "ACTIVE"
+  },
+  {
+   "market": "EBAY_GB",
+   "title": "IXO LMM096 Le Mans Ferrari 550 Maranello #61 2005 Mint Condition Boxed 1:43",
+   "url": "https://www.ebay.co.uk/itm/178481862459?_skw=1%3A43+Ferrari+456+Venice&hash=item298e59173b:g:14IAAeSwHbVqQ4ay",
+   "item": "v1|178481862459|0",
+   "seller": "willcull1963",
+   "price": "22.00",
+   "currency": "GBP",
+   "price_usd": 29.48,
+   "shipping": "3.65 GBP",
+   "condition": "Used",
+   "location": "GB",
+   "query": "L",
+   "also": [],
+   "ranks": {
+    "L": 35
+   },
+   "checks": {
+    "total": 9,
+    "found": 2,
+    "pct": 22,
+    "pct_ok": false,
+    "brand": false,
+    "code": false,
+    "color": false,
+    "scale": true,
+    "logic_ok": false,
+    "other_code": [],
+    "year_clash": false,
+    "product_ok": false,
+    "via_details": false
+   },
+   "status": "ACTIVE"
+  },
+  {
+   "market": "EBAY_GB",
+   "title": "FERRARI 456M 1998 RED 1:43",
+   "url": "https://www.ebay.co.uk/itm/237143864177?_skw=1%3A43+Ferrari+456+Venice&hash=item3736e03371:g:dZUAAOSwl-lnEnqI",
+   "item": "v1|237143864177|0",
+   "seller": "biggayhux",
+   "price": "16.14",
+   "currency": "GBP",
+   "price_usd": 21.63,
+   "shipping": "2.62 GBP",
+   "condition": "Used",
+   "location": "GB",
+   "query": "L",
+   "also": [],
+   "ranks": {
+    "L": 36
+   },
+   "checks": {
+    "total": 9,
+    "found": 2,
+    "pct": 22,
+    "pct_ok": false,
+    "brand": false,
+    "code": false,
+    "color": false,
+    "scale": true,
+    "logic_ok": false,
+    "other_code": [],
+    "year_clash": true,
+    "product_ok": false,
+    "via_details": false
+   },
+   "status": "ACTIVE"
+  },
+  {
+   "market": "EBAY_GB",
+   "title": "Altaya 1/43 Scale 30424E - Ferrari 512 BB #15 1000km Monza 1981 - Red",
+   "url": "https://www.ebay.co.uk/itm/920026976844?_skw=1%3A43+Ferrari+456+Venice&hash=itemd635e1924c:g:Ag4AAeSwLb5qyk0Z",
+   "item": "v1|920026976844|0",
+   "seller": "amili_24",
+   "price": "20.00",
+   "currency": "GBP",
+   "price_usd": 26.8,
+   "shipping": "2.26 GBP",
+   "condition": "Used",
+   "location": "GB",
+   "query": "L",
+   "also": [],
+   "ranks": {
+    "L": 37
+   },
+   "checks": {
+    "total": 9,
+    "found": 2,
+    "pct": 22,
+    "pct_ok": false,
+    "brand": false,
+    "code": false,
+    "color": false,
+    "scale": true,
+    "logic_ok": false,
+    "other_code": [],
+    "year_clash": true,
+    "product_ok": false,
+    "via_details": false
+   },
+   "status": "ACTIVE"
+  },
+  {
+   "market": "EBAY_GB",
+   "title": "FERRARI 348 TB 1989 in Red 1:43 scale  new in Case Factory Sealed",
+   "url": "https://www.ebay.co.uk/itm/405709929518?_skw=1%3A43+Ferrari+456+Venice&hash=item5e76323c2e:g:IU4AAOSwJmpn6a1y",
+   "item": "v1|405709929518|0",
+   "seller": "ambrosedog",
+   "price": "23.95",
+   "currency": "GBP",
+   "price_usd": 32.09,
+   "shipping": "0.00 GBP",
+   "condition": "New",
+   "location": "GB",
+   "query": "L",
+   "also": [],
+   "ranks": {
+    "L": 38
+   },
+   "checks": {
+    "total": 9,
+    "found": 2,
+    "pct": 22,
+    "pct_ok": false,
+    "brand": false,
+    "code": false,
+    "color": false,
+    "scale": true,
+    "logic_ok": false,
+    "other_code": [],
+    "year_clash": true,
+    "product_ok": false,
+    "via_details": false
+   },
+   "status": "ACTIVE"
+  },
+  {
+   "market": "EBAY_GB",
+   "title": "Best 1/43 Scale 9077 Ferrari 250 GTL 1964 Stradale Yellow",
+   "url": "https://www.ebay.co.uk/itm/128146012493?_skw=1%3A43+Ferrari+456+Venice&hash=item1dd618f94d:g:7d8AAOSwVDtmZEcV",
+   "item": "v1|128146012493|0",
+   "seller": "robbo116",
+   "price": "19.99",
+   "currency": "GBP",
+   "price_usd": 26.78,
+   "shipping": "3.75 GBP",
+   "condition": "Used",
+   "location": "GB",
+   "query": "L",
+   "also": [],
+   "ranks": {
+    "L": 39
+   },
+   "checks": {
+    "total": 9,
+    "found": 2,
+    "pct": 22,
+    "pct_ok": false,
+    "brand": false,
+    "code": false,
+    "color": false,
+    "scale": true,
+    "logic_ok": false,
+    "other_code": [],
+    "year_clash": true,
+    "product_ok": false,
+    "via_details": false
+   },
+   "status": "ACTIVE"
+  },
+  {
+   "market": "EBAY_GB",
+   "title": "Ferrari 550 Maranello #50 Le Mans 2006 Ixo 1:43 FER070",
+   "url": "https://www.ebay.co.uk/itm/166678333009?_skw=1%3A43+Ferrari+456+Venice&hash=item26cecd8651:g:iHwAAOSw8xVmBUKs",
+   "item": "v1|166678333009|0",
+   "seller": "boyracerbert",
+   "price": "31.89",
+   "currency": "GBP",
+   "price_usd": 42.73,
+   "shipping": "0.00 GBP",
+   "condition": "Used",
+   "location": "GB",
+   "query": "L",
+   "also": [],
+   "ranks": {
+    "L": 40
+   },
+   "checks": {
+    "total": 9,
+    "found": 2,
+    "pct": 22,
+    "pct_ok": false,
+    "brand": false,
+    "code": false,
+    "color": false,
+    "scale": true,
+    "logic_ok": false,
+    "other_code": [],
+    "year_clash": false,
+    "product_ok": false,
+    "via_details": false
+   },
+   "status": "ACTIVE"
+  },
+  {
+   "market": "EBAY_GB",
+   "title": "Ferrari Portofino Cased 1:43 Scale Supercar",
+   "url": "https://www.ebay.co.uk/itm/196334986453?_skw=1%3A43+Ferrari+456+Venice&hash=item2db67a24d5:g:umUAAOSw2tZlxMKy",
+   "item": "v1|196334986453|0",
+   "seller": "rockingooseuk",
+   "price": "13.99",
+   "currency": "GBP",
+   "price_usd": 18.75,
+   "shipping": "4.50 GBP",
+   "condition": "New",
+   "location": "GB",
+   "query": "L",
+   "also": [],
+   "ranks": {
+    "L": 42
+   },
+   "checks": {
+    "total": 9,
+    "found": 2,
+    "pct": 22,
+    "pct_ok": false,
+    "brand": false,
+    "code": false,
+    "color": false,
+    "scale": true,
+    "logic_ok": false,
+    "other_code": [],
+    "year_clash": false,
+    "product_ok": false,
+    "via_details": false
+   },
+   "status": "ACTIVE"
+  },
+  {
+   "market": "EBAY_GB",
+   "title": "Ferrari 250 LM #27 – Scuderia Filipinetti, Le Mans 1965 – Best 9025 1:43",
+   "url": "https://www.ebay.co.uk/itm/188950266060?_skw=1%3A43+Ferrari+456+Venice&hash=item2bfe5040cc:g:U1oAAeSwpalqrijU&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7nikoO9M0rpKGTYvbDUF12kioutrPbHTtcjCLwdeoi6wgRDHpEbTY55QuuX07Q68TmNZJq%2BV6zdyNHwUdxqP4ncsbGyZzINX3ujHAU0MHg42EOXN3IO1WJwwHYRubIOycWzyKMVFxhNCOX8t9YHh%2Flly9fMwGN9%2BzlvZj6ZVXBjZD8ahGWM5wwg9lAYaMM9iGMCAYI1S9fIGzrfYzfiAOtfbIoVbd8sCLfGQ7EkSbDHSMv11%2FSJ3ENvvIijKVlyzb9RPo4B7jc8FCynLIxTWUS2yyD4jWX%2BAGEbWZSR81tFxQ%3D%3D",
+   "item": "v1|188950266060|0",
+   "seller": "racecraftco",
+   "price": "32.00",
+   "currency": "GBP",
+   "price_usd": 42.88,
+   "shipping": "4.95 GBP",
+   "condition": "Used",
+   "location": "GB",
+   "query": "L",
+   "also": [],
+   "ranks": {
+    "L": 43
+   },
+   "checks": {
+    "total": 9,
+    "found": 2,
+    "pct": 22,
+    "pct_ok": false,
+    "brand": false,
+    "code": false,
+    "color": false,
+    "scale": true,
+    "logic_ok": false,
+    "other_code": [],
+    "year_clash": true,
+    "product_ok": false,
+    "via_details": false
+   },
+   "status": "ACTIVE"
+  },
+  {
+   "market": "EBAY_GB",
+   "title": "FERRARI 550 MARANELLO #50 LE MANS 2006 FERRARI COLLECTION IXO FER070 1/43",
+   "url": "https://www.ebay.co.uk/itm/406031033434?_skw=1%3A43+Ferrari+456+Venice&hash=item5e8955e45a:g:GUYAAOSwS8ljDcrJ&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7mmwN4vcKga%2FfkxhvCZfIcP4rDw8hWsdFpDlHuH31JUk4S3seaE4d9dRkuMy%2F3VR%2BL6%2BCuagOZqDK3aW9yZUq6lsqtek8qDz00n8WkQvaYqtN9tc--plO%2BRWOQI8dHQWZnOJw3H%2Ffo2%2Fexll76JC77U3mL2O%2FCkKtYOZd7NS5%2BTOCzlZYNjl%2Bv4uS1ZRTQes8CKpzSFpGqKb%2B%2FLydYLsVIRjyOobaumPCeGgcv4SP3AbDni8HYADDttFrrEw%2BJkMxFG7kTUbNZO8t50UIl6lq9bdviO%2Bu1eawLyM92gTPkHdv3pN%2FMakBmgeDXcmXdlgbo%3D",
+   "item": "v1|406031033434|0",
+   "seller": "topcollection1111",
+   "price": "51.43",
+   "currency": "GBP",
+   "price_usd": 68.91,
+   "shipping": "0.00 GBP",
+   "condition": "New",
+   "location": "GR",
+   "query": "L",
+   "also": [],
+   "ranks": {
+    "L": 45
+   },
+   "checks": {
+    "total": 9,
+    "found": 2,
+    "pct": 22,
+    "pct_ok": false,
+    "brand": false,
+    "code": false,
+    "color": false,
+    "scale": true,
+    "logic_ok": false,
+    "other_code": [],
+    "year_clash": false,
+    "product_ok": false,
+    "via_details": false
+   },
+   "status": "ACTIVE"
+  },
+  {
+   "market": "EBAY_GB",
+   "title": "🔥LookSmart Ferrari FF Rosso Maranello Red 1:43 Resin Model w/ Case Stand LS387A",
+   "url": "https://www.ebay.co.uk/itm/377557271561?_skw=1%3A43+Ferrari+456+Venice&hash=item57e82ac409:g:lQwAAeSw9cJqyRCu",
+   "item": "v1|377557271561|0",
+   "seller": "pep1987",
+   "price": "225.00",
+   "currency": "GBP",
+   "price_usd": 301.48,
+   "shipping": "5.80 GBP",
+   "condition": "Used",
+   "location": "GB",
+   "query": "L",
+   "also": [],
+   "ranks": {
+    "L": 47
+   },
+   "checks": {
+    "total": 9,
+    "found": 2,
+    "pct": 22,
+    "pct_ok": false,
+    "brand": false,
+    "code": false,
+    "color": false,
+    "scale": true,
+    "logic_ok": false,
+    "other_code": [],
+    "year_clash": false,
+    "product_ok": false,
+    "via_details": false
+   },
+   "status": "ACTIVE"
+  },
+  {
+   "market": "EBAY_GB",
+   "title": "1:43 FERRARI COLLECTION OFFICIAL LICENSED MODEL 330 P4 MINT",
+   "url": "https://www.ebay.co.uk/itm/840028174351?_skw=1%3A43+Ferrari+456+Venice&hash=itemc39594b80f:g:J~gAAeSwCbZp~KjY",
+   "item": "v1|840028174351|0",
+   "seller": "motamamama",
+   "price": "10.00",
+   "currency": "GBP",
+   "price_usd": 13.4,
+   "shipping": "5.00 GBP",
+   "condition": "Used",
+   "location": "GB",
+   "query": "L",
+   "also": [],
+   "ranks": {
+    "L": 48
+   },
+   "checks": {
+    "total": 9,
+    "found": 2,
+    "pct": 22,
+    "pct_ok": false,
+    "brand": false,
+    "code": false,
+    "color": false,
+    "scale": true,
+    "logic_ok": false,
+    "other_code": [],
+    "year_clash": false,
+    "product_ok": false,
+    "via_details": false
+   },
+   "status": "ACTIVE"
+  },
+  {
+   "market": "EBAY_GB",
+   "title": "1/43 SCALE IXO HACHETTE FERRARI COLLECTION - FERRARI 512 M 9H KYALAMI 1970 CAR",
+   "url": "https://www.ebay.co.uk/itm/298382275050?_skw=1%3A43+Ferrari+456+Venice&hash=item4578f831ea:g:MgoAAeSw80RqIK~0",
+   "item": "v1|298382275050|0",
+   "seller": "ant-94",
+   "price": "34.99",
+   "currency": "GBP",
+   "price_usd": 46.88,
+   "shipping": "3.00 GBP",
+   "condition": "New",
+   "location": "GB",
+   "query": "L",
+   "also": [],
+   "ranks": {
+    "L": 49
+   },
+   "checks": {
+    "total": 9,
+    "found": 2,
+    "pct": 22,
+    "pct_ok": false,
+    "brand": false,
+    "code": false,
+    "color": false,
+    "scale": true,
+    "logic_ok": false,
+    "other_code": [],
+    "year_clash": true,
+    "product_ok": false,
+    "via_details": false
+   },
+   "status": "ACTIVE"
+  },
+  {
+   "market": "EBAY_GB",
+   "title": "PANINI 1:43 SCALE FERRARI 458 SPECIALE 2013",
+   "url": "https://www.ebay.co.uk/itm/117058848776?_skw=1%3A43+Ferrari+456+Venice&hash=item1b41404808:g:rc8AAeSwWTxpoHj4",
+   "item": "v1|117058848776|0",
+   "seller": "northwestdiecast",
+   "price": "15.95",
+   "currency": "GBP",
+   "price_usd": 21.37,
+   "shipping": "0.00 GBP",
+   "condition": "New",
+   "location": "GB",
+   "query": "L",
+   "also": [],
+   "ranks": {
+    "L": 51
+   },
+   "checks": {
+    "total": 9,
+    "found": 2,
+    "pct": 22,
+    "pct_ok": false,
+    "brand": false,
+    "code": false,
+    "color": false,
+    "scale": true,
+    "logic_ok": false,
+    "other_code": [],
+    "year_clash": false,
+    "product_ok": false,
+    "via_details": false
+   },
+   "status": "ACTIVE"
+  },
+  {
+   "market": "EBAY_GB",
+   "title": "1/43 441\tFERRARI 250 TDF \"T.D.FRANCE 58\" SEA BLUE\t\t\tBANG",
+   "url": "https://www.ebay.co.uk/itm/137812110892?_skw=1%3A43+Ferrari+456+Venice&hash=item20163dee2c:g:8Y8AAeSwD1JqwpCf",
+   "item": "v1|137812110892|0",
+   "seller": "143modelcars2.0",
+   "price": "13.74",
+   "currency": "GBP",
+   "price_usd": 18.41,
+   "shipping": "2.26 GBP",
+   "condition": "Used",
+   "location": "GB",
+   "query": "L",
+   "also": [],
+   "ranks": {
+    "L": 52
+   },
+   "checks": {
+    "total": 9,
+    "found": 2,
+    "pct": 22,
+    "pct_ok": false,
+    "brand": false,
+    "code": false,
+    "color": false,
+    "scale": true,
+    "logic_ok": false,
+    "other_code": [],
+    "year_clash": false,
+    "product_ok": false,
+    "via_details": false
+   },
+   "status": "ACTIVE"
+  },
+  {
+   "market": "EBAY_GB",
+   "title": "Altaya 1/43 Scale 28424B - Ferrari 512 S #3 1000 km Monza 1970",
+   "url": "https://www.ebay.co.uk/itm/168367389262?_skw=1%3A43+Ferrari+456+Venice&hash=item27337a7a4e:g:msYAAeSwOvtq4v95&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7k3v4DxalSRHhrwsD%2FyIZC7L1QeyunKOF9HQYNmihd4zYc3O7GfPpFHa8BHbqu64HH0D9IyiNiPkvqp%2FroTC63ZsvFWzUSNTQfcutEANigeAxUyIvy6tvlI2CecnC32GQgkbhSIsGVExV5GtJR4qTgOGvVRJqaIYMquDdd7wvXClq7QC07ON168zYbjkqte5%2B%2BgD3u7yF8eSMUowDNe9Iy8tHJN9xHa2syMY%2FhR29ng0T5J3eikbk2KoiYWy4fKuJsQKByxnS1xVUFdD9QozzsKGXhyfBZuzUsp98c%2BGd4nqg%3D%3D",
+   "item": "v1|168367389262|0",
+   "seller": "rmtoysltd",
+   "price": "26.99",
+   "currency": "GBP",
+   "price_usd": 36.16,
+   "shipping": "0.00 GBP",
+   "condition": "Used",
+   "location": "GB",
+   "query": "L",
+   "also": [],
+   "ranks": {
+    "L": 53
+   },
+   "checks": {
+    "total": 9,
+    "found": 2,
+    "pct": 22,
+    "pct_ok": false,
+    "brand": false,
+    "code": false,
+    "color": false,
+    "scale": true,
+    "logic_ok": false,
+    "other_code": [],
+    "year_clash": true,
+    "product_ok": false,
+    "via_details": false
+   },
+   "status": "ACTIVE"
+  },
+  {
+   "market": "EBAY_GB",
+   "title": "Altaya 1/43 Scale 5425Y - 1962 Ferrari 400 Superamerica - Met. Grey",
+   "url": "https://www.ebay.co.uk/itm/405921720304?_skw=1%3A43+Ferrari+456+Venice&hash=item5e82d1e7f0:g:krkAAeSweOdq3gNR&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7kpikihzDwKZKl9uKR7aMnt5wzSmFfRxh%2FwZ9kWBpKBj3f1cbQXbAt0zt9f%2BVHw3J%2FdQ64wFW6LjtKD7uyAU%2FVW0q9%2FoXXZ0ht5r7cLvDf%2BRjY9hlPKb%2BTVa43gPR9VPIb8FffkyZyMayryBpCoaH%2F2s7xYI%2Ba097WajEPu6e3JSq2W%2FZlbIwUMVvYuJWxO30Jlw0V21QMwbrl3%2FrbJWNEpexG7bQirQ0%2B2SkUkrETSZQnCAfg%2BhQPVNK9UkDjHYhccAGtm7ldXzCYqNwH0PrEQJfT9ZQ8PE5qQpH8jg6nGkQ%3D%3D",
+   "item": "v1|405921720304|0",
+   "seller": "rmtoysltd",
+   "price": "26.99",
+   "currency": "GBP",
+   "price_usd": 36.16,
+   "shipping": "0.00 GBP",
+   "condition": "New",
+   "location": "GB",
+   "query": "L",
+   "also": [],
+   "ranks": {
+    "L": 54
+   },
+   "checks": {
+    "total": 9,
+    "found": 2,
+    "pct": 22,
+    "pct_ok": false,
+    "brand": false,
+    "code": false,
+    "color": false,
+    "scale": true,
+    "logic_ok": false,
+    "other_code": [],
+    "year_clash": true,
+    "product_ok": false,
+    "via_details": false
+   },
+   "status": "ACTIVE"
+  },
+  {
+   "market": "EBAY_GB",
+   "title": "BEST MODEL 9112 'FERRARI 250 GTL ROSSO CHINA, RED'. 1:43 MIB/BOXED. RARE.",
+   "url": "https://www.ebay.co.uk/itm/404505972458?_skw=1%3A43+Ferrari+456+Venice&hash=item5e2e6f4eea:g:0gEAAOSwuZFlDGMj",
+   "item": "v1|404505972458|0",
+   "seller": "rlee27",
+   "price": "38.99",
+   "currency": "GBP",
+   "price_usd": 52.24,
+   "shipping": "4.99 GBP",
+   "condition": "Used",
+   "location": "GB",
+   "query": "L",
+   "also": [],
+   "ranks": {
+    "L": 55
+   },
+   "checks": {
+    "total": 9,
+    "found": 2,
+    "pct": 22,
+    "pct_ok": false,
+    "brand": false,
+    "code": false,
+    "color": false,
+    "scale": true,
+    "logic_ok": false,
+    "other_code": [],
+    "year_clash": false,
+    "product_ok": false,
+    "via_details": false
+   },
+   "status": "ACTIVE"
+  },
+  {
+   "market": "EBAY_GB",
+   "title": "Ferrari 488 GTB in Rosso Corsa 1:43 rd Scale IXO model ",
+   "url": "https://www.ebay.co.uk/itm/178487400215?_skw=1%3A43+Ferrari+456+Venice&hash=item298ead9717:g:IrQAAeSwHPVqo-ni",
+   "item": "v1|178487400215|0",
+   "seller": "sta-485681",
+   "price": "34.95",
+   "currency": "GBP",
+   "price_usd": 46.83,
+   "shipping": "4.19 GBP",
+   "condition": "New",
+   "location": "GB",
+   "query": "L",
+   "also": [],
+   "ranks": {
+    "L": 56
+   },
+   "checks": {
+    "total": 9,
+    "found": 2,
+    "pct": 22,
+    "pct_ok": false,
+    "brand": false,
+    "code": false,
+    "color": false,
+    "scale": true,
+    "logic_ok": false,
+    "other_code": [],
+    "year_clash": false,
+    "product_ok": false,
+    "via_details": false
+   },
+   "status": "ACTIVE"
+  },
+  {
+   "market": "EBAY_GB",
+   "title": "1/43 BEST 9077 FERRARI 250 GTLUSSO STRADALE 1964 IN YELLOW",
+   "url": "https://www.ebay.co.uk/itm/327319055618?_skw=1%3A43+Ferrari+456+Venice&hash=item4c35bc6d02:g:qSAAAeSwmaVqcF5w",
+   "item": "v1|327319055618|0",
+   "seller": "f1marketplace",
+   "price": "18.00",
+   "currency": "GBP",
+   "price_usd": 24.12,
+   "shipping": "5.00 GBP",
+   "condition": "Used",
+   "location": "GB",
+   "query": "L",
+   "also": [],
+   "ranks": {
+    "L": 57
+   },
+   "checks": {
+    "total": 9,
+    "found": 2,
+    "pct": 22,
+    "pct_ok": false,
+    "brand": false,
+    "code": false,
+    "color": false,
+    "scale": true,
+    "logic_ok": false,
+    "other_code": [],
+    "year_clash": true,
+    "product_ok": false,
+    "via_details": false
+   },
+   "status": "ACTIVE"
+  },
+  {
+   "market": "EBAY_GB",
+   "title": "LOOKSMART 1/43 FERRARI 12CILINDRI V12 830CV 2024 ARCTIC WHITE LS553B",
+   "url": "https://www.ebay.co.uk/itm/336857142650?_skw=1%3A43+Ferrari+456+Venice&hash=item4e6e40157a:g:urUAAeSw7Uhq2enE",
+   "item": "v1|336857142650|0",
+   "seller": "hyperhyper-it",
+   "price": "150.90",
+   "currency": "GBP",
+   "price_usd": 202.19,
+   "shipping": "14.71 GBP",
+   "condition": "New",
+   "location": "IT",
+   "query": "L",
+   "also": [],
+   "ranks": {
+    "L": 58
+   },
+   "checks": {
+    "total": 9,
+    "found": 2,
+    "pct": 22,
+    "pct_ok": false,
+    "brand": false,
+    "code": false,
+    "color": false,
+    "scale": true,
+    "logic_ok": false,
+    "other_code": [],
+    "year_clash": false,
+    "product_ok": false,
+    "via_details": false
+   },
+   "status": "ACTIVE"
+  },
+  {
+   "market": "EBAY_GB",
+   "title": "IXO Altaya Ferrari 250 Testa Rossa 1/43 Rosso Corsa Red",
+   "url": "https://www.ebay.co.uk/itm/206653495759?_skw=1%3A43+Ferrari+456+Venice&hash=item301d8219cf:g:bXQAAeSwbiFq3mTS",
+   "item": "v1|206653495759|0",
+   "seller": "fezzie600",
+   "price": "16.15",
+   "currency": "GBP",
+   "price_usd": 21.64,
+   "shipping": "2.26 GBP",
+   "condition": "New",
+   "location": "GB",
+   "query": "L",
+   "also": [],
+   "ranks": {
+    "L": 59
+   },
+   "checks": {
+    "total": 9,
+    "found": 2,
+    "pct": 22,
+    "pct_ok": false,
+    "brand": false,
+    "code": false,
+    "color": false,
+    "scale": true,
+    "logic_ok": false,
+    "other_code": [],
+    "year_clash": false,
+    "product_ok": false,
+    "via_details": false
+   },
+   "status": "ACTIVE"
+  },
+  {
+   "market": "EBAY_GB",
+   "title": "Ferrari 488 Challenge - 1:43 - MAG PE016",
+   "url": "https://www.ebay.co.uk/itm/398387277170?_skw=1%3A43+Ferrari+456+Venice&hash=item5cc1bb6d72:g:-2oAAeSwguFqpTW4",
+   "item": "v1|398387277170|0",
+   "seller": "lancashiremodels-4",
+   "price": "21.50",
+   "currency": "GBP",
+   "price_usd": 28.81,
+   "shipping": "0.00 GBP",
+   "condition": "New",
+   "location": "GB",
+   "query": "L",
+   "also": [],
+   "ranks": {
+    "L": 60
+   },
+   "checks": {
+    "total": 9,
+    "found": 2,
+    "pct": 22,
+    "pct_ok": false,
+    "brand": false,
+    "code": false,
+    "color": false,
+    "scale": true,
+    "logic_ok": false,
+    "other_code": [],
+    "year_clash": false,
+    "product_ok": false,
+    "via_details": false
+   },
+   "status": "ACTIVE"
+  },
+  {
+   "market": "EBAY_GB",
+   "title": "1:43 BRUMM 1967 FERRARI 330P4  P159 #3",
+   "url": "https://www.ebay.co.uk/itm/960096863965?_skw=1%3A43+Ferrari+456+Venice&hash=itemdf8a3b86dd:g:sakAAeSweT5q2Nic",
+   "item": "v1|960096863965|0",
+   "seller": "cimlet-collectables",
+   "price": "9.73",
+   "currency": "GBP",
+   "price_usd": 13.04,
+   "shipping": "2.62 GBP",
+   "condition": "Used",
+   "location": "GB",
+   "query": "L",
+   "also": [],
+   "ranks": {
+    "L": 61
+   },
+   "checks": {
+    "total": 9,
+    "found": 2,
+    "pct": 22,
+    "pct_ok": false,
+    "brand": false,
+    "code": false,
+    "color": false,
+    "scale": true,
+    "logic_ok": false,
+    "other_code": [],
+    "year_clash": true,
+    "product_ok": false,
+    "via_details": false
+   },
+   "status": "ACTIVE"
+  },
+  {
+   "market": "EBAY_GB",
+   "title": "1/43 7085\tFERRARI 250 SWB LE MANS 61 WHITE\t\t\tBANG",
+   "url": "https://www.ebay.co.uk/itm/137778374322?_skw=1%3A43+Ferrari+456+Venice&hash=item20143b26b2:g:cKwAAeSwffpqtpHe",
+   "item": "v1|137778374322|0",
+   "seller": "143modelcars2.0",
+   "price": "13.74",
+   "currency": "GBP",
+   "price_usd": 18.41,
+   "shipping": "2.26 GBP",
+   "condition": "Used",
+   "location": "GB",
+   "query": "L",
+   "also": [],
+   "ranks": {
+    "L": 62
+   },
+   "checks": {
+    "total": 9,
+    "found": 2,
+    "pct": 22,
+    "pct_ok": false,
+    "brand": false,
+    "code": false,
+    "color": false,
+    "scale": true,
+    "logic_ok": false,
+    "other_code": [],
+    "year_clash": false,
+    "product_ok": false,
+    "via_details": false
+   },
+   "status": "ACTIVE"
+  },
+  {
+   "market": "EBAY_GB",
+   "title": "Altaya 1/43 Scale 19325B - Ferrari F333 SP #97 24H Le Mans 1998",
+   "url": "https://www.ebay.co.uk/itm/137413459435?_skw=1%3A43+Ferrari+456+Venice&hash=item1ffe7afdeb:g:nLQAAeSw0SZq3f~b&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7nVPgJl3DcRKNAahJ%2BMTxaruCOe9FKKlWsSmkDyFYZMWWV6zzUTT56b398lD3sK55%2Fphk0JHPj621pXG4NAXlq3Y46Txj6fCz%2BFA%2BwS7xFbNoJewSErg9K6Y38sF48go5S4WoMmMse0rix2VuQ41%2BPH1bh%2FIyiqIJbXPkk%2BtMinsSdnJjvzCQuqDLBnkZ7q0PwszJKuR4bz41Cwzd7MhnpMF%2FJKczHNea3ArfXKwO8UXqeERvIjtL24VoqAj0iz%2FY3417oZjJNo43AAA0MhaU3ekwhWcjXVRw48oHWXBc4UWg%3D%3D",
+   "item": "v1|137413459435|0",
+   "seller": "rmtoysltd",
+   "price": "29.99",
+   "currency": "GBP",
+   "price_usd": 40.18,
+   "shipping": "0.00 GBP",
+   "condition": "Used",
+   "location": "GB",
+   "query": "L",
+   "also": [],
+   "ranks": {
+    "L": 63
+   },
+   "checks": {
+    "total": 9,
+    "found": 2,
+    "pct": 22,
+    "pct_ok": false,
+    "brand": false,
+    "code": false,
+    "color": false,
+    "scale": true,
+    "logic_ok": false,
+    "other_code": [],
+    "year_clash": true,
+    "product_ok": false,
+    "via_details": false
+   },
+   "status": "ACTIVE"
+  },
+  {
+   "market": "EBAY_GB",
+   "title": "FERRARI 250P #21 SCARFIOTTI/BANDINI WINNER LE MANS 1963 IXO LM1963 1/43",
+   "url": "https://www.ebay.co.uk/itm/406031009126?_skw=1%3A43+Ferrari+456+Venice&hash=item5e89558566:g:4EIAAOSw9NhbBEj9&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7nl0CT1Qxhrh3COanZBDIWJotE%2B7z5ZTEZsaiqELQJ6h%2FzUcZLLwIuaVcrpSWkmkg8VeLI6piXT9ga2ShwJ%2BM5mHD0oy45LwxdUk9noNOIAcUcH0jkLWTeWOpbmOpO416abNxc%2BU%2FZupyvm57VIJKsduVqZ8scXRcHrYW5UvDaMtL9BPbMVBNyQI2SDOQorir5dyaCtcDXXFMtWWB61Kp3dhpgbfdf2EQQ%2BcYr%2F8Mq6v1Xjnd0n2Tbzq09ah4jjdp6CfD94ZV%2FccF6rLWecFgUm%2F3ZX7PuzoEOyR2RMyUKKkpTJWjrfvPuE3IujQeeeASU%3D",
+   "item": "v1|406031009126|0",
+   "seller": "topcollection1111",
+   "price": "54.56",
+   "currency": "GBP",
+   "price_usd": 73.1,
+   "shipping": "0.00 GBP",
+   "condition": "New",
+   "location": "GR",
+   "query": "L",
+   "also": [],
+   "ranks": {
+    "L": 64
+   },
+   "checks": {
+    "total": 9,
+    "found": 2,
+    "pct": 22,
+    "pct_ok": false,
+    "brand": false,
+    "code": false,
+    "color": false,
+    "scale": true,
+    "logic_ok": false,
+    "other_code": [],
+    "year_clash": true,
+    "product_ok": false,
+    "via_details": false
+   },
+   "status": "ACTIVE"
+  },
+  {
+   "market": "EBAY_DE",
+   "title": "Unknown Brand & Make ? 3621A - 1/43 Scale Model Race Car - #56 Blue",
+   "url": "https://www.ebay.de/itm/402964530330?_skw=MX40604-142+1%3A43&hash=item5dd28ec49a:g:5EgAAeSw0VtqV1W7&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7l81zFbFuc%2F356dMbh5DmEdwmWUz6TcE7XE0RqVwNtdD%2BLBnX2kzJk42v259ihDZsndwKjrK8cY4mWE0wj8vRiJR%2FyZO7xiui%2Fpr7vR6FZv2qcxpAsPsz%2FH%2BIiTpFoHc%2BGzq9VyR8L4F6BbJtcPfKjtbJcKjQeNhtaNA8b0i1TqD9ZTUK8B5%2FkSC56Q2jU9T96eU117xagEX3edvRpyI0X3jJLDfKazH0CoLI7lVi%2F6NDNiplnSH359c0DLgbcSEW0e%2FkQCJng7LaeWF62Es8j3LSR7ZLPH%2B78OvFvKdRpKBg%3D%3D",
+   "item": "v1|402964530330|0",
+   "seller": "rmtoysltd",
+   "price": "96.18",
+   "currency": "EUR",
+   "price_usd": 107.45,
+   "shipping": "0.00 EUR",
+   "condition": "Gebraucht",
+   "location": "GB",
+   "query": "A",
+   "also": [],
+   "ranks": {
+    "A": 1
+   },
+   "checks": {
+    "total": 9,
+    "found": 1,
+    "pct": 11,
+    "pct_ok": false,
+    "brand": false,
+    "code": false,
+    "color": false,
+    "scale": true,
+    "logic_ok": false,
+    "other_code": [],
+    "year_clash": false,
+    "product_ok": false,
+    "via_details": false
+   },
+   "status": "ACTIVE"
+  },
+  {
+   "market": "EBAY_DE",
+   "title": "Unknown Brand & Make ? 3621B - 1/43 Scale Model Race Car - #52 Blue",
+   "url": "https://www.ebay.de/itm/133805957270?_skw=MX40604-142+1%3A43&hash=item1f2774e096:g:D-AAAeSwPFVqV1XG&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7ljpUfqGVX3vyQnEeVlEgazMSVPzKZt7dJdCCgaviuDA4ZWqB9SlXLr7Uysv%2BG%2FPuHW79BJ1zmeGcHdzyN0uO5Fs%2FczMtl708Yg%2FjNezR2hoSmymhlnjzJWpE1WgmvCsGGjizQkXCD%2B5AKkEsbOO1Vll8wrye%2Bjg34epV7gRN%2FFdEJ46zTb2lOItrxTZ8rVfYejs%2F8jrdAqLmO9mta0LHDiBS%2BmCJy3JVXHcndrWVCBuOC%2BSGguBj%2BuECPSeDBQXjRTMr1ZOe11I4aUl67%2B57%2F39T1NlCBLB4b4PxKi22ZqMw%3D%3D",
+   "item": "v1|133805957270|0",
+   "seller": "rmtoysltd",
+   "price": "96.18",
+   "currency": "EUR",
+   "price_usd": 107.45,
+   "shipping": "0.00 EUR",
+   "condition": "Gebraucht",
+   "location": "GB",
+   "query": "A",
+   "also": [],
+   "ranks": {
+    "A": 2
+   },
+   "checks": {
+    "total": 9,
+    "found": 1,
+    "pct": 11,
+    "pct_ok": false,
+    "brand": false,
+    "code": false,
+    "color": false,
+    "scale": true,
+    "logic_ok": false,
+    "other_code": [],
+    "year_clash": false,
+    "product_ok": false,
+    "via_details": false
+   },
+   "status": "ACTIVE"
+  },
+  {
+   "market": "EBAY_GB",
+   "title": "Ferrari 458 Italia GrandAm Daytona 2013 Ferrari Racing Collection 1-43 scale new",
+   "url": "https://www.ebay.co.uk/itm/315274319863?_skw=1%3A43+Ferrari+456+Venice&hash=item4967d057f7:g:XzEAAOSwsOpmEIaa",
+   "item": "v1|315274319863|0",
+   "seller": "diecastmodelmad",
+   "price": "28.50",
+   "currency": "GBP",
+   "price_usd": 38.19,
+   "shipping": "0.00 GBP",
+   "condition": "New",
+   "location": "GB",
+   "query": "L",
+   "also": [],
+   "ranks": {
+    "L": 41
+   },
+   "checks": {
+    "total": 9,
+    "found": 1,
+    "pct": 11,
+    "pct_ok": false,
+    "brand": false,
+    "code": false,
+    "color": false,
+    "scale": false,
+    "logic_ok": false,
+    "other_code": [],
+    "year_clash": false,
+    "product_ok": false,
+    "via_details": false
+   },
+   "status": "ACTIVE"
+  }
+ ],
+ "registers": {
+  "price": [],
+  "sellers": []
+ },
+ "history": [
+  {
+   "searched_at": "2026-10-29T13:51:44",
+   "listings": []
+  }
+ ],
+ "stores": {
+  "date": "2026-11-16",
+  "rows": [
+   {
+    "domain": "allegrolokalnie.pl",
+    "url": "https://allegrolokalnie.pl/oferta/ferrari-456-venice-1993-pininfarina-matrix-143",
+    "status": "NOT THE MODEL",
+    "price": "",
+    "evidence": "",
+    "via": "tinyfish",
+    "found_in": "google shopping",
+    "sir": null,
+    "seller": null,
+    "item": null
+   },
+   {
+    "domain": "tacot.com",
+    "url": "https://www.tacot.com/listings/ferrari-456-venice-shooting-brake-pininfarina-1993-silver-metal-matrix-99089-0",
+    "status": "STOCK OUT",
+    "price": "",
+    "evidence": "article définitivement épuisé.",
+    "via": "tinyfish",
+    "found_in": "google shopping",
+    "sir": null,
+    "seller": null,
+    "item": null
+   }
+  ]
+ }
+}

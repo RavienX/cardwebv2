@@ -1,0 +1,22 @@
+[
+ {
+  "searched_at": "2026-10-29T13:55:41",
+  "listings": []
+ },
+ {
+  "searched_at": "2026-10-31T15:20:21",
+  "listings": [
+   {
+    "item": "v1|267538256293|0",
+    "seller": "vlad5691mir",
+    "url": "https://www.ebay.de/itm/267538256293?_skw=MX50604-121+1%3A43&hash=item3e4a85d1a5:g:-mQAAeSwR59pYANw",
+    "original": "169.00 EUR",
+    "usd": 188.81,
+    "status": "ACTIVE",
+    "located_in": "SK",
+    "coverage": "Europäische Union, some excludes",
+    "returns": "No returns"
+   }
+  ]
+ }
+]

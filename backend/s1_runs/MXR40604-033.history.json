@@ -1,0 +1,78 @@
+[
+ {
+  "searched_at": "2026-10-29T14:04:28",
+  "listings": [
+   {
+    "item": "v1|168663106162|0",
+    "seller": "rmtoysltd",
+    "url": "https://www.ebay.com/itm/168663106162?_skw=MXR40604-033+1%3A43&hash=item27451ac272:g:lQoAAeSwWg9qms1G",
+    "original": "185.99 USD",
+    "usd": 185.99,
+    "status": "ACTIVE",
+    "located_in": "GB",
+    "coverage": "Worldwide, some excludes",
+    "returns": "30 calendar days"
+   },
+   {
+    "item": "v1|407173673677|0",
+    "seller": "rmtoysltd",
+    "url": "https://www.ebay.com/itm/407173673677?_skw=MXR40604-033+1%3A43&hash=item5ecd7132cd:g:1Q0AAeSwDY9q3ckC",
+    "original": "146.58 USD",
+    "usd": 146.58,
+    "status": "ACTIVE",
+    "located_in": "GB",
+    "coverage": "Worldwide, some excludes",
+    "returns": "30 calendar days"
+   },
+   {
+    "item": "v1|407261257218|0",
+    "seller": "rmtoysltd",
+    "url": "https://www.ebay.com/itm/407261257218?_skw=MXR40604-033+1%3A43&hash=item5ed2a99e02:g:d88AAeSwcZpqv5M0",
+    "original": "167.91 USD",
+    "usd": 167.91,
+    "status": "ACTIVE",
+    "located_in": "GB",
+    "coverage": "Worldwide, some excludes",
+    "returns": "30 calendar days"
+   }
+  ]
+ },
+ {
+  "searched_at": "2026-10-31T15:56:28",
+  "listings": [
+   {
+    "item": "v1|168663106162|0",
+    "seller": "rmtoysltd",
+    "url": "https://www.ebay.com/itm/168663106162?_skw=MXR40604-033+1%3A43&hash=item27451ac272:g:lQoAAeSwWg9qms1G",
+    "original": "185.99 USD",
+    "usd": 185.99,
+    "status": "ACTIVE",
+    "located_in": "GB",
+    "coverage": "Worldwide, some excludes",
+    "returns": "30 calendar days"
+   },
+   {
+    "item": "v1|407173673677|0",
+    "seller": "rmtoysltd",
+    "url": "https://www.ebay.com/itm/407173673677?_skw=MXR40604-033+1%3A43&hash=item5ecd7132cd:g:1Q0AAeSwDY9q3ckC",
+    "original": "147.29 USD",
+    "usd": 147.29,
+    "status": "ACTIVE",
+    "located_in": "GB",
+    "coverage": "Worldwide, some excludes",
+    "returns": "30 calendar days"
+   },
+   {
+    "item": "v1|407261257218|0",
+    "seller": "rmtoysltd",
+    "url": "https://www.ebay.com/itm/407261257218?_skw=MXR40604-033+1%3A43&hash=item5ed2a99e02:g:d88AAeSwcZpqv5M0",
+    "original": "168.16 USD",
+    "usd": 168.16,
+    "status": "ACTIVE",
+    "located_in": "GB",
+    "coverage": "Worldwide, some excludes",
+    "returns": "30 calendar days"
+   }
+  ]
+ }
+]
